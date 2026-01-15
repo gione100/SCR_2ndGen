@@ -1,0 +1,181 @@
+TYPE GE_Typ :
+	STRUCT
+	Engine_Running	:	DI_Typ	;	(* 	No.1 G/E Run signal	    	 *)
+	SCR_Allowed_Start     :DI_Typ ;(*No.1 G/E SCR Allowed(Start)                    *)
+	SCR_Allowed_Stop      :DI_Typ ;(*No.1 G/E SCR Allowed(Stop)                     *)
+	SCR_Remote_Mode       :DI_Typ ;(*No.1 G/E SCR Remote mode                       *)
+	Nox_Common_Alarm      :DI_Typ ;(*No.1 NOx common Alarm                          *)
+	Engage_SCR            :DI_Typ ;(*No.1 All flow through SCR(Engage SCR)         *)
+	Bypass_Remote_Mode    :DI_Typ ;(*No.1 Bypass Remote mode(????)              *)
+	RSV_Open              :DI_Typ ;(*No.1 RSV Feedback (Open)                       *)
+	RSV_Close             :DI_Typ ;(*No.1 RSV Feedback (Close)                      *)
+	RBV_Open              :DI_Typ ;(*No.1 RBV Feedback (Open)                       *)
+	RBV_Close             :DI_Typ ;(*No.1 RBV Feedback (Close)                      *)
+
+	SCR_Allowed_Start_Temp:BOOL ;(*No.1 G/E SCR Allowed(Start)                    *)
+	SCR_Allowed_Stop_Temp :BOOL ;(*No.1 G/E SCR Allowed(Stop)                     *)
+	Engage_SCR_Temp       :BOOL ;(*No.1 All flow through SCR(Engage SCR)         *)
+	GE_TIER2_MODE_Active	:BOOL;
+	HMI_CMD					:HMICMDOP2;
+	SCR_Ready             :DO_Typ ;(*No.1 G/E SCR Ready                             *)
+	SCR_Active            :DO_Typ ;(*No.1 G/E SCR Active                            *)
+	Dosing_Urea_Sol_VV    :DO_Typ ;(*No.1 G/E Dosing urea Sol. VV                   *)
+	Dosing_Air_Sol_VV     :DO_Typ ;(*No.1 G/E Dosing air Sol. VV                    *)
+	Dosing_Purging_Sol_VV :DO_Typ ;(*No.1 G/E Dosing purging Sol. VV                *)
+	Blower_No1_Sol_VV     :DO_Typ ;(*No.1 G/E Soot blower #1 Sol. VV                *)
+	Blower_No2_Sol_VV     :DO_Typ ;(*No.1 G/E Soot blower #2 Sol. VV                *)
+	Blower_No3_Sol_VV     :DO_Typ ;(*No.1 G/E Soot blower #3 Sol. VV                *)
+	Blower_No4_Sol_VV     :DO_Typ ;(*No.1 G/E Soot blower #4 Sol. VV                *)
+	Bypass_Sys_Ready      :DO_Typ ;(*No.1 Bypass Sys. Ready                         *)
+	Bypass_Sys_Active     :DO_Typ ;(*No.1 Bypass Sys. Active(All flow through SC    *)
+	RSV_Open_Cmd          :DO_Typ ;(*No.1 RSV Setpoint                              *)
+	RBV_Open_Cmd          :DO_Typ ;(*No.1 RBV Setpoint                              *)
+	SCR_Remote_mode_SIL		:DO_Typ;
+
+	Engine_Load           :AI_Typ ;(*No.1 G/E Load signal                           *)
+	Dosing_Urea_Flowmeter :AI_Typ ;(*No.1 G/E Dosing urea flowmeter             l/h    *)
+	Dosing_Air_Flowmeter  :AI_Typ ;(*No.1 G/E Dosing air flowmeter(Option)          *)
+	Nox_Concentration     :AI_Typ ;(*No.1 NOx concentration                         *)
+	Nox_Concentration2     :AI_Typ ;(*No.1 NOx concentration                         *)
+	Nox_Concentration3     :AI_Typ ;(*No.1 NOx concentration                         *)
+	Dosing_Urea_Inlet_PT  :AI_Typ ;(*No.1 G/E Dosing  urea inlet PT                 *)
+	Dosing_Urea_Outlet_PT :AI_Typ ;(*No.1 G/E Dosing urea outlet PT                 *)
+	Dosing_Air_Inlet_PT   :AI_Typ ;(*No.1 G/E Dosing air inlet PT                   *)
+	Dosing_Air_Outlet_PT  :AI_Typ ;(*No.1 G/E Dosing air outlet PT                  *)
+	Chamber_Inlet_Temp    :AI_Typ ;(*No.1 G/E Chamber inlet TEMP                    *)
+	Chamber_Outlet_Temp   :AI_Typ ;(*No.1 G/E Chamber outlet TEMP                   *)
+	Blower_Air_Inlet_PT   :AI_Typ ;(*No.1 G/E Soot blower air inlet PT              *)
+	Chamber_PDT           :AI_Typ ;(*No.1 G/E Chamber PDT                           *)
+	RBV_PDT               :AI_Typ ;(*No.1 RBV PDT                                   *)
+	Reducing_Agent_Setpoint:AI_Typ; (* Virtual value for display *)
+
+	Dosing_Urea_Flowmeter_to_AMS    :AO_Typ ;(*No.1 G/E Dosing urea flowmeter                 *)
+	Dosing_Control_VV     :AO_Typ ;(*No.1 G/E Dosing urea control VV                *)
+	Nox_Con_Out           :AO_Typ ;(*No.1 NOx con.                                  *)
+	Reducing_Agent_Feedback:AO_Typ; (*Reducing_Agent_Feedback*)
+
+	PROCESS_SCR:LP_PROC_DOSING; (*  Process status for SCR*)
+
+	stDosingStopCond		: DOSING_STOP_CONDITION_UC;
+
+	Low_Sulfur_Fuel_Supplied_value:REAL;
+
+		(*  Internal status flag *)
+		TierIII_mode_ON:BOOL;
+		DosingUnitInterfaceOK :BOOL;
+		SootBlowerInterfaceOK :BOOL;
+		BypassSysInterceOK	  :BOOL;  (* define is need for more clear *)
+		fPIDEnable			  :BOOL;
+		CoolingReady		  :BOOL;
+		CoolingActive		  :BOOL;
+		CoolingRun			  :BOOL;
+		FlushingReady		  :BOOL;
+		FlushingActive		  :BOOL;
+		FlushingRun		 	  :BOOL;
+		SootBlowerActive	  :BOOL;
+
+		bFlushingRequested		:BOOL;
+		iStatus 				 :OP_STATUS_UC;
+		iSootBlowingVVcount	:UINT:=0;
+		(*  Process count and status *)
+		bUreaInjection:BOOL:=0;
+		iUreaInjectionState:UINT:=0;
+		iUreaInjectionCnt:UDINT:=0;
+
+		bSootBlowing:BOOL:=0;  (* soot blowing enable/disable *)
+		iSootBlowingState:UINT:=0;
+		iSootBlowingCnt:UDINT:=0;
+		bSootBlowingPDTState:BOOL:=0;
+		uiSootBlowingPDTErrCnt:UDINT:=0;
+		iSootBlowingVVno :UINT:=0;
+		iSootblowerDelayTime:WORD:=0;
+
+		bBypassStart:BOOL:=0;  (* Bypass enable/disable *)
+		iBypassStartState:UINT:=0;
+		iBypassStartCnt:UDINT:=0;
+		
+		bBypassStop:BOOL:=0;  (*  Bypass enable/disable *)
+		iBypassStopState:UINT:=0;
+		iBypassStopCnt:UDINT:=0;
+
+		iFlushingState:UINT:=0;
+		iFlushingCnt:UDINT:=0;
+		
+		iFlushingEnable:BOOL:=0;
+		iCoolingState:UINT:=0;
+		iCoolingCnt:UDINT:=0;
+		bCoolingEnabled:BOOL:=0;
+
+		(* flag for dosing unit stop   *)
+		bDosingUnitStop:BOOL:=0;
+		bSootFire:BOOL:=0;  (* soot fire alarm  *)
+		bDosingUnitShutDown:BOOL:=0;
+		bSootBlowingStop:BOOL:=0;
+		datDateSCRRuningNowStart :DATE_AND_TIME;
+	    datDateSCRRuningNowEnd :DATE_AND_TIME;
+		timSCRRunningNow:TIME;  (* SCR Running time *) 
+		timSCRRunningTotal:TIME; (* GVLPV value Total running time *)
+		rUreaConsumptionNow:REAL;
+		iUreaConsumptionTotal:UDINT;
+		iUreaConsumptionNow:UDINT;  (* Urea consumption *)
+		PIDFirstTimeReleaseCnt:UINT;
+		EngineLoad_over_deviation: BOOL;
+		NOX_over_deviation: BOOL;
+		NOX_Target_over: BOOL;
+		Nox_FB_Compenasator_active_flag:BOOL;
+		Nox_FB_Compenasator:REAL;
+		NOx_Target_ppm:REAL;
+		NOX_PID_on:BOOL;
+		pid_NOx: struct_reg3_pid := (Kp := 2.5, OutMax := 95.0, OutMin := 0.0, Ki := 0.25, Kc := 0.5, Kd := 0.0, K := 1.0);
+		iDosingPIDCnt:UINT:=0;
+		DosingSetPoint_ref:REAL;
+		DosingPIDbFirstTime:BOOL:=TRUE;
+		Dosing_PID_Gain:struct_pid_gain;
+		pid_Dosing: struct_reg3_pid := (Kp := 2.5, OutMax := 95.0, OutMin := 0.0, Ki := 0.25, Kc := 0.5, Kd := 0.0, K := 1.0);
+		RBV:SAVV;
+		RSV:SAVV;
+		ioFault:GE_IOFAULT_UC;
+		HeatingComplete:BOOL;
+		ALARM_SF:GE_SENSOR_UC;
+		ALARM_LL:GE_SENSOR_UC;
+		ALARM_LO:GE_SENSOR_UC;
+		ALARM_HI:GE_SENSOR_UC;
+		ALARM_HH:GE_SENSOR_UC;
+		Alarm_ON_OFF:BOOL;
+		SootBlowerOpStatus			 :INT;  (*  soot blower operation status display*)
+		Alarm : ARRAY [1..16] OF Bit_Typ;
+		Warning:Bit_Typ;
+		Event : ARRAY [1..16] OF Bit_Typ;
+
+		stA4Dosing:ARRAY[1..16] OF REAL;
+		stB4Dosing:ARRAY[1..16] OF REAL;
+		stC4Dosing:ARRAY[1..16] OF REAL;
+
+		stA4Lowsulfur:ARRAY[1..16] OF REAL;
+		stB4Lowsulfur:ARRAY[1..16] OF REAL;
+
+		stA4NOX:ARRAY[1..16] OF REAL;
+		stB4NOX:ARRAY[1..16] OF REAL;
+		stC4NOX:ARRAY[1..16] OF REAL;
+
+
+		EngineNumber	:INT;
+		sdtRemainTime:SDT2;   (* Time date for display *)
+		NUM							:STRING:='';
+		NUMid						:INT:=0;
+		OP_Status					:STRING;(*  Operation status*)
+	    OP_Hour						:INT;(*  Operation Hour.*)
+		OP_Min						:INT;(*  Operation Min.*)
+		OP_Sec						:INT;(*  Operation Sec.*)
+		OP_Status_Priority			:INT;
+		Interlock_NO				:INT;(*  Interlock number.*)
+		Manual_NO					:INT;(*  Manual number.*)
+		GE_SET:GE_SET_Typ;  (*  hmi PARAMETER SETTING WINDOW*)
+		(*SET		:GE_SET_Typ;*)
+
+
+		uiCoolingTime: REAL;
+		uiPurgingTime: REAL;
+		uiAirTime: REAL;
+	END_STRUCT
+END_TYPE

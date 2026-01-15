@@ -1,0 +1,31 @@
+TYPE AISENSORCONFIG :
+	STRUCT
+		iRawInput:DINT;
+		rScale:REAL;
+		rRatio:REAL;
+		rOffset:REAL;
+		rAIValue:REAL;
+		rAIValueMan:REAL;
+		rAIValueReal:REAL;
+		wAIDisplay:INT; 
+		rMin:REAL;
+		rMax:REAL;
+		iStatus:UINT;
+		iSetHi:REAL;
+		iSetLo:REAL;
+		iSetHiHi:REAL;
+		iSetLoLo:REAL;
+		iSetDelayHigh:UINT;
+		iSetDelayLow:UINT;
+		iSetDelayHiHi:UINT;
+		iSetDelayLoLo:UINT;
+		flag:AISENSORFLAG_UC;
+	 	iCntHi:UINT;
+		iCntLo:UINT;
+		iCntHiHi:UINT;
+		iCntLoLo:UINT;
+		iID:UINT;
+		uiGrpCal:UINT;
+		uibcnt:BYTE;
+	END_STRUCT
+END_TYPE

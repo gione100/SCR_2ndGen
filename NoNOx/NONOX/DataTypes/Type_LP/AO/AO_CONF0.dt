@@ -1,0 +1,22 @@
+(*
+	  	ME LP digial channel structure
+		by mjkim 2019-04-04
+*)
+TYPE AO_CONF0 :
+	STRUCT
+		BSV_SP:BOOL;
+		RTV_SP:BOOL;
+		EGB_BV_SP:BOOL;
+		ReducingAgent_FB:BOOL;
+		DosingControlVV:BOOL;
+		oChamberInletTemp:BOOL;
+		oChamberOutletTemp:BOOL;
+
+		Buner_SP:BOOL;
+		BurnerUDCInletTemp:BOOL;
+		BurnerFM4EGGas:BOOL;
+		BurnerMELoad:BOOL;
+		Blower_SP:BOOL;
+
+	END_STRUCT
+END_TYPE

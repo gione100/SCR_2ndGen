@@ -1,0 +1,21 @@
+TYPE DO_CONF1 :
+	STRUCT
+		No1SupplyPumpStart:BOOL;			(*  Ch17*)
+		No1SupplyPumpStop:BOOL;				(*  Ch18*)
+		No2SupplyPumpStart:BOOL;			(*  Ch19*)
+		No2SupplyPumpStop:BOOL;				(*  Ch20*)
+		BlowerAllowed:BOOL;					(*  Ch21*)
+		BlowerReset:BOOL;					(*  Ch22*)
+		BurnerAllowed:BOOL;					(*  Ch23*)
+		BurnerFOEnable:BOOL;				(*  Ch24*)
+		SCR_Active:BOOL;		(*  Ch25*)
+		DosingUreaInletSolVV:BOOL;			(*  Ch26*)
+		DosingAirInletSolVV:BOOL;			(*  Ch27*)
+		DosingPurgingSolVV:BOOL;			(*  Ch28*)
+		boSupplyPumpAutoSelect:BOOL;		(*  Ch29*)
+		boESDReset:BOOL;					(*  Ch30*)
+		boEmergencyStop:BOOL;				(*  Ch31*)
+		boSCRControlAutoSelect:BOOL;		(*  Ch32*)
+		
+	END_STRUCT
+END_TYPE

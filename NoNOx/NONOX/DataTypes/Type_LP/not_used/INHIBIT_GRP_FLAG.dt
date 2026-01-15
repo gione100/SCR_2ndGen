@@ -1,0 +1,20 @@
+TYPE INHIBIT_GRP_FLAG :
+	STRUCT
+		inhiBOOL_Gr1:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		inhiBOOL_Gr2:BOOL;
+		inhiBOOL_Gr3:BOOL;
+		zspare1:BOOL;
+		zspare2:BOOL;
+		zspare3:BOOL;
+		zspare4:BOOL;
+		zspare5:BOOL;
+		zspare6:BOOL;
+		zspare7:BOOL;
+		zspare8:BOOL;
+		zspare9:BOOL;
+		zspare10:BOOL;
+		zspare11:BOOL;
+		zspare12:BOOL;
+		zspare13:BOOL; 
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,18 @@
+TYPE SOOTBLOWING_PARAM :
+	STRUCT
+		SootBlowingSolVVCount:WORD;
+		rSootBlowingVVOnTime:REAL;
+		SootBlowingVVOnTime:WORD;
+		SootBlowingTimeDelay2:REAL;
+		SootBlowingTimeDelay3:REAL;
+		SootBlowingTimeDelay4:WORD;
+		NormalSootBlowFrequency:WORD;
+		AbnormalSootBlowFrequency:WORD;
+		PurgingFreqDosingUreainletSolVVClosed:WORD;
+		SupplypumpNormalChangeoverFrequency:REAL;
+		SupplypumpNormalChangeoverHour:WORD;
+		SupplypumpNormalChangeoverMin:WORD;	
+		DosingBlowTime:WORD;
+		ValveExerciseTime:WORD;
+	END_STRUCT
+END_TYPE

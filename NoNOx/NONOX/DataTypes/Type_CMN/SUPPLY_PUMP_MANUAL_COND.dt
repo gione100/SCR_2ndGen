@@ -1,0 +1,20 @@
+TYPE SUPPLY_PUMP_MANUAL_COND :
+	STRUCT
+		No1_SCR_Manual_Mode:BOOL;
+		No1_Engine_Running:BOOL;
+		No1_Tank_Level_Not_Low:BOOL;   
+		No1_Tank_Level_Not_LowLow:BOOL;
+		No1_Supply_Pump_Remote:BOOL;
+		No1_Supply_Pump_Normal:BOOL;
+		Spare1:BOOL;
+		Spare2:BOOL;
+		No2_SCR_Manual_Mode:BOOL;
+		No2_Engine_Running:BOOL;
+		No2_Tank_Level_Not_Low:BOOL;   
+		No2_Tank_Level_Not_LowLow:BOOL;
+		No2_Supply_Pump_Remote:BOOL;
+		No2_Supply_Pump_Normal:BOOL;
+		Spare3:BOOL;
+		Spare4:BOOL;
+	END_STRUCT
+END_TYPE

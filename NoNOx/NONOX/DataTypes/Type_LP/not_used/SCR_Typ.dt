@@ -1,0 +1,43 @@
+(*
+	Description: structure for Common type
+	by MJKIM 2019-04-04
+*)
+TYPE SCR_Typ :
+	STRUCT
+		NUM : INT := 0;  (* SCR ID: 0=ME, 1 ~ 6 =GE  *)
+		
+		ASV_OPEN			:	HDI;
+		ASV_CLOSE			:	HDI;
+		BSV_OPEN			:	HDI;
+		BSV_CLOSE			:	HDI;
+		BTV_Open			:	HDI;
+		BTV_Close			:	HDI;
+		RSV_Open			:	HDI;
+		RSV_Close			:	HDI;
+		RBV_Open			:	HDI;
+		RBV_Close			:	HDI;
+		EGB_SV_Open			:	HDI;
+		EGB_SV_Close		:	HDI;
+		ReducingAgentAllowed:	HDI;
+		EngageSCR			:	HDI;
+		SupplyPumpAutoManual:	HDI;
+
+	 	LP_Running			:	HDI;
+		LowSulfurSupplied	:	HDI;
+		RegenerationStart	:	HDI;
+		StandbyHeatStart	:	HDI;
+		SupplyUreaInletPDS	:	HDI;
+		No1SupplyPumpRemote	:	HDI;
+		No1SupplyPumpAbnormal:	HDI;
+		No1SupplyPumpRunning:	HDI;
+		No2SupplyPumpRemote:	HDI;
+		No2SupplyPumpAbnormal:	HDI;
+		No2SupplyPumpRunning:	HDI;
+		ESDReset			:	HDI;
+		EmergencyStop		:	HDI;
+		SCRControlAuto		:	HDI;
+		UreaTankLevelLow	:	HDI;
+		UreaTankLevelLowLow	:	HDI;
+		
+	END_STRUCT
+END_TYPE

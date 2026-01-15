@@ -1,0 +1,14 @@
+TYPE HMICMDAOREAL :
+	STRUCT
+		BSV_Setpoint:WORD;
+		RTV_Setpoint:WORD;
+		EGB_BV_Setpoint:WORD;
+		ReducingAgentFB_Setpoint:WORD;
+		DosingControlVV_Setpoint:WORD;
+		Burner_Setpoint:WORD;
+		Blower_Setpoint:WORD;
+		UDCinletTemp_Setpoint:WORD;
+		FM4EGGas_Setpoint:WORD;
+		MELoad_Setpoint:WORD;
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,8 @@
+TYPE VENT_PARAM :
+	STRUCT
+		VentTimeDelay1:UINT;
+		MinVentTime4Flushing:UINT;
+		BlowerOnTime:UINT;
+		SealingPDTLowMinTime:UINT;
+	END_STRUCT
+END_TYPE

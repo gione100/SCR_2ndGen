@@ -1,0 +1,6 @@
+TYPE DO_UC4 :
+	STRUCT
+		Bits : DO_CONF4;
+		Data:WORD;
+	END_STRUCT
+END_TYPE

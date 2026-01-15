@@ -1,0 +1,11 @@
+TYPE VALVESTATUS :
+	STRUCT
+		OP_flag:BOOL; (*			 0: run=1, stop=0 *)
+		OP_flag2:BOOL; (*			 0: run=1, stop=0 *)
+		OpenClose_flag:BOOL;  (*	 1: Open=1,Close =0 *)
+		Alarm_flag:BOOL;  (*	Fault=1, normal=0; *)
+		Fault_flag:BOOL;  (*	Fault=1, normal=0; *)
+		SensorFail_flag:BOOL;(*	sensor fault =1, normal =1  // 0: run=1, stop=0, 1: Open=1,Close =0, 2:Fault=1, normal=0; 3: sensor fault =1, normal =1 *)
+		ManMode:BOOL;
+	END_STRUCT
+END_TYPE

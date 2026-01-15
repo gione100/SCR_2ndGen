@@ -1,0 +1,20 @@
+TYPE AI_CONF0_GE :
+	STRUCT
+		BSV_FB:BOOL;
+		RTV_FB:BOOL;
+		EGB_BV_FB:BOOL;
+		PDT4RTV:BOOL;
+		PDT4RBV:BOOL;
+		SupplyUreaInletPT:BOOL;
+		SupplyUreaOutletPT:BOOL;
+		BlowerPT:BOOL;
+		ChamberPDT:BOOL;
+		ChamberInletTemp:BOOL;
+		ChamberOutletTemp:BOOL;
+		DosingUreaInletPT:BOOL;
+		DosingUreaOutletPT:BOOL;
+		DosingAirInletPT:BOOL;
+		DosingAirOuletPT:BOOL;
+		DosingFM:BOOL;
+	END_STRUCT
+END_TYPE

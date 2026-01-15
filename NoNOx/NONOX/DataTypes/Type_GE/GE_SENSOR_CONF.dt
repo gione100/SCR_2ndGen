@@ -1,0 +1,20 @@
+TYPE GE_SENSOR_CONF :
+STRUCT
+		Engine_Load:BOOL;				(*  Ch1*)
+		Dosing_Urea_Flowmeter:BOOL;		(*  Ch2*)
+		Dosing_Air_Flowmeter:BOOL;		(*  Ch3*)
+		Nox_Concentration:BOOL;			(*  Ch4*)
+		Dosing_Urea_Inlet_PT:BOOL;		(*  Ch5*)
+		Dosing_Urea_Outlet_PT:BOOL;		(*  Ch6*)
+		Dosing_Air_Inlet_PT:BOOL;		(*  Ch7*)
+		Dosing_Air_Outlet_PT:BOOL;		(*  Ch8*)
+		Chamber_Inlet_Temp:BOOL;		(*  Ch9*)
+		Chamber_Outlet_Temp:BOOL;		(*  Ch10*)
+		Blower_Air_Inlet_PT:BOOL;		(*  Ch11*)
+		Chamber_PDT:BOOL;			(*  Ch12*)
+		RBV_PDT:BOOL;					(*  Ch13*)
+		spare1:BOOL;					(*  Ch14*)
+		spare2:BOOL;				(*  Ch15*)
+		spare3:BOOL;					(*  Ch16*)
+END_STRUCT
+END_TYPE

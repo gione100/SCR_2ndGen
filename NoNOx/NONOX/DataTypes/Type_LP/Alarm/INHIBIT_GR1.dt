@@ -1,0 +1,21 @@
+TYPE INHIBIT_GR1 :
+	STRUCT
+		BSVFeedback:BOOL;
+		RTVFeedback:BOOL;
+		EGB_BVFeedback:BOOL;
+		flowSWEGB:BOOL;
+		aiPDT4RTV:BOOL;
+		aiSupplyUreaInletPT:BOOL;
+		aiSupplyUreaOutletPT:BOOL;
+		aiBlowerPT:BOOL;
+		aiDosingUreaOutletPT:BOOL;
+		aiDosingAirInletPT:BOOL;
+		aiDosingAirOutletPT:BOOL;
+		aiChamberInletTemp:BOOL;
+		aiChamberOutletTemp:BOOL;
+		aiChamberPDT:BOOL;
+		aiSupplyUreaTEMP:BOOL;
+		spare1:BOOL;
+		spare2:BOOL;	
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,21 @@
+TYPE LP_SYSTEMALARM : (*LP system alarm mjkim 20200109*)
+	STRUCT
+
+		(*40301_0*)Emergency_Stop:BOOL;
+		(*40301_1*)POWER_Fail:BOOL;
+		(*40301_2*)Emergency_Power_Fail:BOOL;
+		(*40301_3*)DC_Low_Insulation:BOOL;
+		(*40301_4*)UPS_Power_Fail:BOOL;
+		(*40301_5*)PSU4SystemPowerFail:BOOL;
+		(*40301_6*)PSU4ValvePowerFail:BOOL;
+		(*40301_7*)FanPowerFail:BOOL;
+		(*40301_8*)DCBatteryPowerTrip:BOOL;
+		(*40301_9*)Blower_seq_fail:BOOL;
+		(*40301_10*)Burner_seq_fail:BOOL;
+		(*40301_11*)
+		(*40301_12*)
+		(*40301_13*)
+		(*40301_14*)
+		(*40301_15*)
+	END_STRUCT
+END_TYPE

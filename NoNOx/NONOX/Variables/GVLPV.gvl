@@ -1,0 +1,116 @@
+(*flash memory variables*)
+VAR_GLOBAL RETAIN
+(* ===== Ship set ======================================================================== *)
+	uiShipNo:UINT;
+	stShipNo:STRING;
+(*
+	0 = SH909, 1=S147, 2= SH909s, 3=SH919s, 4=3024s ,5=SH131010, 6=SN2277, 10=3024
+	11=3097
+*)
+	stSystemParam:STATUSSYSTEMPARAM_UC;
+	stControlParam:STATUSCONTROLPARAM_UC;
+	stHMIParam:STATUSHMIPARAM_UC;
+	rhmiCalParameter:REAL_HMICALPARAM;
+
+	EGB_BV_PID_Gain:struct_pid_gain;
+	Dosing_PID_Gain:struct_pid_gain;
+	BSV_PID_Gain:struct_pid_gain;
+	Blower_PDT_PID_Gain:struct_pid_gain;
+	Blower_Flow_PID_Gain:struct_pid_gain;
+
+	stVentParam:VENT_PARAM;
+	stRegenerationParam:REGENERATION_PARAM;
+	stStandbyHeatParam:STANDBYHEAT_PARAM;
+	stDosingReadyParam:DOSINGREADY_PARAM;
+	stDosingParam:DOSING_PARAM;
+	stSootBlowParam:SOOTBLOWING_PARAM;
+	flowrateParam:FLOWRATE_PARAM;
+	stIoRangeParam:IO_RANGE_PARAM;
+	stOpTime:OPERATION_TIME;
+ 	timSCRRunningTotal:TIME;
+	timRegenerationLast:TIME;
+
+	iUreaConsumptionTotal:UDINT;
+	iUreaConsumptionNow:UDINT;
+(*	iNO1UreaConsumptionTotal:UDINT;
+	iNO1UreaConsumptionNow:UDINT;
+	iNO2UreaConsumptionTotal:UDINT;
+	iNO2UreaConsumptionNow:UDINT;
+	iNO3UreaConsumptionTotal:UDINT;
+	iNO3UreaConsumptionNow:UDINT;
+	iNO4UreaConsumptionTotal:UDINT;
+	iNO4UreaConsumptionNow:UDINT;*)
+	rSulfurInFuelSetValue:REAL;
+
+(*	inhibit_Gr1:INHIBIT_GR1_UC;
+	inhibit_Gr2:INHIBIT_GR2_UC;*)
+(*	inhibit_Gr3:INHIBIT_GR3_UC;  *)
+
+	Burner_PID_Gain:struct_pid_gain;
+	BurnerSetPoint:BURNER_TEMP_SP;
+	PID_Gain_Ratio:struct_pid_gain;
+	gbSupplyPumpNo:BOOL;
+	gbSystemType:UINT;
+	(*stAiSensorSetting:ARRAY [1..32] OF AISENSORCONFIG;*)
+	(*	stAOSetting:ARRAY [1..16] OF AOCONFIG;*)
+	
+	uiDosingLaw:UINT;
+	stC4Dosing:ARRAY [1..16] OF REAL;
+	stB4Dosing:ARRAY [1..16] OF REAL;
+	stA4Dosing:ARRAY [1..16] OF REAL;  (* Engine Load  *)
+	uiMassFlowLaw:UINT;
+	stC4MassFlowrate:ARRAY [1..16] OF REAL;
+	stB4MassFlowrate:ARRAY [1..16] OF REAL;
+
+	gvlpvMem:ARRAY [1..10] OF MEM_Typ;
+
+(*	LP:LP_Typ;*)
+
+	Ge_uiDosingLaw:ARRAY [1..10] OF UINT;
+
+	Ge_stC4Dosing:ARRAY [1..10,1..16] OF REAL;
+	Ge_stB4Dosing:ARRAY [1..10,1..16] OF REAL;
+	Ge_stA4Dosing:ARRAY [1..10,1..16] OF REAL;  (* Engine Load  *)
+
+	Ge_Dosing_PID_Gain:ARRAY [1..8] OF struct_pid_gain;
+	Ge_Dosing_PID_GainArr:ARRAY [1..10,1..16] OF REAL;
+
+	Ge_uiNOXLaw:ARRAY [1..10] OF UINT;
+
+	Ge_stC4NOX:ARRAY [1..10,1..16] OF REAL;
+	Ge_stB4NOX:ARRAY [1..10,1..16] OF REAL;
+	Ge_stA4NOX:ARRAY [1..10,1..16] OF REAL;  (* Engine Load  *)
+
+	Ge_NOX_PID_Gain:ARRAY [1..8] OF struct_pid_gain;
+	Ge_NOX_PID_GainArr:ARRAY [1..10,1..16] OF REAL;
+
+    Ge_stSettingParamArr:ARRAY [1..10,1..16] OF BOOL;
+	Ge_stControlParamArr:ARRAY [1..16,1..16] OF REAL;
+	GE_Low_Sulfur_Fuel_Supplied_value: REAL;
+	Ge_uiLowsulfurLaw:ARRAY [1..10] OF UINT;
+	Ge_stA4Lowsulfur:ARRAY [1..10,1..16] OF REAL;  (* lowsulfur  *)
+	Ge_stB4Lowsulfur:ARRAY [1..10,1..16] OF REAL;
+(*	LP_SETTING:LP_Typ_Set	ting; *)(* ME:LP_Typ; *)
+(*	 *)
+(*	LP_BURNER_SETTING:BURNER_Typ_Setting;*) (* LP_BURNER IO Setting *)
+(*	LP_UDC_SETTING:UDC_Typ_Setting;*) (* LP_UDC IO Setting *)
+(*  *)
+(*	LP_PLAZMA_SETTING:Plazma_Typ_Setting;  *)(*  Plazma burner io definition*)
+(*	CMN_SETTING:Common_Typ_Setting;*)(* Panel Common IO Setting*)
+(*	No1_Supply_SETTING  :PUMP_Typ_Setting;*)(* Supply Pump IO Setting*)
+(*	No2_Supply_SETTING  :PUMP_Typ_Setting;*) (* Supply Pump IO Setting*)
+(*	No1_Transfer  :PUMP_Typ_Setting; *)
+(*	No2_Transfer  :PUMP_Typ_Setting; *)
+
+(*
+	HP_Dosing_PID_Gain:ARRAY [1..8] OF struct_pid_gain;
+	HP_uiDosingLaw:ARRAY [1..10] OF UINT;
+	HP_stC4Dosing:ARRAY [1..10,1..16] OF REAL;
+	HP_stB4Dosing:ARRAY [1..10,1..16] OF REAL;
+	HP_stA4Dosing:ARRAY [1..10,1..16] OF REAL;  (* Engine Load  *)
+	HP_Dosing_PID_GainArr:ARRAY [1..10,1..16] OF REAL;
+    HP_stSettingParamArr:ARRAY [1..10,1..16] OF REAL;
+*)
+END_VAR
+
+

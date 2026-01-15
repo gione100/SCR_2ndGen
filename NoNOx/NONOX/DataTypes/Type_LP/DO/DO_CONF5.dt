@@ -1,0 +1,20 @@
+TYPE DO_CONF5 :
+	STRUCT
+		BlowerSolVVNo33:BOOL;					(*  Ch17*)
+		BlowerSolVVNo34:BOOL;					(*  Ch18*)
+		BlowerSolVVNo35:BOOL;					(*  Ch19*)
+		BlowerSolVVNo36:BOOL;					(*  Ch20*)
+		Spare0:BOOL;							(*  Ch21*)
+		Spare1:BOOL;							(*  Ch22*)
+		SolVV4EgBlowerCopmAir:BOOL;				(*  Ch23*)
+		SolVV4CoolingWater:BOOL;				(*  Ch24*)
+		OilSolVV:BOOL;							(*  Ch25*)
+		PilotOilSolVV:BOOL;						(*  Ch26*)
+		ReturnMainOilSolVV:BOOL;				(*  Ch27*)
+		MainOilSolVV:BOOL;						(*  Ch28*)
+		CompAirSolVV:BOOL;						(*  Ch29*)
+		FDFanSolVV:BOOL;						(*  Ch30*)
+		FlusingSolVV1:BOOL;						(*  Ch31*)
+		FlusingSolVV2:BOOL;						(*  Ch32*)
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,13 @@
+TYPE SUPPLY_REQ :
+STRUCT
+	Request_Main:BOOL;  			(*  Ch1/ total*)
+	Request_LP:BOOL;  			(*  Ch1/ ME LP*)
+	Request_HP:BOOL;  			(*  Ch1/ ME HP*)
+	Request_Manual_1:BOOL;  			(*  Ch1/ ME 1*)
+	Request_Manual_2:BOOL;  			(*  Ch1/ ME 2*)
+	Request_Auto_1:BOOL;  			(*  Ch1/ ME 1*)
+	Request_Auto_2:BOOL;  			(*  Ch1/ ME 2*)
+	Request_GE_All:BOOL;
+	Request_GE:ARRAY [1..10] OF BOOL;				(*  Ch2/ GE 1~10*)
+END_STRUCT
+END_TYPE

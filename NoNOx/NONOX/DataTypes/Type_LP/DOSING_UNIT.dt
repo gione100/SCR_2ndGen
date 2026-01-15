@@ -1,0 +1,9 @@
+TYPE DOSING_UNIT :
+	STRUCT
+		oDosingInletSolVV:BOOL;
+		oDosingAirInletSolVV:BOOL;
+		oDosingPurgingSolVV:BOOL;
+(*		oDosingControlVV:AOCONFIG; *)
+		fPIDEnable:BOOL;
+	END_STRUCT
+END_TYPE

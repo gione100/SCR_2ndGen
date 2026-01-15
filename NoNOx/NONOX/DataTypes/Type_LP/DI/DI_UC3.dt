@@ -1,0 +1,6 @@
+TYPE DI_UC3 :
+	STRUCT
+		Bits : DI_CONF3;
+		Data:WORD;
+	END_STRUCT
+END_TYPE

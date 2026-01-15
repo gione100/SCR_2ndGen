@@ -1,0 +1,12 @@
+TYPE REGENERATION_PARAM :
+	STRUCT
+		RegenerationTimeDelay1:UINT;
+		RegenerationRunTime:UINT;
+		RegenerationTimeDelay3:UINT;
+		rChamberInletTempStable:REAL;
+		rChamberInletTempStableLow:REAL;
+		ChamberInletTempHighHour:UINT;
+		ChamberOutletTempHighHour:UINT;
+		RegenerationPeriod:UINT;	
+	END_STRUCT
+END_TYPE

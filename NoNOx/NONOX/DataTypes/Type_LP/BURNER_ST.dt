@@ -1,0 +1,15 @@
+TYPE BURNER_ST:
+	STRUCT
+		iStatus: BOOL;
+		iReady:BOOL;
+		iRunning:BOOL;
+		iCommonAlarm:BOOL;
+		iMinorAlarm:BOOL;
+
+		oAllowed:BOOL;
+		oOutValue:REAL;
+(*		oUDCInletTemp:AOCONFIG; *)
+(*		oFlowmeter4EG:AOCONFIG; *)
+(*		oEngineLoad:AOCONFIG; *)
+	END_STRUCT
+END_TYPE

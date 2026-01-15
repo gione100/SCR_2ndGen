@@ -1,0 +1,294 @@
+<h1 id="changelog">Changelog</h1>
+<p>All notable changes to this project will be documented in this file.
+This project adheres to <a
+href="https://semver.org/spec/v2.0.0.html">Semantic Versioning</a>.</p>
+<h2 id="section">[2.0.2] - 2025-06-05</h2>
+<h3 id="fixed">Fixed</h3>
+<ul class="incremental">
+<li>Acyclic access to large datapoints</li>
+<li>Downgrade to version 1.9.0</li>
+</ul>
+<h2 id="section-1">[2.0.1] - 2025-05-21</h2>
+<h3 id="fixed-1">Fixed</h3>
+<ul class="incremental">
+<li>Improve synchronization on rpmsg thread startup to make system more
+robust</li>
+</ul>
+<h3 id="changed">Changed</h3>
+<ul class="incremental">
+<li>Several modifications to reduce the package size</li>
+<li>Sign the roothash of the filesystem with HSM secrets</li>
+<li>Update entire bootloader to prepare smaller incremental updates in
+future</li>
+</ul>
+<h2 id="section-2">[2.0.0] - 2025-04-29</h2>
+<h3 id="fixed-2">Fixed</h3>
+<ul class="incremental">
+<li>Consistency of PDOs with array types</li>
+<li>Restarting of m100 sync services</li>
+<li>Inhibit manually configuring module info functions in the
+configurator</li>
+</ul>
+<h3 id="changed-1">Changed</h3>
+<ul class="incremental">
+<li>Update to Buildroot LTS 2025.02</li>
+<li>Update to Linux kernel 6.12.16-rt9-m100u4</li>
+</ul>
+<h2 id="section-3">[1.14.0] - 2025-04-14</h2>
+<h3 id="fixed-3">Fixed</h3>
+<ul class="incremental">
+<li>The freerun mode now correctly updates PDOs on every fieldbus
+cycle</li>
+<li>Reads and writes of oversized datapoints work on multiple
+repetitions</li>
+</ul>
+<h3 id="changed-2">Changed</h3>
+<ul class="incremental">
+<li>Successfully boot even if there is no backplane</li>
+<li>Create a valid misc partition for the production image</li>
+<li>Remove superfluous udev rules for faster startup</li>
+</ul>
+<h2 id="section-4">[1.13.0] - 2025-04-01</h2>
+<h3 id="fixed-4">Fixed</h3>
+<ul class="incremental">
+<li>Handle arrays like strings on complete access</li>
+</ul>
+<h3 id="changed-3">Changed</h3>
+<ul class="incremental">
+<li>Introduce a signed root filesystem</li>
+<li>Update to Linux kernel 6.12.16-rt9-m100u3</li>
+<li>Support dynamic configuration of PDOs (dynamic modules)</li>
+<li>Support transfer of oversized datapointsq</li>
+</ul>
+<h2 id="section-5">[1.12.0] - 2025-02-04</h2>
+<h3 id="fixed-5">Fixed</h3>
+<ul class="incremental">
+<li>Complete access on SDOs of type octet string</li>
+</ul>
+<h3 id="changed-4">Changed</h3>
+<h2 id="section-6">[1.11.0] - 2024-12-10</h2>
+<h3 id="fixed-6">Fixed</h3>
+<ul class="incremental">
+<li>Disable chronyd on default startup</li>
+<li>Defer preparation of modules for being updated</li>
+</ul>
+<h3 id="changed-5">Changed</h3>
+<ul class="incremental">
+<li>Enable update of multi-device modules</li>
+</ul>
+<h2 id="section-7">[1.10.0] - 2024-11-12</h2>
+<h3 id="fixed-7">Fixed</h3>
+<ul class="incremental">
+<li>SCP access for user “diag”</li>
+<li>Conversion of time stamp of the TDO from EtherCAT to Unix time</li>
+</ul>
+<h3 id="changed-6">Changed</h3>
+<ul class="incremental">
+<li>Added the timesync-testing configuration option (for experts
+only!)</li>
+<li>Move all module information files in /run/m100-sio/N/ down one level
+to a separte folder /run/m100-sio/N/module_info/</li>
+</ul>
+<h2 id="section-8">[1.9.0] - 2024-10-16</h2>
+<h3 id="fixed-8">Fixed</h3>
+<ul class="incremental">
+<li>Eliminated errors on updates of long-running stations</li>
+</ul>
+<h3 id="changed-7">Changed</h3>
+<ul class="incremental">
+<li>Support complete access to IO module datapoints</li>
+<li>Update industrial communications SDK to version 09_02_00_15</li>
+<li>Update kernel to version 6.6.52-rt43-m100u18</li>
+</ul>
+<h2 id="section-9">[1.8.0] - 2024-10-04</h2>
+<h3 id="fixed-9">Fixed</h3>
+<ul class="incremental">
+<li>Transmission of m100 dictionary to remote processor is coherent
+without additional sleeps</li>
+<li>Eliminated the performance degradation of acyclic accesses to IO
+modules</li>
+<li>Setting up freerun mode can be done even if the node was configured
+to DC mode before</li>
+</ul>
+<h3 id="changed-8">Changed</h3>
+<ul class="incremental">
+<li>Provide the time distribution object at index 0x10F9/1 for time
+synchronization in freerun mode via chronyd</li>
+<li>Provide additional categories ‘diag’ and ‘info’ for datapoint
+offsets</li>
+<li>Provide the SOC’s unique identifier via the file
+/run/m100-sio/remoteproc0/fb/sci/soc-uid</li>
+<li>Remove unnecessary packages from root filesystem</li>
+<li>Update kernel to version 6.6.52-m100u17-rt43</li>
+<li>Update linuxptp to version v4.0.0-m100.3</li>
+<li>Update Uboot to version 1.6.0</li>
+</ul>
+<h2 id="section-10">[1.7.2] - 2024-08-21</h2>
+<h3 id="fixed-10">Fixed</h3>
+<ul class="incremental">
+<li>Eliminated a race-condition in the RxEOF IRQ handler that caused
+issues on the transition to SAFEOP</li>
+<li>Datapoints for substitute values comply with EtherCAT conformance
+test now</li>
+<li>Make system more resilient against sporadic errors by increasing
+timeouts (update and dictionary transfer)</li>
+<li>Eliminate errors on sync-service stop (and restart)</li>
+<li>Relax the module compatibility check during network startup</li>
+<li>Configuring multiple oversampling datapoints works as expected
+now</li>
+<li>Diagnosis history buffer full check for ACK mode</li>
+</ul>
+<h3 id="changed-9">Changed</h3>
+<ul class="incremental">
+<li>Introduce this Changelog in the module information</li>
+<li>Update kernel to version 6.6.40-rt36-m100u14</li>
+<li>Update Uboot to version 1.4.0</li>
+<li>Port EtherCAT stack from old MCU+ SDK to the new industrial
+communications SDK</li>
+<li>Introduce /run/m100-sio/N/pd_in_data_config,
+/run/m100-sio/N/pd_out_data_config, and
+/run/m100-sio/255/pd_out_dma_config. These files contain the DMA setup
+for each module.</li>
+</ul>
+<h2 id="section-11">[1.6.0] - 2024-05-24</h2>
+<h3 id="fixed-11">Fixed</h3>
+<ul class="incremental">
+<li>Correct offset- and size-checks for process image data such that the
+real maximum sizes can be configured</li>
+</ul>
+<h3 id="changed-10">Changed</h3>
+<ul class="incremental">
+<li>Use an improved eMMC tuning algorithm</li>
+<li>Introduce on-die thermal sensors to the Linux sysfs</li>
+<li>Introduce the on-board thermal sensor to the Linux sysfs</li>
+<li>Migrate to 64-bit error codes</li>
+<li>Export several diagnostic data as SDOs</li>
+<li>Update to Linux kernel 6.6.30-rt30</li>
+<li>Signature verification of permanent module data on boot-up</li>
+</ul>
+<h2 id="section-12">[1.5.0] - 2024-03-15</h2>
+<h3 id="fixed-12">Fixed</h3>
+<ul class="incremental">
+<li>Eliminate more race conditions on module initialization</li>
+<li>The default sync configuration on initial boot-up has to be
+“FreeRUN” (it became “DC” by accident).</li>
+<li>Use the HS200 eMMC capability in U-Boot R5 SPL for successful
+write-back of boot-slot information</li>
+</ul>
+<h3 id="changed-11">Changed</h3>
+<ul class="incremental">
+<li>Provide configurable substitution values for outputs</li>
+<li>Prepare for HSM-backed update package signatures</li>
+<li>No physical addresses are published to the userspace by using DMA
+heap buffers</li>
+</ul>
+<h2 id="section-13">[1.3.6] - 2024-07-24</h2>
+<h3 id="changed-12">Changed</h3>
+<ul class="incremental">
+<li>The eMMC tuning algorithm of U-Boot has been updated to the current
+state, ensuring stable boot processes at 60°C for all units</li>
+</ul>
+<h3 id="fixed-13">Fixed</h3>
+<ul class="incremental">
+<li>Restarting the m100-siod service during operation now works reliably
+as well</li>
+</ul>
+<h2 id="section-14">[1.3.5] - 2024-06-11</h2>
+<h3 id="fixed-14">Fixed</h3>
+<ul class="incremental">
+<li>Eliminated a race-condition in the RxEOF IRQ handler that caused
+issues on the transition to SAFEOP</li>
+</ul>
+<h2 id="section-15">[1.3.4] - 2024-04-11</h2>
+<h3 id="fixed-15">Fixed</h3>
+<ul class="incremental">
+<li>Correct offset- and size-checks for process image data such that the
+real maximum sizes can be configured</li>
+</ul>
+<h3 id="changed-13">Changed</h3>
+<ul class="incremental">
+<li>Use an improved eMMC tuning algorithm</li>
+<li>Introduce on-die thermal sensors to the Linux sysfs</li>
+</ul>
+<h2 id="section-16">[1.3.3] - 2024-03-15</h2>
+<h3 id="fixed-16">Fixed</h3>
+<ul class="incremental">
+<li>Use the HS200 eMMC capability in U-Boot R5 SPL for successful
+write-back of boot-slot information</li>
+</ul>
+<h3 id="changed-14">Changed</h3>
+<ul class="incremental">
+<li>Prepare for HSM-backed update package signatures</li>
+</ul>
+<h2 id="section-17">[1.3.2] - 2024-03-06</h2>
+<h3 id="fixed-17">Fixed</h3>
+<ul class="incremental">
+<li>The default sync configuration on initial boot-up has to be
+“FreeRUN” (it became “DC” by accident).</li>
+</ul>
+<h3 id="changed-15">Changed</h3>
+<ul class="incremental">
+<li>Revert to the complete U-Boot update, as the partial update causes
+compatibility issues.</li>
+</ul>
+<h2 id="section-18">[1.3.1] - 2024-02-23</h2>
+<h3 id="fixed-18">Fixed</h3>
+<ul class="incremental">
+<li>Eliminate more race conditions on module initialization</li>
+</ul>
+<h3 id="changed-16">Changed</h3>
+<ul class="incremental">
+<li>Provide configurable substitution values for outputs</li>
+<li>Only update the non-SPL part of U-Boot</li>
+</ul>
+<h2 id="section-19">[1.3.0] - 2024-02-02</h2>
+<h3 id="fixed-19">Fixed</h3>
+<ul class="incremental">
+<li>Eliminate a race condition on module initialization (unfortunately
+there are still sporadic errors on soft-reboots of the node)</li>
+</ul>
+<h3 id="changed-17">Changed</h3>
+<ul class="incremental">
+<li>Implement A/B boot mechanism for U-Boot</li>
+</ul>
+<h2 id="section-20">[1.2.0] - 2024-01-26</h2>
+<h3 id="fixed-20">Fixed</h3>
+<ul class="incremental">
+<li>Revise sync interaction between m100-node-ethercat and m100-sio</li>
+<li>2nd NEC no longer comes into sync if the connection between the NECs
+is repeatedly interrupted</li>
+<li>Implement A/B boot mechanism for U-Boot (preparations, WIP)</li>
+<li>Update of IO modules with a Secure NEC fails (preparations,
+WIP)</li>
+</ul>
+<h2 id="section-21">[1.1.0] - 2024-01-12</h2>
+<h3 id="fixed-21">Fixed</h3>
+<ul class="incremental">
+<li>M100 Device Protocol - Serial number of IO modules not present
+(ES-5798)</li>
+<li>Received configuration must be verified against plugged modules
+(including versions) (ES-5684)</li>
+<li>Segfault with helpers_diag_printframe (ES-5242)</li>
+<li>Data point for “locate” function (ES-5613)</li>
+<li>DMA table not optimal for large (oversampling) data points
+(ES-5786)</li>
+<li>Slave starts after master reboot; sync error occurs after 2 minutes.
+Cycle time: 2300us</li>
+<li>Access rights to data points (via shell) (MSA-985)</li>
+<li>Linux path for siod virtual file system must not be /data</li>
+<li>FoE accesses should not be able to “escape” from their top-level
+directory even with relative paths</li>
+<li>Configure sync engines with negative numbers for input-side</li>
+<li>Incorrect values in CoE timestamp object 0x10f8</li>
+</ul>
+<h3 id="changed-18">Changed</h3>
+<ul class="incremental">
+<li>Transition to buildroot version 2023.02.x</li>
+<li>Transition to buildroot version Linux Kernel 6.6.0 rt15</li>
+</ul>
+<h2 id="section-22">[1.0.0] - 2023-11-29</h2>
+<h3 id="fixed-22">Fixed</h3>
+<ul class="incremental">
+<li>Error with multiple connection interruptions between DC Master and
+DC Slave (ES-5713)</li>
+</ul>

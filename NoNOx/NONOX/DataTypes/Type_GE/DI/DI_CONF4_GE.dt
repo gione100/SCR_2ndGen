@@ -1,0 +1,20 @@
+TYPE DI_CONF4_GE :
+	STRUCT
+		Engine_Running:BOOL;  		(*  Ch1*)
+		SCR_Allowed_Start:BOOL;		(*  Ch2*)
+		SCR_Allowed_Stop:BOOL;		(*  Ch3*)
+		SCR_Remote_Mode:BOOL;		(*  Ch4*)
+		NOx_Common_Alarm:BOOL;		(*  Ch5*)
+		Engage_SCR:BOOL;			(*  Ch6*)
+		Bypass_Remote_Mode:BOOL;	(*  Ch7*)
+		RSV_Open:BOOL;				(*  Ch8*)
+		RSV_Close:BOOL;				(*  Ch9*)
+		RBV_Open:BOOL;				(*  Ch10*)
+		RBV_Close:BOOL;				(*  Ch11*)
+		Spare1:BOOL;				(*  Ch12*)
+		Spare2:BOOL;				(*  Ch13*)
+		Spare3:BOOL;				(*  Ch14*)
+		Spare4:BOOL;				(*  Ch15*)
+		Spare5:BOOL;				(*  Ch16*)
+	END_STRUCT
+END_TYPE

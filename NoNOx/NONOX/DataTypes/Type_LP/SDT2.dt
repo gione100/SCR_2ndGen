@@ -1,0 +1,18 @@
+(*
+	Description: SDT Structured Data time
+	by MJKIM 2019-04-04
+*)
+
+TYPE SDT2 :
+	STRUCT
+		YEAR : INT;
+		MONTH : INT;
+		DAY : INT;
+		WEEKDAY : INT;
+		HOUR : INT;
+		MINUTE : INT;
+		SECOND : INT;
+		MS : INT;
+		SAMPLETIME:DINT;
+	END_STRUCT
+END_TYPE

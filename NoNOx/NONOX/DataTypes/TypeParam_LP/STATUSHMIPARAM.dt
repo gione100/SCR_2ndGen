@@ -1,0 +1,20 @@
+TYPE STATUSHMIPARAM :
+	STRUCT
+			option01:BOOL;  (* with EGB :=1, without :=0*)
+			option02:BOOL; (* Cooling continue is default option  *)
+			option03:BOOL; (* 1=Urea tank No. 2 is used for S147s only, 0= Urea tank is only 1  *)
+			option04:BOOL; (* MGO pump No. 2 is used or  *)
+		 	option05:BOOL;(*Burner FO Run signal pulse type*)
+		 	option06:BOOL; (* for 2940s, RTV is different EG line *)
+		 	option07:BOOL;(* for Dosing commissioning mode  *)
+		 	option08:BOOL;		(*  with nox sensor*)
+			option09:BOOL; (*  Linear Calibration is enabled flag   Control Type 1*)
+		 	option10:BOOL;(*  Burner F.O. check   Control Type 2 *)
+		 	option11:BOOL;(* HiLS operation for simulation *)
+		 	option12:BOOL; (*  Venting manual flag for SH909s <-- old PIDControlType1*)
+		 	option13:BOOL; (* Chamber in/out Temp SD delay off*)
+		 	option14:BOOL; (*  SiLS Operation flag *)
+		 	option15:BOOL;(* 1=blower continuously on at sealing mode, 0=blower on/off control at sealing mode  *)
+			option16:BOOL;(*   Disable EG Mass flow control for EGB-BV  *)
+	END_STRUCT
+END_TYPE

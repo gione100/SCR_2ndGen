@@ -1,0 +1,20 @@
+TYPE MANMODE2 :
+	STRUCT
+		PCW_DO_MAN_Update:BOOL;
+		PCW_AO_MAN_Update:BOOL;
+		PCW_AO_Range_Update:BOOL;
+		PCW_DI_MAN_Update:BOOL;
+		PCW_AI_MAN_Update:BOOL;
+		PCW_AI_Range_Update:BOOL;
+		PCW_AI_Limit_Update:BOOL;
+		zSpare0:BOOL;
+		zSpare1:BOOL;
+		zSpare2:BOOL;
+		zSpare3:BOOL;
+		zSpare4:BOOL;
+		zSpare5:BOOL;
+		MGOPumpNo:BOOL;
+		Factory_Reset:BOOL;
+		Load_Commissioning_Setting:BOOL;
+	END_STRUCT
+END_TYPE

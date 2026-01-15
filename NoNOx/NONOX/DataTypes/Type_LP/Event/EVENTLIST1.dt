@@ -1,0 +1,20 @@
+TYPE EVENTLIST1 :
+	STRUCT
+		AllFlowThroughSCROn:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		AllFlowThroughSCROff:BOOL;
+		No1SupplyPumpRemoteOn:BOOL;
+		No1SupplyPumpRemoteOff:BOOL;
+		No2SupplyPumpRemoteOn:BOOL;
+		No2SupplyPumpRemoteOff:BOOL;
+		No1SupplyPumpRun:BOOL;
+		No1SupplyPumpStop:BOOL;
+		No2SupplyPumpRun:BOOL;
+		No2SupplyPumpStop:BOOL;
+		ReducingAgentInjAvailableOn:BOOL;
+		ReducingAgentInjAvailableOff:BOOL;
+		LowSulfurSuppliedOn:BOOL;
+		LowSulfurSuppliedOff:BOOL;
+		CmnAlarmOn:BOOL;
+		CmnAlarmOff:BOOL;
+	END_STRUCT
+END_TYPE

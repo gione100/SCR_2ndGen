@@ -1,0 +1,7 @@
+TYPE DOSING_PARAM :
+	STRUCT
+		FlushingTimeDelay1: UINT;
+		FlushingTimeDelay2:UINT;
+		CoolingTime:UINT;
+	END_STRUCT
+END_TYPE

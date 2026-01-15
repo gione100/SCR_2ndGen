@@ -1,0 +1,22 @@
+TYPE GE_SYSTEMALARM :
+	STRUCT
+		Emergency_Stop_from_Panel:BOOL;
+		Emergency_Stop_from_Bridge:BOOL;
+		Emergency_Stop_from_ECR:BOOL;
+		Emergency_Stop:BOOL; (*_from_AMS*)
+		POWER_Fail:BOOL;
+		Emergency_Power_Fail:BOOL;
+		DC_Low_Insulation:BOOL;
+		UPS_Power_Fail:BOOL;
+		PSU4SystemPowerFail:BOOL;
+		PSU4ValvePowerFail:BOOL;
+		FanPowerFail:BOOL;
+		DCBatteryPowerTrip:BOOL;
+		No1_NOx_sensor_alarm:BOOL;
+		No2_NOx_sensor_alarm:BOOL;
+		No3_NOx_sensor_alarm:BOOL;
+		No4_NOx_sensor_alarm:BOOL;
+
+
+	END_STRUCT
+END_TYPE

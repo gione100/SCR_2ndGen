@@ -1,0 +1,45 @@
+TYPE HP_SET_UPDATE :
+(*
+	Description: ME HPSCR's setting Update parameters
+	by MJKIM 2019-04-04
+*)
+	STRUCT
+	(* Calibration*)
+	(* Dosing flowrate Target calibration parameter*)
+	bDosingFlowrate:BOOL;
+	(* Mass flowrate Target calibration parameter*)
+	bMassFlowrate:BOOL;
+
+	(*  PID gain parameters*)
+	bEGB_BV_PID_Gain:BOOL;
+	bDosing_PID_Gain:BOOL;
+	bBSV_PID_Gain:BOOL;
+	bBlower_PDT_PID_Gain:BOOL;
+	bBlower_Flow_PID_Gain:BOOL;
+	
+	(* PARM. setup*)
+	(*  flowrate Target setting parameter*)
+	bflowrateParam:BOOL;
+	
+	(*  Dosing Ready setting parameter*)
+	bDosingReadyParam:BOOL;
+
+	(*  Flushing setting parameter*)
+	bFlushingParam:BOOL;
+
+	(*  Sootblowing setting parameter*)
+	bSootBlowParam:BOOL;
+
+	(*  Common setting parameter*)
+	bCommonParam:BOOL;
+
+	(*  Option Param*)
+	bControlParam:BOOL; (*  Parameter for JP option*)
+	
+	bFileReload:BOOL;  (*  control sig. for file load at booting *)
+	bFileReloadRun:BOOL; (* Status sig. for file loading *) 
+	
+	bFileSave:BOOL;  (* control sig. for file save *)
+	bFileSaveRun:BOOL;  (*Status sig. for file saving *)	
+	END_STRUCT
+END_TYPE

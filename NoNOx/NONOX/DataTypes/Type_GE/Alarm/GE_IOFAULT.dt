@@ -1,0 +1,10 @@
+TYPE GE_IOFAULT :
+	STRUCT
+		(*40318_0*)RSV_Fault:BOOL;
+		(*40318_1*)RBV_Fault:BOOL;
+		(*40318_2*)ChamberInletTempLow:BOOL;
+		(*40318_3*)ChamberTempDiffBig:BOOL;
+				NOx_compensation_timeout:BOOL;
+
+	END_STRUCT
+END_TYPE

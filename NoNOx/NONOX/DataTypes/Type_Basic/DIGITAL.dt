@@ -1,0 +1,11 @@
+TYPE DIGITAL :
+	STRUCT
+		VAL		:	BOOL;	(* INPUT VALUE				*)
+		SV		:	BOOL;	(* SET VALUE				*)
+		CON		:	BOOL;	(* AUTO/MANUAL CONTROL		*)
+		TAG		:	STRING;	(* TAG NAME 				*)
+		DES		:	STRING;	(* DESCRIPTION 				*)
+		MOD_NO	:	STRING;	(* MODULE NO 				*)
+		PV		:	BOOL;	(* PRESENT VALUE / 16 Times Moving Average 	*)
+	END_STRUCT
+END_TYPE

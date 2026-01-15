@@ -1,0 +1,21 @@
+TYPE IOFAULT1 : (*LP Logical alarm 1 mjkim 20200109*)
+	STRUCT
+		(*40318_0*)ASV_Fault:BOOL;
+		(*40318_1*)BTV_Fault:BOOL;
+		(*40318_2*)RSV_Fault:BOOL;
+		(*40318_3*)RBV_Fault:BOOL;
+		(*40318_4*)EGB_SV_Fault:BOOL;
+		(*40318_5*)RTV_Fault:BOOL;
+		(*40318_6*)BSV_Fault:BOOL;
+		(*40318_7*)
+		(*40318_8*)
+		(*40318_9*)
+		(*40318_10*)EGB_BV_Fault:BOOL;
+		(*40318_11*)ExtVVReadyFail:BOOL;
+		(*40318_12*)ChamberInletTempLow:BOOL;
+		(*40318_13*)ChamberTempDiffBig:BOOL;
+		(*40319_14*)
+		(*40319_15*)
+
+	END_STRUCT
+END_TYPE

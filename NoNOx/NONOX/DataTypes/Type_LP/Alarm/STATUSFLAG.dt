@@ -1,0 +1,21 @@
+TYPE STATUSFLAG :
+	STRUCT
+		VentingActive:BOOL;  (* Auto :=1, Manual :=0*)
+		RegenerationActive:BOOL;
+		HeatingEGActive:BOOL;
+		StandbyHeatActive:BOOL;
+		DosingSystemReady:BOOL;
+		UreaInjectionActive:BOOL;
+		SootBlowingActive:BOOL;
+		SealingActive:BOOL;
+		CoolingActive:BOOL;
+		DosingSetpointActive:BOOL;
+		DosingRunningActive:BOOL;
+		AlarmStatus:BOOL;
+		GE_AlarmStatus:BOOL;
+		FlushingActive:BOOL;
+		HeartBeatFlag:BOOL;
+		ExtVVReady:BOOL;
+		EngineStop:BOOL;
+	END_STRUCT
+END_TYPE

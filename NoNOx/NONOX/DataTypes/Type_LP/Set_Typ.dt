@@ -1,0 +1,11 @@
+TYPE Set_Typ :
+	STRUCT
+		
+	Name	:	STRING[120];	(* I/O Name					*)
+
+	HV		:	REAL;	(* MAX VALUE 				*)
+	LV		:	REAL;	(* MIN VALUE 				*)
+	VAL		:	REAL;	(* Real Value				*)
+	EN		:   BOOL;   (* Enable/Disable *)
+	END_STRUCT
+END_TYPE

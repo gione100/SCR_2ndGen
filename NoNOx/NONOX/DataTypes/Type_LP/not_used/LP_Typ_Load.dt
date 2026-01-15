@@ -1,0 +1,146 @@
+(*
+	Description: ME LPSCR's structure
+	by MJKIM 2019-04-04
+*)
+TYPE LP_Typ_Load :
+	STRUCT
+	(*	ASV_Open                     :DI_Typ ;
+		ASV_Close                    :DI_Typ ;
+		BTV_Open                     :DI_Typ ;
+		BTV_Close                    :DI_Typ ;
+		RSV_Open                     :DI_Typ ;
+		RSV_Close                    :DI_Typ ;
+		RBV_Open                     :DI_Typ ;
+		RBV_Close                    :DI_Typ ;
+		EGB_SV_Open                  :DI_Typ ;
+		EGB_SV_Close                 :DI_Typ ;
+
+		Enable_Reducing_Agent        :DI_Typ ;
+		Engage_SCR                   :DI_Typ ;
+		Engine_Running               :DI_Typ ;
+		Low_Sulfur_Supplied          :DI_Typ ;
+		Regeneration_Start           :DI_Typ ;
+		Standby_Heat_Start           :DI_Typ ;
+		Emcy_Stop_Panel               :DI_Typ ;
+		Emcy_Stop_Local              :DI_Typ ;
+		DO_Test						 :DO_Typ ;
+		DI_Test						 :DI_Typ ;
+
+		ASV_Open_Cmd                 :DO_Typ ;
+		BTV_Open_Cmd                 :DO_Typ ;
+		RSV_Open_Cmd                 :DO_Typ ;
+		RBV_Open_Cmd                 :DO_Typ ;
+		EGB_SV_Open_Cmd              :DO_Typ ;
+		Dosing_System_Ready          :DO_Typ ;
+		Reducing_Agent_Available     :DO_Typ ;
+		Ext_Valve_Sys_Ready          :DO_Typ ;
+		All_Flow_Through             :DO_Typ ;
+		Regeneration_Active          :DO_Typ ;
+		Dosing_Sys_Flush_Seq_Running :DO_Typ ;
+		SCR_Common_Alarm             :DO_Typ ;
+		Catalyst_Diagnosis_Active    :DO_Typ ;
+
+		Dosing_Urea_Inlet_Sol_VV     :DO_Typ ;
+		Dosing_Air_Inlet_Sol_VV      :DO_Typ ;
+		Dosing_Purging_Sol_VV        :DO_Typ ;
+		Regeneration_Ready_AMS       :DO_Typ ;
+		Regeneration_Running_AMS     :DO_Typ ;
+		Standby_Heat_Ready_AMS       :DO_Typ ;
+		Standby_Heat_Running_AMS     :DO_Typ ;
+		SCR_Auto_Mode_AMS            :DO_Typ ;
+		Dosing_Running_AMS           :DO_Typ ;
+		Local_Stop_AMS               :DO_Typ ;
+		SCR_Common_Alarm_AMS         :DO_Typ ;
+		Burner_FO_Run_AMS            :DO_Typ ;
+		Burner_FO_Stop_AMS           :DO_Typ ;
+		Burner_FO_No2_Run_AMS        :DO_Typ ;
+		Burner_FO_No2_Stop_AMS       :DO_Typ ;
+		
+		
+		Blower_No1_Sol_VV            :DO_Typ ;
+		Blower_No2_Sol_VV            :DO_Typ ;
+		Blower_No3_Sol_VV            :DO_Typ ;
+		Blower_No4_Sol_VV            :DO_Typ ;
+		Blower_No5_Sol_VV            :DO_Typ ;
+		Blower_No6_Sol_VV            :DO_Typ ;
+		Blower_No7_Sol_VV            :DO_Typ ;
+		Blower_No8_Sol_VV            :DO_Typ ;
+		Blower_No9_Sol_VV            :DO_Typ ;
+		Blower_No10_Sol_VV           :DO_Typ ;
+		Blower_No11_Sol_VV           :DO_Typ ;
+		Blower_No12_Sol_VV           :DO_Typ ;
+		Blower_No13_Sol_VV           :DO_Typ ;
+		Blower_No14_Sol_VV           :DO_Typ ;
+		Blower_No15_Sol_VV           :DO_Typ ;
+		Blower_No16_Sol_VV           :DO_Typ ;
+		Blower_No17_Sol_VV           :DO_Typ ;
+		Blower_No18_Sol_VV           :DO_Typ ;
+		Blower_No19_Sol_VV           :DO_Typ ;
+		Blower_No20_Sol_VV           :DO_Typ ;
+		Blower_No21_Sol_VV           :DO_Typ ;
+		Blower_No22_Sol_VV           :DO_Typ ;
+		Blower_No23_Sol_VV           :DO_Typ ;
+		Blower_No24_Sol_VV           :DO_Typ ;
+		Blower_No25_Sol_VV           :DO_Typ ;
+		Blower_No26_Sol_VV           :DO_Typ ;
+		Blower_No27_Sol_VV           :DO_Typ ;
+		Blower_No28_Sol_VV           :DO_Typ ;
+		Blower_No29_Sol_VV           :DO_Typ ;
+		Blower_No30_Sol_VV           :DO_Typ ;
+		Blower_No31_Sol_VV           :DO_Typ ;
+		Blower_No32_Sol_VV           :DO_Typ ;
+		Blower_No33_Sol_VV           :DO_Typ ;
+		Blower_No34_Sol_VV           :DO_Typ ;
+		Blower_No35_Sol_VV           :DO_Typ ;
+		Blower_No36_Sol_VV           :DO_Typ ;*)
+	
+		BSV_Feedback                 :AI_Typ ;
+		RTV_Feedback                 :AI_Typ ;
+		EGB_Feedback                 :AI_Typ ;
+		RTV_PDT                      :AI_Typ ;
+		Blower_Air_Inlet_PT          :AI_Typ ;
+		Dosing_Urea_Outlet_PT        :AI_Typ ;
+		Dosing_Air_Inlet_PT          :AI_Typ ;
+		Dosing_Air_Outlet_PT         :AI_Typ ;
+		Chamber_Inlet_Temp           :AI_Typ ;
+		Chamber_Outlet_Temp          :AI_Typ ;
+		Chamber_PDT                  :AI_Typ ;
+		Dosing_Urea_Inlet_PT         :AI_Typ ;
+		RBV_PDT                      :AI_Typ ;
+		BSV_Setpoint                 :AO_Typ ;
+		RTV_Setpoint                 :AO_Typ ;
+		EGB_Setpoint                 :AO_Typ ;
+		Reducing_Agent_Feedback      :AO_Typ ;
+		Dosing_Control_VV            :AO_Typ ;
+
+		Flowmeter_For_Exhaust_gas    :AI_Typ ;
+		Temperature_For_Exhaust_gas  :AI_Typ ;
+		Engine_Load                  :AI_Typ ;
+		Reducing_Agent_Setpoint      :AI_Typ ;
+		Dosing_Urea_Flowmeter        :AI_Typ ;
+		Nox_Concentration            :AI_Typ ;
+
+(*		Chamber_Inlet_Temp_TP        :Disp_Typ ;
+		MassFlowRate				 :Disp_Typ ;
+
+		SootBlowerOpStatus			 :INT;  (*  soot blower operation status display*)
+		Net1_Fail					 :BOOL:=0;	(* added for Network fail for redundancy com.*)
+		Net2_Fail					 :BOOL:=0;  (* added for Network fail for redundancy com.*)
+		Alarm :ARRAY [1..20] OF Bit_Typ;
+		Warning:Bit_Typ;
+		Event :ARRAY [1..20] OF Bit_Typ;
+
+		PROCESS_SCR:LP_PROC_DOSING; (*  Process status for SCR*)
+
+		NUM							:STRING:='ME';
+		OP_Status					:INT;(*  Operation status*)
+  	    OP_Hour						:INT;(*  Operation Hour.*)
+		OP_Min						:INT;(*  Operation Min.*)
+		OP_Sec						:INT;(*  Operation Sec.*)
+		Interlock_NO				:INT;(*  Interlock number.*)
+		Manual_NO					:INT;(*  Manual number.*)
+
+
+*)
+	END_STRUCT
+END_TYPE

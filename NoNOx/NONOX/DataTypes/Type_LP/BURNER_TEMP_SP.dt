@@ -1,0 +1,15 @@
+TYPE BURNER_TEMP_SP :
+	STRUCT
+		BurnerTemp4Dosing: REAL;
+		BurnerTemp4Regeneration: REAL;
+		HighSP4Regeneration:REAL;
+		LowSP4Regeneration:REAL;
+		ChamberInletTempMax4Regeneration:REAL;
+		ChamberInletTempMin4Regeneration:REAL;
+		BurnerTemp4StandbyHeat: REAL;
+		HighSP4StandbyHeat:REAL;
+		LowSP4StandbyHeat:REAL;
+		ChamberInletTempMax4StandbyHeat:REAL;
+		ChamberInletTempMin4StandbyHeat:REAL;
+	END_STRUCT
+END_TYPE

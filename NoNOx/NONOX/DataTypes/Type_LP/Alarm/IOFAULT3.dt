@@ -1,0 +1,8 @@
+TYPE IOFAULT3 : (*LP Logical alarm 2 mjkim 20200109*)
+	STRUCT
+		(*40319_0*) BSV_deviation_alarm:BOOL;
+		(*40319_1*) EGB_BV_deviation_alarm:BOOL;
+		(*40319_2*) RTV_deviation_alarm:BOOL;
+
+	END_STRUCT
+END_TYPE

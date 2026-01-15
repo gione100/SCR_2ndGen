@@ -1,0 +1,45 @@
+TYPE BURNER_Typ :
+	STRUCT
+		Burner_Ready             :DI_Typ ;  (*  DI Burner Ready *)
+		Burner_Running           :DI_Typ ;  (*  DI Burner Running *)
+		Burner_Common_Alarm      :DI_Typ ;  (*  DI Burner Common Alarm N/C *)
+		Burner_Minor_Alarm       :DI_Typ ;  (*  DI Burner Common Alarm N/C *)
+		Blower_Ready             :DI_Typ ;  (*  DI Blower Ready *)
+		Blower_Running           :DI_Typ ;  (*  DI Blower Running *)
+		Blower_Common_Alarm      :DI_Typ ;  (*  DI Blower Common Alarm N/C *)
+		Blower_Minor_Alarm       :DI_Typ ;  (*  DI Blower Common Alarm N/C *)
+		Burner_FO_Pump_Run	:DI_Typ;
+		NO1_Burner_FO_Pump_Run	:DI_Typ;
+		NO2_Burner_FO_Pump_Run	:DI_Typ;
+		NO1_Burner_FO_Pump_Abnormal	:DI_Typ;
+		NO2_Burner_FO_Pump_Abnormal	:DI_Typ;
+		NO1_Burner_FO_Pump_Standby	:DI_Typ;
+		NO2_Burner_FO_Pump_Standby	:DI_Typ;
+		iBlower_Reset             :DI_Typ ;  (*  DI Blower Reset Cmd *)
+
+		Burner_FO_Run_Request       :DO_Typ ;
+
+		Blower_Allowed           :DO_Typ ;  (*  DO Blower Allowed Cmd *)
+		Blower_Reset             :DO_Typ ;  (*  DO Blower Reset Cmd *)
+		Burner_Allowed           :DO_Typ ;  (*  DO Burner Allowed Cmd *)
+		Burner_FO_Enable         :DO_Typ ;  (*  DO Burner F.O. Enabled Cmd *)
+
+		Emcy_Stop_For_Burner_Fuel_Pump:DO_Typ; (*Emcy_Stop_For_Burner_Fuel_Pump*)
+		Emcy_Stop_For_Burner:DO_Typ;
+		Emcy_Stop_For_Blower:DO_Typ;
+		Burner_Feedback          	:AI_Typ ;  (*  AI Burner Temp. Feedback *)
+		Burner_FO_Rate           	:AI_Typ ;  (*  AI Burner F.R Rate l/hr *)
+		Blower_Feedback           	:AI_Typ ;  (*  AI Blower Speed Feedback Hz *)
+		Burner_Setpoint           	:AO_Typ ;  (*  AO Burner Temp. Setpoint *)
+		oUdc_Inlet_Temp_Average   	:AO_Typ ;  (*  AO to Burner EG Temp. *)
+		oFlowmeter_For_Exhaust_gas	:AO_Typ ;  (*  AO to Burner EG flowrate *)
+		oMain_Engine_Load         	:AO_Typ ;  (*  AO to Burner Engine Load *)
+		Blower_Setpoint           	:AO_Typ ;  (*  AO Blower Speed Setpoint Hz *)
+
+		bMgoPumpAutomode:BOOL; (*  Regeneration operation mode Auto/Manual*)
+		bMgoPumpManStart:BOOL; (*  Standby Heat manual start command*)
+		bMgoPumpManStop:BOOL; (*  Standby Heat manual stop command*)
+		bMgoPumpNo:BOOL; (*  Mgo Pump Number *)
+		
+	END_STRUCT
+END_TYPE

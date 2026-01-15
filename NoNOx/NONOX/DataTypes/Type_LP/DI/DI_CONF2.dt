@@ -1,0 +1,20 @@
+TYPE DI_CONF2 :
+	STRUCT
+		BurnerReady:BOOL;  				(*  Ch1*)
+		BurnerRunning:BOOL;				(*  Ch2*)
+		BurnerCommonAlarm:BOOL;			(*  Ch3*)
+		BlowerReady:BOOL;				(*  Ch4*)
+		BlowerRunning:BOOL;				(*  Ch5*)
+		BlowerCommonAlarm:BOOL;			(*  Ch6*)
+		BurnerMinorAlarm:BOOL;			(*  Ch7*)
+		BlowerMinorAlarm:BOOL;			(*  Ch8*)
+		PowerFail:BOOL;					(*  Ch9*)
+		EmergencyPowerFail:BOOL;		(*  Ch10*)
+		DCLowInsulation:BOOL;			(*  Ch11*)
+		UPSPowerFail:BOOL;				(*  Ch12*)
+		PSU4SystemPowerFail:BOOL;		(*  Ch13*)
+		PSU4valvePowerFail:BOOL;		(*  Ch14*)
+		FanPowerFail:BOOL;				(*  Ch15*)
+		AlarmACK:BOOL;					(*  Ch16*)
+	END_STRUCT
+END_TYPE

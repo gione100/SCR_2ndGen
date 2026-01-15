@@ -1,0 +1,68 @@
+(*
+	Description: ME LPSCR's setting Inital parameters
+	by MJKIM 2019-04-04
+*)
+TYPE LP_SET_Typ :
+	STRUCT
+	(* Calibration*)
+	(* Dosing flowrate Target calibration parameter*)
+	uiDosingLaw:UINT;
+	stC4Dosing:ARRAY [1..16] OF Set_Typ;
+	stB4Dosing:ARRAY [1..16] OF Set_Typ;
+	stA4Dosing:ARRAY [1..16] OF Set_Typ;  (* Engine Load  *)
+	(* Mass flowrate Target calibration parameter*)
+	uiMassFlowLaw:UINT;
+	stC4MassFlowrateArr:ARRAY [1..16] OF Set_Typ;
+	stB4MassFlowrateArr:ARRAY [1..16] OF Set_Typ;
+	
+	(*  PID gain parameters*)
+	EGB_BV_PID_GainArr:ARRAY [1..16] OF Set_Typ;
+	Dosing_PID_GainArr:ARRAY [1..16] OF Set_Typ;
+	BSV_PID_GainArr:ARRAY [1..16] OF Set_Typ;
+	Blower_PDT_PID_GainArr:ARRAY [1..16] OF Set_Typ;
+	Blower_Flow_PID_GainArr:ARRAY [1..16] OF Set_Typ;
+
+	(* PARM. setup*)
+	(*  Burner temp setting parameter*)
+	BurnerSetPointArr:ARRAY [1..16] OF Set_Typ;
+	
+	(*  Blower speed setting parameter*)
+	BlowerSetPointArr:ARRAY [1..16] OF Set_Typ;
+	
+	(*  flowrate Target setting parameter*)
+	flowrateParamArr:ARRAY [1..16] OF Set_Typ;
+
+	(*  Process Parm. setup *)
+	(*  Venting setting parameter*)
+	stVentingParamArr:ARRAY [1..16] OF Set_Typ;
+	
+	(*  Regeneration setting parameter*)
+	stRegenerationParamArr:ARRAY [1..16] OF Set_Typ;
+
+	(*  Dosing Ready setting parameter*)
+	stDosingReadyParamArr:ARRAY [1..16] OF Set_Typ;
+
+	(*  Flushing setting parameter*)
+	stFlushingParamArr:ARRAY [1..16] OF Set_Typ;
+
+	(*  Sootblowing setting parameter*)
+	stSootBlowParamArr:ARRAY [1..16] OF Set_Typ;
+
+	(*  Common setting parameter*)
+	stCommonParamArr:ARRAY [1..16] OF Set_Typ;
+
+	
+	(*  Option Param*)
+	stControlParam:ARRAY [1..16] OF Set_Typ_Bool; (*  Parameter for LP option*)
+
+	(*  Option Param*)
+	stHMIParam:ARRAY [1..16] OF Set_Typ_Bool; (*  Parameter for LP option*)
+	(*  System Param*)
+	stSystemParam:ARRAY [1..16] OF Set_Typ_Bool; (*  Parameter for LP and HP System*)
+	
+	UpdateFlag:LP_SET_UPDATE;  (*   Update flag for setup parameter*)
+	
+	SWVersion:ARRAY [1..6] OF INT; 
+	
+	END_STRUCT
+END_TYPE

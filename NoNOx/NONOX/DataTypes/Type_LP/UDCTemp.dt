@@ -1,0 +1,10 @@
+TYPE UDCTemp :
+	STRUCT
+		TempOld:ARRAY [1..3] OF REAL;
+		Temp:ARRAY [1..3] OF REAL;
+		fFault:ARRAY [1..5] OF BOOL;
+		fInhibit:ARRAY [1..5] OF BOOL;
+		iCnt:INT;
+		
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,7 @@
+TYPE IO_RANGE_PARAM :
+STRUCT
+	Dosing_Urea_Flowmeter_HV:REAL;
+	Reducing_Agent_Setpoint_HV:REAL;
+	Reducing_Agent_Feedback_HV:REAL;
+END_STRUCT
+END_TYPE

@@ -1,0 +1,21 @@
+TYPE EVENTLIST3 :
+	STRUCT
+		ASVOpen:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		ASVClose:BOOL;
+		BTVOpen:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BTVClose:BOOL;
+		RSVOpen:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		RSVClose:BOOL;
+		RBVOpen:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		RBVClose:BOOL;
+		EGB_SVOpen:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		EGB_SVClose:BOOL;
+
+		RTVFullOpen:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		RTVFullClose:BOOL;
+		BSVFullOpen:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BSVFullClose:BOOL;
+		EGB_BVFullOpen:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		EGB_BVFullClose:BOOL;
+	END_STRUCT
+END_TYPE

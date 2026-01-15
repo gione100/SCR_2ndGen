@@ -1,0 +1,20 @@
+TYPE DO_CONF3 :
+	STRUCT
+		BlowerSolVVNo01:BOOL;
+		BlowerSolVVNo02:BOOL;
+		BlowerSolVVNo03:BOOL;
+		BlowerSolVVNo04:BOOL;
+		BlowerSolVVNo05:BOOL;
+		BlowerSolVVNo06:BOOL;
+		BlowerSolVVNo07:BOOL;
+		BlowerSolVVNo08:BOOL;
+		BlowerSolVVNo09:BOOL;
+		BlowerSolVVNo10:BOOL;
+		BlowerSolVVNo11:BOOL;
+		BlowerSolVVNo12:BOOL;
+		BlowerSolVVNo13:BOOL;
+		BlowerSolVVNo14:BOOL;
+		BlowerSolVVNo15:BOOL;
+		BlowerSolVVNo16:BOOL;
+	END_STRUCT
+END_TYPE

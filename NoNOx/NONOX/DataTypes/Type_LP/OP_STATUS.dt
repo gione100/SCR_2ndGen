@@ -1,0 +1,25 @@
+(*
+	Description: Operating Status of LPSCR process
+	by MJKIM 2019-04-04
+*)
+
+TYPE OP_STATUS :
+	STRUCT
+		PrepareReady:BOOL;
+		StandbyHeat:BOOL;  (* Auto :=1, Manual :=0*)
+		Ready:BOOL;
+		VentingSealing:BOOL;
+		Regeneration:BOOL;
+		HeatingByEG:BOOL;
+		DosingReady:BOOL;
+		UreaInjection:BOOL;
+		SCRStop:BOOL;
+		DosingReadyStop:BOOL;
+		HeatingByEGStop:BOOL;
+		RegenerationStop:BOOL;
+		EmergencyStop:BOOL;
+		zSapre1:BOOL;
+		zSpare2:BOOL;
+	    zSpare3:BOOL; 
+	END_STRUCT
+END_TYPE

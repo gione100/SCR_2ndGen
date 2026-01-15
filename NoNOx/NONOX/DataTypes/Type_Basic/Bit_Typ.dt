@@ -1,0 +1,24 @@
+TYPE Bit_Typ :
+(*
+	Description: structure for Bit Address
+	by MJKIM 2019-03-27
+*)
+	STRUCT
+		Bit0:BOOL;
+		Bit1:BOOL;
+		Bit2:BOOL;
+		Bit3:BOOL;
+		Bit4:BOOL;
+		Bit5:BOOL;
+		Bit6:BOOL;
+		Bit7:BOOL;
+		Bit8:BOOL;
+		Bit9:BOOL;
+		Bit10:BOOL;
+		Bit11:BOOL;
+		Bit12:BOOL;
+		Bit13:BOOL;
+		Bit14:BOOL;
+		Bit15:BOOL;
+	END_STRUCT
+END_TYPE

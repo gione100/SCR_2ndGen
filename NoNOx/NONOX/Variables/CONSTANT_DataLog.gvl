@@ -1,0 +1,13 @@
+VAR_GLOBAL CONSTANT
+	gLoggingInterval		:	INT				:= 1;						(* second 				*)
+	gMaxSavedDayFiles		:	INT				:= 10;						(* Day    				*)
+	gMinimumFreeMediaSpace	:	INT				:= 10000;					(* Kbyte				*)
+	gLoggerDataFileName		: 	STRING(30)		:= 'HiNoNOx_DataLog_';		(* File Head 			*)
+	gLoggerDataDirectory	: 	STRING(30)		:= '/cfc0_1/Logger_data/';	(* Data Save Directory	*)
+	gDestDirectory			:   STRING(30)		:= '/usbBulk0/';			(* Backup Directory		*)
+END_VAR
+
+VAR_GLOBAL
+	SupplyPumpAuto_value: BOOL;
+	N: BOOL;
+END_VAR

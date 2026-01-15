@@ -1,0 +1,8 @@
+TYPE MEM_Typ :
+STRUCT
+	timSCRRunningTotal:TIME;
+	timRegenerationLast:TIME;
+	iUreaConsumptionTotal:UDINT;
+	iUreaConsumptionNow:UDINT;
+END_STRUCT
+END_TYPE

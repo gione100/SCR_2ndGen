@@ -1,0 +1,50 @@
+TYPE GE_SET_Typ :
+STRUCT
+
+(* Calibration*)
+	(* Dosing flowrate Target calibration parameter*)
+	uiDosingLaw:UINT;
+	uiDosingLawFlag  :WORD;
+	stA4Dosing:ARRAY [1..16] OF Set_Typ;  (* Engine Load  *)
+	stB4Dosing:ARRAY [1..16] OF Set_Typ;
+	stC4Dosing:ARRAY [1..16] OF Set_Typ;
+
+	uiLowsulfurLaw:UINT;
+	uiLowsulfurLawFlag  :WORD;
+	stA4Lowsulfur:ARRAY[1..16] OF Set_Typ;	(* Low sulfur value  *)
+	stB4Lowsulfur:ARRAY[1..16] OF Set_Typ;	(* Chamber inlet temp LowLow value  *)
+
+	uiNOXLaw:UINT;
+	uiNOXLawFlag  :WORD;
+	stA4NOX:ARRAY[1..16] OF Set_Typ;
+	stB4NOX:ARRAY[1..16] OF Set_Typ;
+	stC4NOX:ARRAY[1..16] OF Set_Typ;
+
+	NOX_PID_GainArr:ARRAY [1..16] OF Set_Typ;
+	(* Mass flowrate Target calibration parameter*)
+(*	uiMassFlowLaw:UINT;
+	stC4MassFlowrateArr:ARRAY [1..16] OF Set_Typ;
+	stB4MassFlowrateArr:ARRAY [1..16] OF Set_Typ;
+*)
+	(*  PID gain parameters*)
+
+	Dosing_PID_GainArr:ARRAY [1..16] OF Set_Typ;
+
+	(* PARM. setup*)
+
+	(*  Process Parm. setup *)
+	(*  Dosing Ready setting parameter*)
+	stDosingReadyParamArr:ARRAY [1..16] OF Set_Typ;
+
+	(*  Option Param*)
+	stControlParam:ARRAY [1..16] OF Set_Typ_Bool; (*  Parameter for option*)
+
+	(*  System Param*)
+(*	stSystemParam:ARRAY [1..16] OF Set_Typ_Bool; *) (*  Parameter for System*)
+
+	UpdateFlag:GE_SET_UPDATE;  (*   Update flag for setup parameter*)
+
+
+
+END_STRUCT
+END_TYPE

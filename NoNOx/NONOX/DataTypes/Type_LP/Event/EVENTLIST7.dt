@@ -1,0 +1,9 @@
+TYPE EVENTLIST7 :
+	STRUCT
+
+		BurnerMinorAlarmOn:BOOL;
+		BurnerMinorAlarmOff:BOOL;
+		USPEmergencyStop:BOOL;
+
+	END_STRUCT
+END_TYPE

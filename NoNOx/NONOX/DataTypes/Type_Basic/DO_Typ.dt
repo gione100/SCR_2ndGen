@@ -1,0 +1,22 @@
+TYPE DO_Typ :
+	STRUCT
+		
+	Tag		:	STRING[50];	(* TAG NAME *)
+	Name	:	STRING[255];	(* I/O Name	*)
+	ID		:	INT; (* CH. ID	*)
+	Typ		:	STRING[20];	(* Type of I/O *)
+	MoNo	:	INT;	(* Module Number *)
+	SlNo	:	INT;	(* Slot Number *)
+	ChNo	:	INT;	(* Channel Number *)
+	Unit	:	STRING[20];	(* UNIT *)
+	Man		:	BOOL;	(* AUTO/Manual CONTROL *)
+	SET		:	BOOL;	(* Mode Change Set	*)
+	VAL		:	BOOL;	(* Hardware OUTPUT VALUE	*)
+	PV		:	BOOL;	(* PRESENT VALUE *)
+	SV		:	BOOL;	(* manual SET VALUE	*)
+	AV		:	BOOL;	(* Auto SET VALUE *)
+	DLY		:	REAL;	(* Delay time *)
+	Alm		:	BOOL;	(* alarm*)
+	REV		:   BOOL;   (* Reverse output *)	
+	END_STRUCT
+END_TYPE

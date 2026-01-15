@@ -1,0 +1,11 @@
+TYPE STANDBYHEAT_PARAM :
+	STRUCT
+		rUDCinletTempMaxDeviation:REAL;
+		StandbyHeatTimeDelay1:WORD;
+		BurnerMaxRunTime4Alarm:WORD;
+		FlowrateStableTimeDelay4Burner:WORD;
+		FlowrateStableDeviation4Burner:REAL;
+		rDiameter1:REAL;  (* Burner pipe diameter for mass flowrate calculation *)
+		rDiameter2:REAL;  (* Burner orifis diameter for mass flowrate calculation *)
+	END_STRUCT
+END_TYPE

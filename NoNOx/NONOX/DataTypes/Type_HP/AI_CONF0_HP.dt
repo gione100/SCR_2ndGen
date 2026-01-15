@@ -1,0 +1,23 @@
+TYPE AI_CONF0_HP :
+(*HP AI channel list
+refernece document: AI list of tab hp_type
+*)
+	STRUCT
+			Reducing_Agent_Setpoint		:BOOL; (*  Ch1*)(*reducing agent setpoint=dosing setpoint*)
+			Supply_Urea_Inlet_PT		:BOOL;(*  Ch2*)
+			Supply_Urea_Outlet_PT		:BOOL;(*  Ch3*)
+			Dosing_Urea_Flowmeter		:BOOL;(*  Ch4*)
+			Dosing_Urea_Inlet_PT		:BOOL;(*  Ch5*)
+			Dosing_Urea_Outlet_PT		:BOOL;(*  Ch6*)
+			Dosing_Air_Inlet_PT			:BOOL;(*  Ch7*)
+			Dosing_Air_Outlet_PT		:BOOL;(*  Ch8*)
+			Soot_blower_air_inlet_PT1	:BOOL;(*  Ch9*)
+			Soot_blower_air_inlet_PT2	:BOOL;(*  Ch10*)
+			Soot_blower_air_inlet_PT3	:BOOL;(*  Ch11*)
+			Soot_blower_air_inlet_PT4	:BOOL;(*  Ch12*)
+			Chamber_Inlet_Temp			:BOOL;(*  Ch13*)
+			Chamber_Outlet_Temp			:BOOL;(*  Ch14*)
+			Chamber_PDT					:BOOL;(*  Ch15*)
+			supply_urea_temp			:BOOL;(*  Ch16*)
+	END_STRUCT
+END_TYPE

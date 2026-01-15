@@ -1,0 +1,20 @@
+TYPE PCW_DI_CONF :
+	STRUCT
+		fInhiBOOL:BOOL;
+		fInterlock:BOOL;
+		Status:BOOL;
+		Status_Man:BOOL;
+		zspa1:BOOL;
+		zspa2:BOOL;
+		fAuto_Flag:BOOL;
+		fOutputUpdate:BOOL;
+		zspa3:BOOL;
+		zspa4:BOOL;
+		zspa5:BOOL;
+		zspa6:BOOL;
+		zspa7:BOOL;
+		zspa8:BOOL;
+		zspa9:BOOL;
+		zspa10:BOOL;
+	END_STRUCT
+END_TYPE

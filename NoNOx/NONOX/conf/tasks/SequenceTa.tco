@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="ISO-8859-1"?><TaskConfiguration:Task xmlns:TaskConfiguration="http://www.bachmann.info/TaskConfiguration" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" priority="69">
+    <type xsi:type="TaskConfiguration:CyclicType">
+        <interval value="100"/>
+        <ptp active="false">
+            <interval value="0"/>
+        </ptp>
+    </type>
+    <watchdog active="false">
+        <interval value="100"/>
+    </watchdog>
+    <programs>
+        <program href="#ref:SequenceTask"/>
+    </programs>
+</TaskConfiguration:Task>

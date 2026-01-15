@@ -1,0 +1,20 @@
+TYPE HMICMDOP :
+	STRUCT
+		No1SupplyPumpStart:BOOL;
+		No1SupplyPumpStop:BOOL;
+		No2SupplyPumpStart:BOOL;
+		No2SupplyPumpStop:BOOL;
+		CoolingStart:BOOL;
+		CoolingStop:BOOL;
+		BurnerManual:BOOL;
+		BurnerFOEnable:BOOL;
+		BurnerAllowwed:BOOL;
+		BurnerDOUpdate:BOOL;
+		BurnerAOUpdate:BOOL;
+		BlowerManual:BOOL;
+		BlowerAllowed:BOOL;
+	    BlowerReset:BOOL;
+		BlowerDOUpdate:BOOL;
+		BlowerAOUpdate:BOOL;	
+	END_STRUCT
+END_TYPE

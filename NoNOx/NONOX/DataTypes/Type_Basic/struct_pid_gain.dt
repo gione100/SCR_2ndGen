@@ -1,0 +1,14 @@
+TYPE struct_pid_gain :
+	STRUCT
+	Kp : REAL;			(* Variable: Proportional output  *)
+	Ki : REAL;			(* Variable: Integral output  *)
+	Kd : REAL;			(* Variable: Derivative output  *)
+	Settling_Error : REAL; (*		// Variable: Error Deviation Minimum value for control *)
+	MaxUpdate : REAL;	(*		// Parameter: Maximum output update *)
+	MinUpdate : REAL;	(*		// Parameter: Minimum output update *)
+	Error_Window_Max : REAL;(*		// Variable: output update Rate change deviation *)
+	Error_Window_Min : REAL;	(*  Variable: output update Rate change deviation  *)
+	MaxOutput:REAL; (*  Output Max value *) 
+	MinOutput:REAL; (*  Output Min value *)	
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,20 @@
+TYPE AI_CONF1 :
+	STRUCT
+		UDCInletTemp1:BOOL;  
+		UDCInletTemp2:BOOL;
+		UDCInletTemp3:BOOL;
+		UDCOutletTemp:BOOL;
+		UDCInletTempMean:BOOL;
+		FM4EGGas:BOOL;
+		EGGasTemp:BOOL;
+		BurnerFOComsumption:BOOL;
+		BurnerFB:BOOL;
+		BlowerFB:BOOL;
+		MainEngineLoad:BOOL;
+		ReducingAgentSP:BOOL;
+		NOxConcentration:BOOL;
+		spare0:BOOL;
+		SupplyUreaTemp:BOOL;
+		Spare1:BOOL;
+	END_STRUCT
+END_TYPE

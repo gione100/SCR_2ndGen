@@ -1,0 +1,20 @@
+TYPE DI_CONF1 :
+	STRUCT
+		RegenerationStart:BOOL;  		(*  Ch17*)
+		StandbyHeatStart:BOOL;			(*  Ch18*)
+		UreaTankLevelLow:BOOL;			(*  Ch19*)
+		UreaTankLevelLowLow:BOOL;		(*  Ch20*)
+		ESDBridge:BOOL;					(*  Ch21*)
+		ESDECR:BOOL;					(*  Ch22*)
+		UreaTankTempHIHI:BOOL;					(*  Ch23*)
+		SupplyUreaInletPDS:BOOL;		(*  Ch24*)
+		No1SupplyPumpRemote:BOOL;		(*  Ch25*)
+		No1SupplyPumpAbnormal:BOOL;		(*  Ch26*)
+		No1SupplyPumpRunning:BOOL;		(*  Ch27*)
+		No2SupplyPumpRemote:BOOL;		(*  Ch28*)
+		No2SupplyPumpAbnormal:BOOL;		(*  Ch29*)
+		No2SupplyPumpRunning:BOOL;		(*  Ch30*)
+		RegenerationStop:BOOL;	(*  Ch31*)
+		StandbyHeatStop:BOOL;					(*  Ch32*)
+	END_STRUCT
+END_TYPE

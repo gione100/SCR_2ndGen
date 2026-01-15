@@ -1,0 +1,66 @@
+TYPE AI_Typ :
+(*
+	Description: structure for Analog Input
+	by MJKIM 2019-03-27
+*)
+
+	STRUCT
+		
+	Tag		:	STRING[50];	(* TAG NAME 				*)
+	Name	:	STRING[255];	(* I/O Name					*)
+	ID		:	INT;
+	Typ		:	STRING[20];	(* Type of I/O				*)
+	MoNo	:	INT;	(* Module Number			*)
+	SlNo	:	INT;	(* Slot Number				*)
+	ChNo	:	INT;	(* Channel Number			*)
+	Unit	:	STRING[20];	(* UNIT 					*)
+	Man		:	BOOL;	(* AUTO/Manual CONTROL		*)
+	SET		:	BOOL;	(* Mode Change Set			*)
+	SCD		:	REAL;	(* Scale Factor				*)
+	VAL		:	REAL;	(* Hardware INPUT VALUE				*)
+	rVAL	:	DINT;   (*  Law input value *)
+	PV		:	REAL;	(* PRESENT VALUE for Logic 	*)
+	SV		:	REAL;	(* Manual SET VALUE				*)
+	AV		:	REAL;	(* ACTIVE VALUE / 16 Times Moving Average, Hardware INput 	*)
+	HV		:	REAL;	(* MAX VALUE 				*)
+	LV		:	REAL;	(* MIN VALUE 				*)
+	DLY		:	REAL;	(* Delay time				*)
+	VHH		:	REAL;	(* HIGH-HIGH VALUE			*)
+	VHI		:	REAL;	(* HIGH VALUE				*)
+	VLO		:	REAL;	(* LOW	VALUE				*)
+	VLL		:	REAL;	(* LOW-LOW VALUE			*)
+	DLY_HH	:	REAL;	(* Delay time for HH Alarm	*)
+	DLY_HI	:	REAL;	(* Delay time for HH Alarm	*)
+	DLY_LO	:	REAL;	(* Delay time for HH Alarm	*)
+	DLY_LL	:	REAL;	(* Delay time for HH Alarm	*)
+	(*DLY_UNSP:   REAL; (*Unsuppress time delay*)
+	DLY_SHD: REAL; (*After pop up Alarm and time delay , Shutdown or some action, IF no time delay -> 0 *)
+mjkim 20190724
+*)
+
+	ENA_HH	:	BOOL;	(* Alarm Enable Flag for HH *)
+	ENA_HI	:	BOOL;	(* Alarm Enable Flag for HI *)
+	ENA_LO	:	BOOL;	(* Alarm Enable Flag for LO *)
+	ENA_LL	:	BOOL;	(* Alarm Enable Flag for LL *)
+	ENA_SF	:	BOOL;	(* Inhibit sensor alarm     *)
+	ENA_SP	:	BOOL;	(* Suppress sensor alarm    *)
+	ENA_RA	:	BOOL;	(* Range limit use flag    *)
+
+
+
+	PRV		:	REAL;	(* Present Real Signal Value*)
+	PSV		:	REAL;	(* Present Set Signal Value *)
+	HSF		:	BOOL;	(* High-High 2 Alarm Active 	*)
+	HH		:	BOOL;	(* High-High Alarm Active 	*)
+	HI		:	BOOL;	(* High Alarm Active 		*)
+	LO		:	BOOL;	(* Low Alarm Active 		*)
+	LL		:	BOOL;	(* Low-Low Alarm Active	 	*)
+	SF		:	BOOL;	(* Sensor Fault 			*)
+	HH_Temp		:	BOOL;	(* High-High Alarm Active 	*)
+	HI_Temp		:	BOOL;	(* High Alarm Active 		*)
+	LO_Temp		:	BOOL;	(* Low Alarm Active 		*)
+	LL_Temp		:	BOOL;	(* Low-Low Alarm Active	 	*)
+	SF_Temp		:	BOOL;	(* Sensor Fault 			*)
+	SP_OPT	:	INT;	(* default 0: suppress on, 1: HI,HH only suppress on, 2: LO,LL only suppress on	*)
+	END_STRUCT
+END_TYPE

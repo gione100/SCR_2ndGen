@@ -1,0 +1,32 @@
+TYPE IO_Set_Typ :
+	STRUCT
+		Tag		:	STRING[50];	(* TAG NAME 				*)
+		Name	:	STRING[255];	(* I/O Name					*)
+		ID		:	INT;(* Channel ID *)
+		Typ		:	STRING[20];	(* Type of I/O				*)
+		MoNo	:	INT;	(* Module Number			*)
+		SlNo	:	INT;	(* Slot Number				*)
+		ChNo	:	INT;	(* Channel Number			*)
+		Unit	:	STRING[20];	(* UNIT 					*)
+		SCD		:	REAL;	(* Scale Factor				*)
+		HV		:	REAL;	(* MAX VALUE 				*)
+		LV		:	REAL;	(* MIN VALUE 				*)
+		DLY		:	REAL;	(* Delay time				*)
+		VHH		:	REAL;	(* HIGH-HIGH VALUE			*)
+		VHI		:	REAL;	(* HIGH VALUE				*)
+		VLO		:	REAL;	(* LOW	VALUE				*)
+		VLL		:	REAL;	(* LOW-LOW VALUE			*)
+		DLY_HH	:	REAL;	(* Delay time for HH Alarm	*)
+		DLY_HI	:	REAL;	(* Delay time for HH Alarm	*)
+		DLY_LO	:	REAL;	(* Delay time for HH Alarm	*)
+		DLY_LL	:	REAL;	(* Delay time for HH Alarm	*)
+		ENA_HH	:	BOOL;	(* Alarm Enable Flag for HH *)
+		ENA_HI	:	BOOL;	(* Alarm Enable Flag for HI *)
+		ENA_LO	:	BOOL;	(* Alarm Enable Flag for LO *)
+		ENA_LL	:	BOOL;	(* Alarm Enable Flag for LL *)
+		ENA_SF	:	BOOL;	(* Inhibit sensor alarm     *)
+		ENA_SP	:	BOOL;	(* Suppress sensor alarm    *)
+
+		
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,17 @@
+TYPE SAVV :
+	STRUCT
+		iValveOpen:BOOL;
+		iValveClose:BOOL;
+		iValveStatus:INT;(* valve on/off status display *)(*STATUS ADD NUMBER 2*)
+		oValveCmd:BOOL;
+		oValveCmdAuto:BOOL;
+		oValveCmdMan:BOOL;
+		fReverse:BOOL;
+		fValveStatus:VALVESTATUS_UC;(*  0: run=1, stop=0, 1: Open=1,Close =0, 15:Fault=1, normal=0; *)
+		fOpTime:UINT; 
+		fRunTime:UINT;
+		fRunTime2:UINT;
+		fRunTime3:UINT;
+
+	END_STRUCT
+END_TYPE

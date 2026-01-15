@@ -1,0 +1,13 @@
+TYPE SYSTEMALARM2 : (*common system alarm mjkim 20200109*)
+	STRUCT
+
+			POWER_Fail:BOOL;
+			DC_Low_Insulation:BOOL;
+			UPS_Power_Fail:BOOL;
+			PSU4SystemPowerFail:BOOL;
+			PSU4ValvePowerFail:BOOL;
+			FanPowerFail:BOOL;
+(*40302_2*)	Supply_Urea_Temp_HIHI:BOOL;
+(*40302_5*)	Supply_Urea_Level_HIHI:BOOL;
+	END_STRUCT
+END_TYPE

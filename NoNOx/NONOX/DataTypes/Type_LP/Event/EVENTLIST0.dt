@@ -1,0 +1,20 @@
+TYPE EVENTLIST0 :
+	STRUCT
+		ReducingAgentOn:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		ReducingAgentOff:BOOL;
+		EngageSCROn:BOOL;
+		EngageSCROff:BOOL;
+		RegenerationStart:BOOL;
+		RegenerationStop:BOOL;
+		StandbyHeatStart:BOOL;
+		StandbyHeatStop:BOOL;
+		DosingSystemReadyOn:BOOL;
+		DosingSystemReadyOff:BOOL;
+		ValveSystemReadyOn:BOOL;
+		ValveSystemReadyOff:BOOL;
+		SCRControlAutoSelect:BOOL;
+		SCRControlManualSelect:BOOL;
+		SUPPLYAutoSelect:BOOL;
+		SUPPLYManualSelect:BOOL;
+	END_STRUCT
+END_TYPE

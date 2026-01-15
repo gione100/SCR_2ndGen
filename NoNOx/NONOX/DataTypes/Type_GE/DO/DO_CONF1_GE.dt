@@ -1,0 +1,20 @@
+TYPE DO_CONF1_GE :
+	STRUCT
+		SCR_Ready:BOOL;						(*  Ch1*)
+		Tier3_Active:BOOL;					(*  Ch2*)
+		Dosing_Urea_Sol_vv:BOOL;			(*  Ch3*)
+		Dosing_Air_Sol_vv:BOOL;				(*  Ch4*)
+		Dosing_Purging_Sol_vv:BOOL;			(*  Ch5*)
+		Soot_Blowing_vv_1:BOOL;				(*  Ch6*)
+		Soot_Blowing_vv_2:BOOL;				(*  Ch7*)
+		Soot_Blowing_vv_3:BOOL;				(*  Ch8*)
+		Soot_Blowing_vv_4:BOOL;				(*  Ch9*)
+		spare10:BOOL;						(*  Ch10*)
+		spare11:BOOL;						(*  Ch11*)
+		spare12:BOOL;						(*  Ch12*)
+		spare13:BOOL;						(*  Ch13*)
+		GE_SCR_Common_Alarm:BOOL;				(*  Ch14*)
+		GE_SCR_Emcy_Stopped:BOOL;			(*  Ch15*)
+		spare16:BOOL;						(*  Ch16*)
+	END_STRUCT
+END_TYPE

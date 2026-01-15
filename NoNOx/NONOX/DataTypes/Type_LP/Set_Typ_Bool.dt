@@ -1,0 +1,7 @@
+TYPE Set_Typ_Bool :
+	STRUCT
+	Name	:	STRING[255];	(* I/O Name					*)
+	VAL		:	BOOL;	(* Bool Value				*)
+	EN		:   BOOL;   (* Enable/Disable *)	
+	END_STRUCT
+END_TYPE

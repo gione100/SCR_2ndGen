@@ -1,0 +1,16 @@
+(*
+	Description: Value list From Engine to LPSCR
+	by MJKIM 2019-04-04
+*)
+TYPE ERCS : (*Engine room control system*)
+	STRUCT
+		iEngageSCR:BOOL;
+		iReducingAgentAllowed:BOOL;
+(*		oDosingReady:BOOL; *)
+(*		oDosingEnabled:BOOL; *)
+(*		oReducingAgentFB:AOCONFIG; *)
+		oExtValveSysReady:BOOL;
+		oAllFlowThroughSCR:BOOL;
+		oRegenerationActive:BOOL;
+	END_STRUCT
+END_TYPE

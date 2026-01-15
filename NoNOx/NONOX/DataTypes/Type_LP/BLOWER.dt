@@ -1,0 +1,14 @@
+TYPE BLOWER :
+	STRUCT
+		iStatus: BOOL;
+		iReady:BOOL;
+		iRunning:BOOL;
+		iCommonAlarm:BOOL;
+		iMinorAlarm:BOOL;
+
+	    fOpMode:WORD;
+
+		oOutValue:REAL;
+		oAllowed:BOOL;
+	END_STRUCT
+END_TYPE

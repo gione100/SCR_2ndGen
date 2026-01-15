@@ -1,0 +1,695 @@
+<?xml version="1.0" encoding="ASCII"?>
+<symbolconfig:symbol-table xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:symbolconfig="http://www.bachmann.at/plc/configuration/symbolconfig" gvlDefaultFlag="YYYYY" pouDefaultFlag="NNNNN" processImageDefaultFlag="NNNNN" libGvlDefaultFlag="NNNNN">
+  <symbolconfig:libs>
+    <children xsi:type="symbolconfig:LibContainer" name="DataLogg_plc">
+      <children xsi:type="symbolconfig:LibGvl" flags="NNYYY" name="DataLogger_Memory"/>
+      <children xsi:type="symbolconfig:LibGvl" flags="NNYYY" name="EventLog"/>
+      <children xsi:type="symbolconfig:LibGvl" flags="NNYYY" name="Globale_Variablen"/>
+    </children>
+    <children xsi:type="symbolconfig:LibContainer" name="oscat_basic_332_SC">
+      <children xsi:type="symbolconfig:LibGvl" flags="YYYYY" name="Constants"/>
+      <children xsi:type="symbolconfig:LibGvl" flags="YYYYY" name="Globale_Variablen">
+        <symbolconfig:variable flags="YYYYY" name="LANGUAGE"/>
+        <symbolconfig:variable flags="YYYYY" name="LOCATION"/>
+        <symbolconfig:variable flags="YYYYY" name="PHYS"/>
+        <symbolconfig:variable flags="YYYYY" name="MATH"/>
+        <symbolconfig:variable flags="YYYYY" name="SETUP"/>
+      </children>
+      <children xsi:type="symbolconfig:LibGvl" flags="YYYYY" name="Setup_Data"/>
+    </children>
+  </symbolconfig:libs>
+  <symbolconfig:processimage/>
+  <symbolconfig:pousAndGvls>
+    <children xsi:type="symbolconfig:container" name="POUs">
+      <children xsi:type="symbolconfig:container" name="LP_Basic_Function">
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="AIO_Limit"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="BLINK"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="BunerFOMonitoringProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="CheckSensorAlarm"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Check_AI_Sensor"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AlarmCondition_131010"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AlarmCondition_2277"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AlarmCondition_3097"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AlarmCondition_DW"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AlarmCondition_NTS"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_ShutdownCondition"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_UnsuppressCondition"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Convert2BitTyp"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="ConvertBit2Word"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Convert_EventBit2Word"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Count_BitStatus"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="DICheck4SupplyPump"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="MEAN"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="MGOPumpOperation"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="MGOPumpOperation_3097"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Mio_GetValueAI"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Mio_GetValueDI"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="old_Check_AlarmCondition"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="old_SAVV_Update"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="POSVALVE_CHECK_FB_Goback0"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="POSVALVE_CHECK_FB_Goback100"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="POSVALVE_Update"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="RPC_ResetMod"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SAVALVE_CHECK_FB"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SAVV_Update_Goback_close"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SAVV_Update_Goback_open"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SAVV_Update_Reverse_Goback_close"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SAVV_Update_Reverse_Goback_open"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Set_Law_Flag"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Set_Sol_VV"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="TIME2HR"/>
+      </children>
+      <children xsi:type="symbolconfig:container" name="CMN_Basic_Library">
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="AO_CONVERSION"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="AO_LawConvert"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="AO_MEAN_CONVERT"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="BIT_COUNT2"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="CheckFalling"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="CheckRising"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="CNT_TO_SDT"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HOURMIN2TIME"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="MEAN_AI"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="MEAN_REAL"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="pid_reg4_calc_1"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="pid_reg4_calc_1_minus"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="PUTBIT"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="TILP_TO_SDT_S"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Time_TO_SDT_S"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="WORD2TIME"/>
+      </children>
+      <children xsi:type="symbolconfig:container" name="LP_PID_Control">
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="BlowerFlow_PID_Control"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Blower_PID_Control"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="BSV_PID_Control"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Dosing_PID_Control"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="EGB_BV_PID_Control"/>
+      </children>
+      <children xsi:type="symbolconfig:container" name="LP_SequenceTask">
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="BurnerRunProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="CoolingProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="DosingReadyProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="DosingUnitRunningProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FlushingProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HeatingEGProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="InterfaceCheckOkay"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LP_Operating_Status"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="oldSootBlowingProcess2"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="RegenerationProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="RegenerationRunProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SealingProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SootBlowingProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="StandbyHeatProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="StandbyHeatRunProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="UreaInjectionProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="UreaTankInterlockProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="UreaTankMonitoringProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="ValveInitialProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="VentingProcess"/>
+      </children>
+      <children xsi:type="symbolconfig:container" name="GE_Process_Control">
+        <children xsi:type="symbolconfig:container" name="GE_SequenceTask">
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="BypassStart_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="BypassStart_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="BypassStart_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="BypassStart_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="BypassStop_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="BypassStop_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="BypassStop_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="BypassStop_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CoolingFB_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CoolingFB_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CoolingFB_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CoolingFB_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="DosingUnitRunningFB"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FlushingFB_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FlushingFB_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FlushingFB_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FlushingFB_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GE_Operating_Status_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GE_Operating_Status_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GE_Operating_Status_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GE_Operating_Status_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="InterfaceCheckOkayFB_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="InterfaceCheckOkayFB_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="InterfaceCheckOkayFB_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="InterfaceCheckOkayFB_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SootBlowingFB_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SootBlowingFB_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SootBlowingFB_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SootBlowingFB_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="UreaInjectionFB_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="UreaInjectionFB_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="UreaInjectionFB_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="UreaInjectionFB_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="VV_Update_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="VV_Update_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="VV_Update_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="VV_Update_NO4"/>
+        </children>
+        <children xsi:type="symbolconfig:container" name="GE_PRG">
+          <children xsi:type="symbolconfig:container" name="Alarm">
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CheckSensorAlarm_GE"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AI_Sensor_GE1"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AI_Sensor_GE2"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AI_Sensor_GE3"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AI_Sensor_GE4"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AlarmCondition_GE1"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AlarmCondition_GE2"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AlarmCondition_GE3"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_AlarmCondition_GE4"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_ShutdownCondition_GE1"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_ShutdownCondition_GE2"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_ShutdownCondition_GE3"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_ShutdownCondition_GE4"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_UnsuppressCondition_GE1"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_UnsuppressCondition_GE2"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_UnsuppressCondition_GE3"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Check_UnsuppressCondition_GE4"/>
+            <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Count_BitStatus_GE"/>
+          </children>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="DosingPidFB_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="DosingPidFB_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="DosingPidFB_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="DosingPidFB_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="HMIDownload_GE_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="HMIDownload_GE_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="HMIDownload_GE_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="HMIDownload_GE_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="ModbusUpdateGE"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="ModbusUpdateSettingGE"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="NOX_FB_GE_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="ReloadSettingGE"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Set_Law_FlagFB"/>
+        </children>
+        <children xsi:type="symbolconfig:container" name="OLD">
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="EventCheckFB"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GE_Operating_Status"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="old_BypassStart"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="old_BypassStop"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="old_Check_ShutdownCondition_GE"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="old_Check_UnsuppressCondition_GE"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="old_CoolingFB"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="old_FlushingFB"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="old_HMIDownload_GE_FB"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="old_InterfaceCheckOkayFB"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="old_old_Check_AlarmCondition_GE"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="old_SootBlowingFB2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="old_UreaInjectionFB"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="VV_Update"/>
+        </children>
+      </children>
+      <children xsi:type="symbolconfig:container" name="IO_Update">
+        <children xsi:type="symbolconfig:container" name="LP">
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CheckIOStatus"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="DI_Check"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="DI_Conversion"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="EventCheck"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="GetAIValue"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GetDIValue_m1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GetDIValue_m2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Output_Update"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SetAOValue"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SetDOValue"/>
+        </children>
+        <children xsi:type="symbolconfig:container" name="GE">
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CheckIO_GE_No1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CheckIO_GE_No2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CheckIO_GE_No3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CheckIO_GE_No4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="GetInValue_No1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GetInValue_No2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GetInValue_No3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GetInValue_No4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SetOutValue_No1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SetOutValue_No2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SetOutValue_No3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SetOutValue_No4"/>
+        </children>
+        <children xsi:type="symbolconfig:container" name="CMN">
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="DI_Conversion_GE"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GetAIValue_CMN"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="GetDIValue_CMN"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SetDOValue_CMN"/>
+        </children>
+      </children>
+      <children xsi:type="symbolconfig:pou" flags="NNYYY" name="CheckIO_Sec"/>
+      <children xsi:type="symbolconfig:container" name="CMN_xData_Log">
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Data_Log"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="prg_LoggerData"/>
+      </children>
+      <children xsi:type="symbolconfig:container" name="CMN_Supply_Pump">
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="delayfunc"/>
+        <children xsi:type="symbolconfig:container" name="Function">
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="No1PumpStartProcess"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="No1PumpStopProcess"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="No2PumpStartProcess"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="No2PumpStopProcess"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SupplyUnitChangeOverProcess"/>
+        </children>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SupplyPumpMonitoringProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SupplyPumpShutdownProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SupplyPumpStartProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SupplyPumpStopProcess"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SupplyUnitRunningProcess"/>
+      </children>
+      <children xsi:type="symbolconfig:container" name="Init_Parameter">
+        <children xsi:type="symbolconfig:container" name="IO_Setting">
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadIOSettings_GE_1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadIOSettings_GE_2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadIOSettings_GE_3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadIOSettings_GE_4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadIOSettings_GE_CMN"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="FirstLoadIOSettings_LP_old"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_GE_1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_GE_2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_GE_3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_GE_4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_GE_CMN"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_LP"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_LP_131010"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_LP_2277"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_LP_3024"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_LP_3097"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_LP_DW2495"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadIOSettings_LP_NTS"/>
+        </children>
+        <children xsi:type="symbolconfig:container" name="Option_setting">
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadOption"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadOption_for_131010"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadOption_for_2277"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadOption_for_3024"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadOption_for_3097"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadOption_for_DW2495"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadOption_for_HMI"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadOption_for_NTS"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="FirstLoadOption_GE"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadOption"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadOption_GE"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadOption_HMI"/>
+        </children>
+        <children xsi:type="symbolconfig:container" name="Param_Setting">
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="First_Init_Param_GE_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="First_Init_Param_GE_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="First_Init_Param_GE_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="First_Init_Param_GE_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="First_Init_Param_LP"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadParam_GE_NO1"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadParam_GE_NO2"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadParam_GE_NO3"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadParam_GE_NO4"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadParam_LP"/>
+          <children xsi:type="symbolconfig:pou" flags="NNNNN" name="old_FirstLoadParam"/>
+          <children xsi:type="symbolconfig:pou" flags="YYYYY" name="old_First_Init_Param_LP"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Set_Param_LP"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Set_Param_LP_for_131010"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Set_Param_LP_for_2277"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Set_Param_LP_for_3024"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Set_Param_LP_for_3097"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Set_Param_LP_for_DW2495"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Set_Param_LP_for_NTS"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Set_Param_LP_for_test"/>
+        </children>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="Init_Param"/>
+        <children xsi:type="symbolconfig:container" name="Set_from_MEM">
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadOption_From_MEM"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadOption_GE_From_MEM"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadOption_HMI_From_MEM"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadParam_GE_NO1_From_MEM"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadParam_GE_NO2_From_MEM"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadParam_GE_NO3_From_MEM"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadParam_GE_NO4_From_MEM"/>
+          <children xsi:type="symbolconfig:pou" flags="NNYYY" name="LoadParam_LP_From_MEM"/>
+        </children>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="Load_Internal_Param"/>
+      </children>
+      <children xsi:type="symbolconfig:container" name="CMN_Basic_Function">
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HAI"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HAI_Alarm"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HAI_Compare"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HAI_Temp"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="HAI_V"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HAO"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HDI"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HDO"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HRTD"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="LinearInterpolation"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="StepInterpolation"/>
+      </children>
+      <children xsi:type="symbolconfig:pou" flags="YYYYY" name="HeartBeatPro"/>
+      <children xsi:type="symbolconfig:container" name="LP_PRG">
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="HMIDownload"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="ModbusUpdate"/>
+        <children xsi:type="symbolconfig:pou" flags="NNNNN" name="ModbusUpdateSetting"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="ModbusUpdate_Read_only"/>
+        <children xsi:type="symbolconfig:pou" flags="NNYYY" name="ReloadSetting"/>
+      </children>
+      <children xsi:type="symbolconfig:pou" flags="NNNNN" name="PLC_PRG"/>
+      <children xsi:type="symbolconfig:pou" flags="NNNNN" name="PLC_PRG_CMN"/>
+      <children xsi:type="symbolconfig:pou" flags="NNNNN" name="PLC_PRG_GE_SCR"/>
+      <children xsi:type="symbolconfig:pou" flags="YYYYY" name="PLC_PRG_LP_SCR"/>
+      <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SequenceTask"/>
+      <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SequenceTaskGE_No1"/>
+      <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SequenceTaskGE_No2"/>
+      <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SequenceTaskGE_No3"/>
+      <children xsi:type="symbolconfig:pou" flags="NNYYY" name="SequenceTaskGE_No4"/>
+      <children xsi:type="symbolconfig:pou" flags="NNNNN" name="SequenceTask_CMN"/>
+      <children xsi:type="symbolconfig:pou" flags="YYYYY" name="SequenceTask_LP_SCR"/>
+    </children>
+    <children xsi:type="symbolconfig:container" name="Variables">
+      <children xsi:type="symbolconfig:gvl" flags="NNYYY" name="CONSTANT_DataLog"/>
+      <children xsi:type="symbolconfig:gvl" flags="YYYYY" name="Global_Variables">
+        <symbolconfig:variable flags="YYYYY" name="datPump1Now"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo1PumpStartState"/>
+        <symbolconfig:variable flags="YYYYY" name="datPump1RunningTime"/>
+        <symbolconfig:variable flags="YYYYY" name="iWarningCountOld"/>
+        <symbolconfig:variable flags="YYYYY" name="uiDosingFMerrorCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="dwTimestampNow"/>
+        <symbolconfig:variable flags="YYYYY" name="No1_Transfer"/>
+        <symbolconfig:variable flags="YYYYY" name="iFlushingState"/>
+        <symbolconfig:variable flags="YYYYY" name="CLOSE"/>
+        <symbolconfig:variable flags="YYYYY" name="alSensorAlarmStatusCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="iWarningCount"/>
+        <symbolconfig:variable flags="YYYYY" name="iRegenerationState"/>
+        <symbolconfig:variable flags="YYYYY" name="liTick100ms"/>
+        <symbolconfig:variable flags="YYYYY" name="diSupplyUreaInletPDS"/>
+        <symbolconfig:variable flags="YYYYY" name="iDosingPIDCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="MGOPumpRun"/>
+        <symbolconfig:variable flags="YYYYY" name="fFirstRun"/>
+        <symbolconfig:variable flags="YYYYY" name="iStatusActive"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_1_Law"/>
+        <symbolconfig:variable flags="YYYYY" name="iCoolingCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="rCoeffieient_G"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_4_Delay"/>
+        <symbolconfig:variable flags="YYYYY" name="sdtRemainTime"/>
+        <symbolconfig:variable flags="YYYYY" name="iUreaInjectionCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="rPDT4RTVTarget"/>
+        <symbolconfig:variable flags="YYYYY" name="uliTick"/>
+        <symbolconfig:variable flags="YYYYY" name="HiLSMODE"/>
+        <symbolconfig:variable flags="YYYYY" name="BSV"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyUnitChangeOverTrial"/>
+        <symbolconfig:variable flags="YYYYY" name="RBV"/>
+        <symbolconfig:variable flags="YYYYY" name="rMassFlowRate"/>
+        <symbolconfig:variable flags="YYYYY" name="iHeartBeatCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="stStandbyHeatStop"/>
+        <symbolconfig:variable flags="YYYYY" name="RSV"/>
+        <symbolconfig:variable flags="YYYYY" name="uiDosingLawOld"/>
+        <symbolconfig:variable flags="YYYYY" name="manmode_cmd_Stop"/>
+        <symbolconfig:variable flags="YYYYY" name="iManModeCount"/>
+        <symbolconfig:variable flags="YYYYY" name="iValveInitialCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="CoolingActive"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_4_Law"/>
+        <symbolconfig:variable flags="YYYYY" name="BTV"/>
+        <symbolconfig:variable flags="YYYYY" name="vvClose"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_1_Law"/>
+        <symbolconfig:variable flags="YYYYY" name="stSealingstop"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo1PumpStopState"/>
+        <symbolconfig:variable flags="YYYYY" name="uliTick100ms"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyUnitRunning"/>
+        <symbolconfig:variable flags="YYYYY" name="stFlushingStop"/>
+        <symbolconfig:variable flags="YYYYY" name="bDosingSafetyCheck"/>
+        <symbolconfig:variable flags="YYYYY" name="RTV"/>
+        <symbolconfig:variable flags="YYYYY" name="fVentingEnable"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo2PumpStopCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="rFlowRateTarget"/>
+        <symbolconfig:variable flags="YYYYY" name="No1_Supply"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpStopFromME"/>
+        <symbolconfig:variable flags="YYYYY" name="ASV"/>
+        <symbolconfig:variable flags="YYYYY" name="datPump2Now"/>
+        <symbolconfig:variable flags="YYYYY" name="iStandbyHeatCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="stDosingReady"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpStopCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="stSealing"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpMonitoring"/>
+        <symbolconfig:variable flags="YYYYY" name="bSootFire"/>
+        <symbolconfig:variable flags="YYYYY" name="OPEN"/>
+        <symbolconfig:variable flags="YYYYY" name="stStandbyHeat"/>
+        <symbolconfig:variable flags="YYYYY" name="No2"/>
+        <symbolconfig:variable flags="YYYYY" name="No1"/>
+        <symbolconfig:variable flags="YYYYY" name="No4"/>
+        <symbolconfig:variable flags="YYYYY" name="No3"/>
+        <symbolconfig:variable flags="YYYYY" name="AI_1_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="stDosingManCond"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpMonitoringCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="bRegenerationRun"/>
+        <symbolconfig:variable flags="YYYYY" name="iSootBlowingCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="bNewError"/>
+        <symbolconfig:variable flags="YYYYY" name="timPumpMaxRunTime"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_1_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_3_ManSet"/>
+        <symbolconfig:variable flags="YYYYY" name="rdt"/>
+        <symbolconfig:variable flags="YYYYY" name="aiUDCinletTempMean"/>
+        <symbolconfig:variable flags="YYYYY" name="DosingPIDbFirstTime"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_4_ManSet"/>
+        <symbolconfig:variable flags="YYYYY" name="iSootBlowingState"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_1_ManSet"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_3_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="fAutoValveRun"/>
+        <symbolconfig:variable flags="YYYYY" name="bDosingUnitShutDown"/>
+        <symbolconfig:variable flags="YYYYY" name="stValveInitial"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpStopFromGE"/>
+        <symbolconfig:variable flags="YYYYY" name="MOD_Reset"/>
+        <symbolconfig:variable flags="YYYYY" name="S3024"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_1_ManSet"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_2_ManSet"/>
+        <symbolconfig:variable flags="YYYYY" name="wSootBlowingOnTime"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_2_Law"/>
+        <symbolconfig:variable flags="YYYYY" name="MinLoad"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpStartFromGE"/>
+        <symbolconfig:variable flags="YYYYY" name="load_param"/>
+        <symbolconfig:variable flags="YYYYY" name="stRegenerationStop"/>
+        <symbolconfig:variable flags="YYYYY" name="iRegenerationEnable"/>
+        <symbolconfig:variable flags="YYYYY" name="bUreaInjection"/>
+        <symbolconfig:variable flags="YYYYY" name="stInterface"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo1PumpStartCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_4_Display"/>
+        <symbolconfig:variable flags="YYYYY" name="uiSootBlowingPDTErrCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo2PumpStop"/>
+        <symbolconfig:variable flags="YYYYY" name="iEGBBVPIDCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="blower"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo2PumpStart"/>
+        <symbolconfig:variable flags="YYYYY" name="bCoolingEnabled"/>
+        <symbolconfig:variable flags="YYYYY" name="pid_Burner"/>
+        <symbolconfig:variable flags="YYYYY" name="hmiAOCmd"/>
+        <symbolconfig:variable flags="YYYYY" name="iCoolingState"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyUnitChangeOver"/>
+        <symbolconfig:variable flags="YYYYY" name="EGB_BV"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_0"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_1"/>
+        <symbolconfig:variable flags="YYYYY" name="iSealingCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_2"/>
+        <symbolconfig:variable flags="YYYYY" name="bBlowerFlow_fPIDEnable"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_3"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_4_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_1_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_0_Law"/>
+        <symbolconfig:variable flags="YYYYY" name="uiMassFlowLawOld"/>
+        <symbolconfig:variable flags="YYYYY" name="sdtPump1"/>
+        <symbolconfig:variable flags="YYYYY" name="stSupplyManCond"/>
+        <symbolconfig:variable flags="YYYYY" name="sdtPump2"/>
+        <symbolconfig:variable flags="YYYYY" name="sdtMaxPumpRun"/>
+        <symbolconfig:variable flags="YYYYY" name="EGB_SV"/>
+        <symbolconfig:variable flags="YYYYY" name="pid_BSV"/>
+        <symbolconfig:variable flags="YYYYY" name="warningCode"/>
+        <symbolconfig:variable flags="YYYYY" name="start"/>
+        <symbolconfig:variable flags="YYYYY" name="SOL_DO_5"/>
+        <symbolconfig:variable flags="YYYYY" name="iErrorCountOld"/>
+        <symbolconfig:variable flags="YYYYY" name="stHeatingEG"/>
+        <symbolconfig:variable flags="YYYYY" name="flagFirstRun"/>
+        <symbolconfig:variable flags="YYYYY" name="SOL_DO_3"/>
+        <symbolconfig:variable flags="YYYYY" name="SOL_DO_4"/>
+        <symbolconfig:variable flags="YYYYY" name="TransferAutoMode"/>
+        <symbolconfig:variable flags="YYYYY" name="tHour"/>
+        <symbolconfig:variable flags="YYYYY" name="stFlushing"/>
+        <symbolconfig:variable flags="YYYYY" name="iHeatingEGCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_0_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="bSootBlowing"/>
+        <symbolconfig:variable flags="YYYYY" name="timSCRRunningNow"/>
+        <symbolconfig:variable flags="YYYYY" name="tSec"/>
+        <symbolconfig:variable flags="YYYYY" name="AI_0_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="tMin"/>
+        <symbolconfig:variable flags="YYYYY" name="lStandbyHeatFailTime"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpStartCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="AO_0_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="iBlowerPIDCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_0_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="pid_EGB_BV"/>
+        <symbolconfig:variable flags="YYYYY" name="iStatus"/>
+        <symbolconfig:variable flags="YYYYY" name="pid_Dosing"/>
+        <symbolconfig:variable flags="YYYYY" name="bFlushingRequested"/>
+        <symbolconfig:variable flags="YYYYY" name="uiRunningSupplyPumpNo"/>
+        <symbolconfig:variable flags="YYYYY" name="SH919"/>
+        <symbolconfig:variable flags="YYYYY" name="Version_Type"/>
+        <symbolconfig:variable flags="YYYYY" name="manmode_cmd_Run"/>
+        <symbolconfig:variable flags="YYYYY" name="No2_Supply"/>
+        <symbolconfig:variable flags="YYYYY" name="No2_Transfer"/>
+        <symbolconfig:variable flags="YYYYY" name="ioFault1"/>
+        <symbolconfig:variable flags="YYYYY" name="CMN"/>
+        <symbolconfig:variable flags="YYYYY" name="uiSootblowerStatus"/>
+        <symbolconfig:variable flags="YYYYY" name="ioFault2"/>
+        <symbolconfig:variable flags="YYYYY" name="vvOpen"/>
+        <symbolconfig:variable flags="YYYYY" name="TransferRun"/>
+        <symbolconfig:variable flags="YYYYY" name="dwTimestampSCRNowStart"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_3_Law"/>
+        <symbolconfig:variable flags="YYYYY" name="uiShipNo"/>
+        <symbolconfig:variable flags="YYYYY" name="bQuickDosingStop"/>
+        <symbolconfig:variable flags="YYYYY" name="stPrepare_Ready"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyUnitChangeOverCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="m_PI"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_2_Law"/>
+        <symbolconfig:variable flags="YYYYY" name="hmiCmd"/>
+        <symbolconfig:variable flags="YYYYY" name="iDosingReadyState"/>
+        <symbolconfig:variable flags="YYYYY" name="SH909"/>
+        <symbolconfig:variable flags="YYYYY" name="eventList3"/>
+        <symbolconfig:variable flags="YYYYY" name="eventList2"/>
+        <symbolconfig:variable flags="YYYYY" name="iEmergencyStopState"/>
+        <symbolconfig:variable flags="YYYYY" name="eventList1"/>
+        <symbolconfig:variable flags="YYYYY" name="eventList0"/>
+        <symbolconfig:variable flags="YYYYY" name="rCoefficient_D"/>
+        <symbolconfig:variable flags="YYYYY" name="eventList6"/>
+        <symbolconfig:variable flags="YYYYY" name="eventList5"/>
+        <symbolconfig:variable flags="YYYYY" name="eventList4"/>
+        <symbolconfig:variable flags="YYYYY" name="datPump1Start"/>
+        <symbolconfig:variable flags="YYYYY" name="valve_run"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpStopState"/>
+        <symbolconfig:variable flags="YYYYY" name="stEmergencyStop"/>
+        <symbolconfig:variable flags="YYYYY" name="bNewErrorPulse"/>
+        <symbolconfig:variable flags="YYYYY" name="bBlower_fPIDEnable"/>
+        <symbolconfig:variable flags="YYYYY" name="iFlushingEnable"/>
+        <symbolconfig:variable flags="YYYYY" name="datDateNow"/>
+        <symbolconfig:variable flags="YYYYY" name="pid_Blower_Speed"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_0"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_1"/>
+        <symbolconfig:variable flags="YYYYY" name="burner"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_2"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_3"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo1PumpStopCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo1PumpStart"/>
+        <symbolconfig:variable flags="YYYYY" name="S147"/>
+        <symbolconfig:variable flags="YYYYY" name="WarningStatus"/>
+        <symbolconfig:variable flags="YYYYY" name="SH131010"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo1PumpStop"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_1_Display"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_5_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="iSootBlowingVVno"/>
+        <symbolconfig:variable flags="YYYYY" name="iRegenerationCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpStop"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_5_Display"/>
+        <symbolconfig:variable flags="YYYYY" name="uiPopupWarningCode"/>
+        <symbolconfig:variable flags="YYYYY" name="bDosingUnitRunningProcess"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpStart"/>
+        <symbolconfig:variable flags="YYYYY" name="uiDosingLawFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="bSootBlowingPDTState"/>
+        <symbolconfig:variable flags="YYYYY" name="S2940"/>
+        <symbolconfig:variable flags="YYYYY" name="stHeatingEgStop"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_3_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_2_ManSet"/>
+        <symbolconfig:variable flags="YYYYY" name="stInitial"/>
+        <symbolconfig:variable flags="YYYYY" name="iVentingState"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_5_ManSet"/>
+        <symbolconfig:variable flags="YYYYY" name="datDateSCRRuningNowStart"/>
+        <symbolconfig:variable flags="YYYYY" name="iUreaInjectionState"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_0_ManSet"/>
+        <symbolconfig:variable flags="YYYYY" name="BurnerFORunStop"/>
+        <symbolconfig:variable flags="YYYYY" name="iValveInitialState"/>
+        <symbolconfig:variable flags="YYYYY" name="alSensorAlarmStatus"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_0_ManSet"/>
+        <symbolconfig:variable flags="YYYYY" name="iVentingCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_3_ManSet"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_4"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_5"/>
+        <symbolconfig:variable flags="YYYYY" name="datPump2Start"/>
+        <symbolconfig:variable flags="YYYYY" name="uiCoolingLeftTime"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo2PumpStartState"/>
+        <symbolconfig:variable flags="YYYYY" name="iErrorCount"/>
+        <symbolconfig:variable flags="YYYYY" name="stUreaInjection"/>
+        <symbolconfig:variable flags="YYYYY" name="MainStatus"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_2_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="HmiCmdOperation"/>
+        <symbolconfig:variable flags="YYYYY" name="EnFilter"/>
+        <symbolconfig:variable flags="YYYYY" name="bDosingUnitStop"/>
+        <symbolconfig:variable flags="YYYYY" name="aUDC_Temp"/>
+        <symbolconfig:variable flags="YYYYY" name="iStandbyHeatState"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo2PumpStartCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_3_Law"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_3_Delay"/>
+        <symbolconfig:variable flags="YYYYY" name="datPump2RunningTime"/>
+        <symbolconfig:variable flags="YYYYY" name="hmiSetup"/>
+        <symbolconfig:variable flags="YYYYY" name="iNo2PumpStopState"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyUnitChangeOverState"/>
+        <symbolconfig:variable flags="YYYYY" name="iHeatingEGState"/>
+        <symbolconfig:variable flags="YYYYY" name="iSootblowerDelayTime"/>
+        <symbolconfig:variable flags="YYYYY" name="HmiCmdOperation2"/>
+        <symbolconfig:variable flags="YYYYY" name="iFlushingCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_5_Delay"/>
+        <symbolconfig:variable flags="YYYYY" name="bStandbyHeatRun"/>
+        <symbolconfig:variable flags="YYYYY" name="iSealingState"/>
+        <symbolconfig:variable flags="YYYYY" name="ams"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpStartState"/>
+        <symbolconfig:variable flags="YYYYY" name="modbusmap"/>
+        <symbolconfig:variable flags="YYYYY" name="stSCRStop"/>
+        <symbolconfig:variable flags="YYYYY" name="uiMassFlowLawFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_5_Law"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyStarter"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpMonitoringState"/>
+        <symbolconfig:variable flags="YYYYY" name="stReady"/>
+        <symbolconfig:variable flags="YYYYY" name="stRegeneration"/>
+        <symbolconfig:variable flags="YYYYY" name="stVenting"/>
+        <symbolconfig:variable flags="YYYYY" name="iDosingReadyCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="stDosingStopCond"/>
+        <symbolconfig:variable flags="YYYYY" name="iStopValveControl"/>
+        <symbolconfig:variable flags="YYYYY" name="PIDFirstTimeReleaseCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="pid_BlowerPDT"/>
+        <symbolconfig:variable flags="YYYYY" name="iBSVPIDCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="Dosing"/>
+        <symbolconfig:variable flags="YYYYY" name="DI_2_AutoFlag"/>
+        <symbolconfig:variable flags="YYYYY" name="bScrStopFromSupplyUnit"/>
+        <symbolconfig:variable flags="YYYYY" name="iRegenerationFailCount"/>
+        <symbolconfig:variable flags="YYYYY" name="iInterlockCount"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_3_Display"/>
+        <symbolconfig:variable flags="YYYYY" name="ercs"/>
+        <symbolconfig:variable flags="YYYYY" name="iBurnerPIDCnt"/>
+        <symbolconfig:variable flags="YYYYY" name="stVentingstop"/>
+        <symbolconfig:variable flags="YYYYY" name="bSootBlowingPDTHi"/>
+        <symbolconfig:variable flags="YYYYY" name="DO_0_Law"/>
+        <symbolconfig:variable flags="YYYYY" name="manMode1"/>
+        <symbolconfig:variable flags="YYYYY" name="SupplyPumpStartFromME"/>
+        <symbolconfig:variable flags="YYYYY" name="manMode2"/>
+        <symbolconfig:variable flags="YYYYY" name="uiDosingStatus"/>
+        <symbolconfig:variable flags="YYYYY" name="stDosingReadyStop"/>
+        <symbolconfig:variable flags="YYYYY" name="SN2277"/>
+      </children>
+      <children xsi:type="symbolconfig:gvl" flags="YYYYY" name="GVLPV">
+        <symbolconfig:variable flags="YYYYY" name="Blower_Flow_PID_Gain"/>
+        <symbolconfig:variable flags="YYYYY" name="stControlParam"/>
+        <symbolconfig:variable flags="YYYYY" name="PID_Gain_Ratio"/>
+        <symbolconfig:variable flags="YYYYY" name="timSCRRunningTotal"/>
+        <symbolconfig:variable flags="YYYYY" name="stSootBlowParam"/>
+        <symbolconfig:variable flags="YYYYY" name="rSulfurInFuelSetValue"/>
+        <symbolconfig:variable flags="YYYYY" name="stRegenerationParam"/>
+        <symbolconfig:variable flags="YYYYY" name="BurnerSetPoint"/>
+        <symbolconfig:variable flags="YYYYY" name="EGB_BV_PID_Gain"/>
+        <symbolconfig:variable flags="YYYYY" name="Dosing_PID_Gain"/>
+        <symbolconfig:variable flags="YYYYY" name="stOpTime"/>
+        <symbolconfig:variable flags="YYYYY" name="stSystemParam"/>
+        <symbolconfig:variable flags="YYYYY" name="stDosingReadyParam"/>
+        <symbolconfig:variable flags="YYYYY" name="uiMassFlowLaw"/>
+        <symbolconfig:variable flags="YYYYY" name="gbSupplyPumpNo"/>
+        <symbolconfig:variable flags="YYYYY" name="stStandbyHeatParam"/>
+        <symbolconfig:variable flags="YYYYY" name="flowrateParam"/>
+        <symbolconfig:variable flags="YYYYY" name="timRegenerationLast"/>
+        <symbolconfig:variable flags="YYYYY" name="stB4Dosing"/>
+        <symbolconfig:variable flags="YYYYY" name="stA4Dosing"/>
+        <symbolconfig:variable flags="YYYYY" name="stC4Dosing"/>
+        <symbolconfig:variable flags="YYYYY" name="BSV_PID_Gain"/>
+        <symbolconfig:variable flags="YYYYY" name="stDosingParam"/>
+        <symbolconfig:variable flags="YYYYY" name="Burner_PID_Gain"/>
+        <symbolconfig:variable flags="YYYYY" name="uiDosingLaw"/>
+        <symbolconfig:variable flags="YYYYY" name="stC4MassFlowrate"/>
+        <symbolconfig:variable flags="YYYYY" name="stB4MassFlowrate"/>
+        <symbolconfig:variable flags="YYYYY" name="rhmiCalParameter"/>
+        <symbolconfig:variable flags="YYYYY" name="stVentParam"/>
+        <symbolconfig:variable flags="YYYYY" name="Blower_PDT_PID_Gain"/>
+      </children>
+    </children>
+  </symbolconfig:pousAndGvls>
+</symbolconfig:symbol-table>

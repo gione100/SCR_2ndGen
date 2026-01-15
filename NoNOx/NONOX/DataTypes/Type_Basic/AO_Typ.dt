@@ -1,0 +1,49 @@
+TYPE AO_Typ :
+
+(*
+	Description: structure for Analog Output
+	by MJKIM 2019-03-27
+*)
+
+	STRUCT
+	Tag		:	STRING(50);	(* TAG NAME 				*)
+	Name	:	STRING(255);	(* I/O Name					*)
+	ID		:	INT;
+	Typ		:	STRING[20];	(* Type of I/O				*)
+	MoNo	:	INT;	(* Module Number			*)
+	SlNo	:	INT;	(* Slot Number				*)
+	ChNo	:	INT;	(* Channel Number			*)
+	Unit	:	STRING[20];	(* UNIT 					*)
+	Man		:	BOOL;	(* AUTO/Manual CONTROL		*)
+	SET		:	BOOL;	(* Mode Change Set			*)
+	SCD		:	REAL;	(* Scale Factor				*)
+	VAL		:	REAL;	(* OUTPUT VALUE for Hardware *)
+	PV		:	REAL;	(* PRESENT VALUE  	*)
+	SV		:	REAL;	(* Manual SET VALUE				*)
+	AV		:	REAL;	(* Auto Set Value *)
+	HV		:	REAL;	(* MAX VALUE 				*)
+	LV		:	REAL;	(* MIN VALUE 				*)
+	DLY		:	REAL;	(* Delay time				*)
+	VHH		:	REAL;	(* HIGH-HIGH VALUE			*)
+	VHI		:	REAL;	(* HIGH VALUE				*)
+	VLO		:	REAL;	(* LOW	VALUE				*)
+	VLL		:	REAL;	(* LOW-LOW VALUE			*)
+	DLY_HH	:	REAL;	(* Delay time for HH Alarm	*)
+	DLY_HI	:	REAL;	(* Delay time for HH Alarm	*)
+	DLY_LO	:	REAL;	(* Delay time for HH Alarm	*)
+	DLY_LL	:	REAL;	(* Delay time for HH Alarm	*)
+	ENA_HH	:	BOOL;	(* Alarm Enable Flag for HH *)
+	ENA_HI	:	BOOL;	(* Alarm Enable Flag for HI *)
+	ENA_LO	:	BOOL;	(* Alarm Enable Flag for LO *)
+	ENA_LL	:	BOOL;	(* Alarm Enable Flag for LL *)
+	ENA_SF	:	BOOL;	(* Alarm Enable Flag for SF *)
+
+	PRV		:	REAL;	(* Present Real Signal Value*)
+	PSV		:	REAL;	(* Present Set Signal Value *)
+	HH		:	BOOL;	(* High-High Alarm Active 	*)
+	HI		:	BOOL;	(* High Alarm Active 		*)
+	LO		:	BOOL;	(* Low Alarm Active 		*)
+	LL		:	BOOL;	(* Low-Low Alarm Active	 	*)
+	SF		:	BOOL;	(* Sensor Fault 			*)
+	END_STRUCT
+END_TYPE

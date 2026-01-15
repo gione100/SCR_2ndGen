@@ -1,0 +1,6 @@
+TYPE Interface_Check_UC :
+	STRUCT
+		Bits:Interface_Check;
+		Data:WORD;
+	END_STRUCT
+END_TYPE

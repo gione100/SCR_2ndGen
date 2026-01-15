@@ -1,0 +1,22 @@
+TYPE IOFAULT2 : (*LP Logical alarm 2 mjkim 20200109*)
+	STRUCT
+		(*40319_0*) BurnerCommonAlarm:BOOL;
+		(*40319_1*) BlowerCommonAlarm:BOOL;
+		(*40319_2*)
+		(*40319_3*) DosingFlowMeterFail:BOOL;
+		(*40319_4*)
+		(*40319_5*) Blower_Minor_Alarm:BOOL;
+		(*40319_6*) UDCInletTemp1DeviationAlarm:BOOL;
+		(*40319_7*) UDCInletTemp2DeviationAlarm:BOOL;
+		(*40319_8*) UDCInletTemp3DeviationAlarm:BOOL;
+		(*40319_9*)	Burner_fuel_pump_Fail_alarm:BOOL;
+		(*40319_10*) NO1_Burner_Fuel_Pump_Abnormal:BOOL;
+		(*40319_11*) NO2_Burner_Fuel_Pump_Abnormal:BOOL;
+		(*40319_12*) Burner_Minor_Alarm:BOOL;
+		(*40319_13*) UDCInletTempDeviationFaultAlarm:BOOL;
+		(*40319_14*) bsootfire:BOOL;
+		(*40319_15*) iStandbyHeatfault:BOOL; (*standbyheat fault number*)
+
+
+	END_STRUCT
+END_TYPE

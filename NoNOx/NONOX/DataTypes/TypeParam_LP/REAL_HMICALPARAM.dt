@@ -1,0 +1,20 @@
+TYPE REAL_HMICALPARAM :
+	STRUCT
+		FlowMeter_Gain_a:LREAL;
+		FlowMeter_Gain_b:LREAL;
+		FlowMeter_Gain_c:LREAL;
+		FlowMeter_Gain_d:LREAL;
+		FlowMeter2_Gain_a:LREAL;
+		FlowMeter2_Gain_b:LREAL;
+		FlowMeter2_Gain_c:LREAL;
+		FlowMeter2_Gain_d:LREAL;
+		BurnerReferenc4Regeneration:REAL;
+		BurnerReferenc4StandbyHeat:REAL;
+		BurnerReferenc4Dosing:REAL;
+		BlowerReferenc4Venting:REAL;
+		BlowerReferenc4Regeneration:REAL;
+		BlowerReferenc4StandbyHeat:REAL;
+		BlowerReferenc4Dosing:REAL;
+		BlowerReferenc4Sealing:REAL;
+	END_STRUCT
+END_TYPE

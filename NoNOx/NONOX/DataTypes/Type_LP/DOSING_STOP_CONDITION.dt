@@ -1,0 +1,20 @@
+TYPE DOSING_STOP_CONDITION :
+	STRUCT
+		DosingUnitInterfaceFail:BOOL;
+		DosingAirInletPTFail:BOOL;
+		DosingAirOutletPTFail:BOOL;  
+		ChamberPDTFail:BOOL;
+		ChamberInletTempLL:BOOL;
+		ChamberOutletTempLL:BOOL;
+		ChamberInletTempHH:BOOL;
+		ChamberOutletTempHH:BOOL;
+		SupplyPumpStop:BOOL;
+		SCRManual:BOOL;
+		ReducingAgentAllowedFail:BOOL;
+		ReducingAgentSetpoingSF:BOOL;
+		DosingUreaInletPTFail:BOOL;
+		RBV_PDTFail:BOOL;
+		UreaFlowMeterFail:BOOL;
+		RTVisOPEN:BOOL;
+	END_STRUCT
+END_TYPE

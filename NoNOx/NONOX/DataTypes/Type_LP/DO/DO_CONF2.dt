@@ -1,0 +1,21 @@
+TYPE DO_CONF2 :
+	STRUCT
+		RegenerationReady:BOOL;						(*  Ch1*)
+		RegenerationRunning:BOOL;					(*  Ch2*)
+		StandbyHeatReady:BOOL;						(*  Ch3*)
+		StandbyHeatRunning:BOOL;					(*  Ch4*)
+		SCR_Mode:BOOL;								(*  Ch5*)
+		No1SupplyPumpRunning:BOOL;					(*  Ch6*)
+		No2SupplyPumpRunning:BOOL;					(*  Ch7*)
+		DosingRunning:BOOL;							(*  Ch8*)
+		LocalStop:BOOL;								(*  Ch9*)
+		SCRCommonAlarm:BOOL;						(*  Ch10*)
+		BurnerFORunStop:BOOL;						(*  Ch11*)
+		BurnerFOStop:BOOL;							(*  Ch12*)
+		BurnerFONo2RunStop:BOOL;					(*  Ch13*)
+		BurnerFONo2Stop:BOOL;						(*  Ch14*)
+		Burner_FO_Run_Request:BOOL;					(*  Ch15*)
+		XFD_FAN_Run_Request:BOOL;					(*  Ch16*)
+	
+	END_STRUCT
+END_TYPE

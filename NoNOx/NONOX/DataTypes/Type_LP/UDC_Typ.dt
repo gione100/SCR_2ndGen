@@ -1,0 +1,13 @@
+TYPE UDC_Typ :
+	STRUCT
+		Temp_For_Udc_Inlet_1         :AI_Typ  ;
+		Temp_For_Udc_Inlet_2         :AI_Typ ;
+		Temp_For_Udc_Inlet_3         :AI_Typ ;
+		Temp_For_Udc_Outlet          :AI_Typ ;
+		Temp_For_Udc_Inlet_Mean      :AI_Typ ;
+		Temp_For_Udc_Inlet_TP        :Disp_Typ ;
+		Temp_For_Udc_Inlet_SP        :Disp_Typ ;
+		Temp_For_Udc_Outlet_TP       :Disp_Typ ;
+		
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,22 @@
+TYPE STATUSSYSTEMPARAM :
+	STRUCT
+			MeScrEnable:BOOL;  (* with ME SCR :=1, without :=0*)
+			MeScrType:BOOL; (* 1=HP 0= LP  *) 
+		 	GeScrEnable:BOOL;(* 1=Enable GE SCR, 0=Disable GE SCR *)
+			EnableSetValueFirstTime:BOOL;(*  1= Enable Set value First time, 0=Disable Set value First time, call data from memory*)
+			XFD_FAN:BOOL; (* 1= XFD Fan enable, no blower, 0=XFD Fan disable, with blower*)
+			GeScrNo1Enable:BOOL; (*  1= Enable, 0= Disable *)
+			GeScrNo2Enable:BOOL; (*  1= Enable, 0= Disable *)
+			GeScrNo3Enable:BOOL; (*  1= Enable, 0= Disable *)
+			GeScrNo4Enable:BOOL; (*  1= Enable, 0= Disable *)
+			GeScrNo5Enable:BOOL; (*  1= Enable, 0= Disable *)
+			GeScrNo6Enable:BOOL; (*  1= Enable, 0= Disable *)
+			FactoryTestMode:BOOL; (*  1= Enable, 0= Disable *)
+			CommissioningMode:BOOL; (*  1= Enable, 0= Disable *)
+			spare2:BOOL; (*  1= Enable, 0= Disable *)
+			(*ScrWithTransfer:BOOL;(*   1= With transfer, 0= Without transfer *)
+			ScrWithBypassVV:BOOL;(*   1= With , 0= Without  *)*)
+			WithBurnerControl:BOOL;(*   1= With , 0= Without  *)
+			BurnerType:BOOL;(*   1= Plasma burner , 0= Duct burner  *)
+	END_STRUCT
+END_TYPE

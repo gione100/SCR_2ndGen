@@ -1,0 +1,14 @@
+TYPE DOSINGREADY_PARAM :
+	STRUCT
+		UDCinletTempSetValue:REAL;
+		UDCoutletTempSetValue:REAL;
+		ChamberTempLowLimit:REAL;
+		NozzleCoolingTime:WORD;
+		NozzlePurgingTime:WORD;
+		rUDCinletCoolingStartTemp:REAL;
+		rDosingReadyPIDsetPOSwEGB:REAL;
+		rDosingReadyPIDsetPOS:REAL;
+		rEngineLoadMinLimit:REAL;
+		rDosingSetpointMinLimit:REAL;
+	END_STRUCT
+END_TYPE

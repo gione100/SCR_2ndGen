@@ -1,0 +1,22 @@
+TYPE PUMP_Typ :
+	STRUCT
+	NAME			:	STRING[255];
+	ID				:	INT;
+	Tag				:	STRING[20];
+	STATUS			:	BOOL;	(* Pump STATUS			*)
+	HMI_ST			:	BOOL;	(* Start FROM HMI		*)
+	HMI_SP			:	BOOL;	(* Start FROM HMI		*)
+
+	Pump_Remote			:	DI_Typ;	(* AUTO / Manual MODE	*)
+	Pump_Abnormal		:	DI_Typ;	(* Pump Abnormal		*)
+	Pump_Running		:	DI_Typ		;
+	Pump_Start			:	DI_Typ;	(* Pump Start			*)
+	Pump_Stop			:	DI_Typ;	(* Pump Stop			*)
+	Pump_Start_Cmd		:   DO_Typ;
+	Pump_Stop_Cmd		: 	DO_Typ;
+	Pump_Running_AMS	:	DO_Typ;
+	Man_Start			:	BOOL;  (*  Supply pump start by manual mode*)	
+	Man_Stop			: 	BOOL;  (*  Supply pump stop by manual mode*)
+	Supply_Automode    :	BOOL;  (* supply pump start/stop by auto/manual mode*)
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,20 @@
+TYPE DI_CONF3 :
+	STRUCT
+		SupplyPumpAutoManual:BOOL;  	(*  Ch17*)
+		ESDReset:BOOL;					(*  Ch18*)
+		EmergencyStop:BOOL;				(*  Ch19*)
+		SCRControlAuto:BOOL;			(*  Ch20*)
+		Spare21:BOOL;					(*  Ch21*)
+		iBlowerReset	:BOOL;			(*  Ch22*)
+		SCRShutdown:BOOL;				(*  Ch23*)
+		Burner_FO_Pump_Run:BOOL;		(*  Ch24*)
+		NO1_Burner_FO_Pump_Run:BOOL;	(*  Ch25*)
+		NO2_Burner_FO_Pump_Run:BOOL;	(*  Ch26*)
+		NO1_Burner_FO_Pump_Abnormal:BOOL;(* Ch27*)
+		NO2_Burner_FO_Pump_Abnormal:BOOL;(* Ch28*)
+		NO1_Burner_FO_Pump_Standby:BOOL;(*  Ch29*)
+		NO2_Burner_FO_Pump_Standby:BOOL;(*  Ch30*)
+		Spare31:BOOL;					(*  Ch31*)
+		XFD_FAN_Run_Request:BOOL;		(*  Ch32*)
+	END_STRUCT
+END_TYPE

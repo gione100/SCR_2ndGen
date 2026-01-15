@@ -1,0 +1,6 @@
+TYPE DO_UC5 :
+	STRUCT
+		Bits : DO_CONF5;
+		Data:WORD;
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,20 @@
+TYPE WARNINGCODE :
+	STRUCT
+		(*40321.0 *)		EngineLoadLows:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		(*40321.1 *)		warning_spare1:BOOL;
+		(*40321.2 *)		No1PumpToRemoteChange:BOOL;
+		(*40321.3 *)		No2PumpToRemoteChange:BOOL;
+		(*40321.4 *)		RegenerationAvailable:BOOL;
+		(*40321.5 *)		SetValveManualmode:BOOL; (*temp. used  XDFAN run*)
+		(*40321.6 *)		SetSCRControlManualmode:BOOL; (*temp. used  XDFAN stop*)
+		(*40321.7 *)
+		(*40321.8 *)
+		(*40321.9 *)		DosingFlowmeterNoReply:BOOL;
+		(*40321.10 *)		MEChamberManualCleaning:BOOL;
+		(*40321.11 *)		No1ChamberManualCleaning:BOOL;
+		(*40321.12 *)		No2ChamberManualCleaning:BOOL;
+		(*40321.13 *)		No3ChamberManualCleaning:BOOL;
+		(*40321.14 *)		No4ChamberManualCleaning:BOOL;
+		(*40321.15 *)		SystemTagCommunicationErrors:BOOL;
+	END_STRUCT
+END_TYPE

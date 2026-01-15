@@ -1,0 +1,26 @@
+FUNCTION_BLOCK WORD2TIME
+VAR_INPUT
+	iTime:WORD:=0;
+	inFlag:WORD;
+END_VAR
+
+VAR_OUTPUT
+	outTime:TIME;
+END_VAR
+
+VAR
+	strTmp:STRING;
+END_VAR
+CASE inFlag OF
+	tSec:
+	strTmp :=CONCAT(CONCAT('T#', UINT_TO_STRING(iTime/10)),'s');
+	
+	tMin:
+	strTmp :=CONCAT(CONCAT('T#', UINT_TO_STRING(iTime/10)),'m');
+	
+	tHour:
+	strTmp :=CONCAT(CONCAT('T#', UINT_TO_STRING(iTime )),'h');
+END_CASE
+
+outTime:=STRING_TO_TIME(strTmp);
+END_FUNCTION_BLOCK

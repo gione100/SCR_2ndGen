@@ -1,0 +1,20 @@
+TYPE INHIBIT_GR2 :
+	STRUCT
+		aiUDCInletTemp1:BOOL; 
+		aiUDCInletTemp2:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		aiUDCInletTemp3:BOOL;
+		aiUDCOutletTemp:BOOL;
+		aiUDCPDT:BOOL;
+		aiFM4EGGas:BOOL;
+		aiEGGasTEMP:BOOL;
+		aiBurnerTEMP:BOOL;
+		aiBlowSpeed:BOOL;
+		aiMainEngineLoad:BOOL;
+	 	aiReducingAgentSetpoint:BOOL;
+		aiDosingFlowMeter:BOOL;
+		aiPDT4RBV:BOOL;
+		spare2:BOOL;
+		spare3:BOOL;
+	    spare4:BOOL; 
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,21 @@
+TYPE DI_CONF0 :
+	STRUCT
+		ASV_Open:BOOL;  			(*  Ch1*)
+		ASV_Close:BOOL;				(*  Ch2*)
+		BTV_Open:BOOL;				(*  Ch3*)
+		BTV_Close:BOOL;				(*  Ch4*)
+		RSV_Open:BOOL;				(*  Ch5*)
+		RSV_Close:BOOL;				(*  Ch6*)
+		RBV_Open:BOOL;				(*  Ch7*)
+		RBV_Close:BOOL;				(*  Ch8*)
+		EGB_SV_Open:BOOL;			(*  Ch9*)
+		EGB_SV_Close:BOOL;			(*  Ch10*)
+									(*  Ch11*)
+		ReducingAgentAllowed:BOOL;	(*  Ch12*)
+		EngageSCR:BOOL;				(*  Ch13*)
+		UreaTankDripTrayLevelHIHI:BOOL;	(*  Ch14*)
+		ME_Running:BOOL;			(*  Ch15*)
+		LowSulfurSupplied:BOOL;		(*  Ch16*)
+	
+	END_STRUCT
+END_TYPE

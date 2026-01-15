@@ -1,0 +1,38 @@
+TYPE GE_SET_UPDATE :
+STRUCT
+
+	(* PARM. setup*)
+	(*  setting GE SCR Option Param*)
+	bControlParam:BOOL; (*  Parameter for option*)
+
+	(* Calibration*)
+	(* Dosing flowrate Target calibration parameter*)
+	bDosingFlowrate:BOOL;
+	(*(* Mass flowrate Target calibration parameter*)
+	bMassFlowrate:BOOL;*)
+
+	(*  PID gain parameters*)
+	bDosing_PID_Gain:BOOL;
+	(*  Dosing setting parameter*)
+	bDosingReadyParam:BOOL;
+
+	(*  PID gain parameters*)
+	bNOx_PID_Gain:BOOL;
+	(*  Dosing setting parameter*)
+	bNOxFBParam:BOOL;
+
+	(*  Sootblowing setting parameter*)
+	bSootBlowParam:BOOL;
+	(*  Common setting parameter*)
+	bCommonParam:BOOL;
+	(*  Lowsulfur setting parameter*)
+	bLowsulfurParam:BOOL;
+
+	bFileReload:BOOL;  (*  control sig. for file load at booting *)
+	bFileReloadRun:BOOL; (* Status sig. for file loading *)
+	
+	bFileSave:BOOL;  (* control sig. for file save *)
+	bFileSaveRun:BOOL;  (*Status sig. for file saving *)
+
+END_STRUCT
+END_TYPE

@@ -1,0 +1,20 @@
+TYPE MANMODE_CMD_RUN :
+	STRUCT
+			BSV_Run:BOOL;
+	RTV_Run:BOOL;
+	EGB_BV_Run:BOOL;
+	ASV_Open:BOOL;
+	BTV_Open:BOOL;
+	RSV_Open:BOOL;
+	RBV_Open:BOOL;
+	EGB_SV_Open:BOOL;
+	SootblowingLocalStart:BOOL;
+	StandbyHeatLocalStart:BOOL;
+	RegenerationLocalStart:BOOL;
+	Spare3:BOOL;
+	spare4:BOOL;
+	zSpare6:BOOL;
+	spare1:BOOL;
+	spare2:BOOL;
+	END_STRUCT
+END_TYPE

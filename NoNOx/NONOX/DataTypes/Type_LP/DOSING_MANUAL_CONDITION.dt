@@ -1,0 +1,20 @@
+TYPE DOSING_MANUAL_CONDITION :
+	STRUCT
+		SCR_Manual_Mode:BOOL;
+		Engine_Running:BOOL;
+		Engine_Load_greater:BOOL;  
+		Supply_Pump_Running:BOOL;
+		Supply_Urea_Outlet_PT_OK:BOOL;
+		Chamber_inlet_Temp_OK:BOOL;
+		Dosing_Air_Inlet_PT_OK:BOOL;
+		Dosing_Flowmeter_OK:BOOL;
+		Spare1:BOOL;
+		Spare2:BOOL;
+		Spare3:BOOL;
+		Spare4:BOOL;
+		Spare5:BOOL;
+		Spare6:BOOL;
+		Spare7:BOOL;
+		RTVisOPEN:BOOL;
+	END_STRUCT
+END_TYPE

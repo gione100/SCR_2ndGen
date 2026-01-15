@@ -1,0 +1,511 @@
+VAR_GLOBAL
+	changeover_flag : INT; (* 0724 gabi *)
+(* === Data Log =============================================================================== *)
+	g_DataLoggingTrigger	:	BOOL	:=	TRUE;
+	g_DataLoggerManEx		:	BOOL;
+	g_bo_ExportActive	:	BOOL;
+	g_bo_CopyDataToUsb	:	BOOL;
+
+(* === Software version ======================================================================== *)
+
+	LP_Version : ARRAY[1..3] OF UDINT;
+	Version_Type : UDINT;
+
+	tyVersion: WORD:=210;
+	tySubVersion: WORD:=300;
+	(*
+	Alpha:  test version
+	Beta:	HiLS test version
+	Release:Release version
+	*)
+(* === Set Internal value ======================================================================== *)
+	EnFilter	:BOOL:=FALSE;  (*  Enable My Filter for AIO *)
+	load_param :BOOL:=1;
+	gbtestmode:BOOL:=FALSE;
+	flagInit_FirstTime_GE1:BOOL:=TRUE;(*GE1 option oFF, Sensor fault desable*)
+	flagInit_FirstTime_GE2:BOOL:=TRUE;(*GE2 option oFF, Sensor fault desable*)
+	flagInit_FirstTime_GE3:BOOL:=TRUE;(*GE3 option oFF, Sensor fault desable*)
+	flagInit_FirstTime_GE4:BOOL:=TRUE;(*GE4 option oFF, Sensor fault desable*)
+	flagInit_FirstTime_LP:BOOL:=TRUE;(*lp  option oFF, Sensor fault desable*)
+(*	flagFirstRun:BOOL:=FALSE;  *) (*BUG- it should be run at startup process   !!!2019.05.23 *)
+	flagFirstRun:BOOL:=TRUE;
+	iManModeCount 			:INT;
+	iInterlockCount 		:INT;
+	iErrorCount 			:INT;
+	iErrorCount_GE 			:INT;
+	iWarningCount 			:INT;
+	iAck_On_Unaccepted_Count 			:INT;
+	iAck_On_accepted_Count  			:INT;
+	iAck_Off_Unaccepted_Count  			:INT;
+	bAll_Ack_On_From_HMI:BOOL;
+	iHeartBeatCnt			:UINT:=0;
+	MainStatus 				 : UINT:=0;
+(* ===== Time parameter ======================================================================== *)
+	dwTimestampNow:DWORD;
+	dwTimestampSCRNowStart:DWORD;
+	datDateNow :DATE_AND_TIME;
+	datDateSCRRuningNowStart :DATE_AND_TIME;
+	timSCRRunningNow:TIME;
+	sdtRemainTime:SDT2;
+
+	timPumpMaxRunTime:TIME;
+	datPump1Now :DATE_AND_TIME;
+
+	datPump1RunningTime :TIME;
+	datPump1Start :DATE_AND_TIME;
+(*	datPump1End :DATE_AND_TIME; *)
+	datPump2Now :DATE_AND_TIME;
+
+	datPump2RunningTime :TIME;
+	datPump2Start :DATE_AND_TIME;
+(*	datPump2End :DATE_AND_TIME; *)
+
+	sdtMaxPumpRun:SDT2;
+	sdtPump1:SDT2;
+	sdtPump2:SDT2;
+(* === Alarm Warning Event value ======================================================================== *)
+	ioFault1 				 :IOFAULT1_UC;
+	ioFault2 				 :IOFAULT2_UC;
+	ioFault3 				 :IOFAULT3_UC;
+
+	alSensorAlarmStatus:WORD;
+	alSensorAlarmStatusCnt:WORD;
+	alSensorAlarmStatus_GE:WORD;
+	alSensorAlarmStatusCnt_GE:WORD;
+
+	iErrorCountOld:INT:=0;
+	iWarningCountOld :INT:=0;
+	iErrorCountOld_GE:INT:=0;
+
+	bNewErrorPulse:BOOL:=0;
+	bNewErrorPulse_GE:BOOL:=0;
+	bNewError:BOOL:=0;
+	bNewError_GE:BOOL:=0;
+	WarningStatus:BOOL:=0;
+	warningCode 			 :WARNINGCODE_UC;
+	uiPopupWarningCode 		 :WORD:=0;
+
+	al_CMN_SystemAlarm :SYSTEMALARM_UC;
+	al_CMN_SystemAlarm2 :SYSTEMALARM2_UC;
+	al_LP_SystemAlarm :LP_SYSTEMALARM_UC;
+	al_GE_SystemAlarm :GE_SYSTEMALARM_UC;
+
+ (*	alSensorAlarm :ARRAY [1..16] OF SENSORALARM_UC;
+	alSensorAlarm2 :ARRAY [1..16] OF SENSORALARM_UC;*)
+	alSensorAlarm3 :ARRAY [1..16] OF SENSORALARM_UC;
+
+ 	eventList0 :EVENTLIST_UC0;
+	eventList1 :EVENTLIST_UC1;
+	eventList2 :EVENTLIST_UC2;
+	eventList3 :EVENTLIST_UC3;
+	eventList4 :EVENTLIST_UC4;
+	eventList5 :EVENTLIST_UC5;
+	eventList6 :EVENTLIST_UC6;
+	eventList7 :EVENTLIST_UC7;
+(* ===== Manual mode parameter ======================================================================== *)
+
+	manMode1:MANMODE1_UC;
+	manMode2:MANMODE2_UC;
+	manmode_cmd_Run:MANMODE_CMD_RUN_UC;
+	manmode_cmd_Stop:MANMODE_CMD_STOP_UC;
+
+(* ===== HMI parameter ======================================================================== *)
+	hmiSetup:HMISETUP_UC;
+	hmiCmd:HMICMD_UC;
+	HmiCmdOperation	:HMICOMOP_UC;
+	HmiCmdOperation2:HMICOMOP2_UC;
+	hmiAOCmd:HMICMDAOREAL;
+
+(* === ME LP Parameter definition =============================================================== *)
+
+	BSV : POSVV;
+	RTV : POSVV;
+	EGB_BV : POSVV;
+	EGB_SV : SAVV;
+	BTV:SAVV;
+	ASV:SAVV;
+	RBV:SAVV;
+	RSV:SAVV;
+	blower: BLOWER;
+	SupplyStarter: SUPPLYSTARTER;
+	ercs:ERCS;
+	Dosing:DOSING_UNIT;
+	burner:BURNER_ST;
+	ams:AMS_ST;
+	aUDC_Temp:UDCTemp;
+
+	rUreaConsumptionNow:REAL;
+	rNO1UreaConsumptionNow:REAL;
+	rNO2UreaConsumptionNow:REAL;
+	rNO3UreaConsumptionNow:REAL;
+	rNO4UreaConsumptionNow:REAL;
+	aiUDCinletTempMean:REAL;
+	(*	aiUDCinletTempCrossDeviation:ARRAY [1..3,1..3] OF REAL; *)
+	uiDosingFMerrorCnt:UINT;
+	uiDosingStatus:WORD:=0;
+	uiSootblowerStatus :WORD:=0; (* soot blower status update*)
+	rMassFlowRate:REAL:=0.0;  (* mass flow rate calculated value *)
+	rFlowRateTarget:REAL:=0.0;(* blower flow rate target related TO the engine load*)
+	rPDT4RTVTarget:REAL:=12.0; (*  RTV pdt target value for PID control *)
+	MinLoad: REAL:=10.0;
+
+ 	uiRunningSupplyPumpNo:WORD:=0;
+	iNo1PumpStart:BOOL:=FALSE;
+	iNo2PumpStart:BOOL:=FALSE;
+	iNo1PumpStartState:UINT:=0;
+	iNo1PumpStartCnt:UDINT:=0;
+	iNo2PumpStartState:UINT:=0;
+	iNo2PumpStartCnt:UDINT:=0;
+	iNo1PumpStop:BOOL:=FALSE;
+	iNo2PumpStop:BOOL:=FALSE;
+	iNo1PumpStopState:UINT:=0;
+	iNo1PumpStopCnt:UDINT:=0;
+	iNo2PumpStopState:UINT:=0;
+	iNo2PumpStopCnt:UDINT:=0;
+	Supply_Pump1_Manual_Start_flag:BOOL:=FALSE;
+	Supply_Pump2_Manual_Start_flag:BOOL:=FALSE;
+	Supply_Pump1_Manual_Stop_flag:BOOL:=FALSE;
+	Supply_Pump2_Manual_Stop_flag:BOOL:=FALSE;
+	SupplyPumpStart:BOOL:=FALSE;
+	SupplyPumpStartState:UINT:=0;
+	SupplyPumpStartCnt:UINT:=0;
+	SupplyPumpStop:BOOL:=FALSE;
+	SupplyPumpStopState:UINT:=0;
+	SupplyPumpStopCnt:UINT:=0;
+
+	SupplyPumpStopFromGE:BOOL:=FALSE;
+	SupplyPumpStopFromME:BOOL:=FALSE;
+	SupplyPumpStartFromGE:BOOL:=FALSE;
+	SupplyPumpStartFromME:BOOL:=FALSE;
+
+	SupplyPumpMonitoring:BOOL:=FALSE;
+	SupplyPumpMonitoringState:UINT:=0;
+	SupplyPumpMonitoringCnt:UINT:=0;
+	SupplyUnitRunning:BOOL:=FALSE;
+	SupplyUnitChangeOverTrial_number:UINT:=2;
+	SupplyUnitChangeOver:BOOL:=FALSE;
+	SupplyUnitChangeOver_Pump1FromPT:BOOL:=FALSE;
+	SupplyUnitChangeOver_Pump2FromPT:BOOL:=FALSE;
+	SupplyUnitChangeOverState:UINT:=0;
+	SupplyUnitChangeOverCnt:UINT:=0;
+	DosingPIDbFirstTime:BOOL:=TRUE;
+	SupplyUnitChangeOverTrial:UINT:=0;
+(*	SupplyUnitChangeOverWaitCnt:UINT:=0;  *)
+
+	wSootBlowingOnTime:WORD:=1;
+	bScrStopFromSupplyUnit:BOOL;  (*  SCR stop flag from supply unit*)
+	bFlushingRequested:BOOL:=0;
+	bQuickDosingStop:BOOL:=0;
+	fVentingEnable:BOOL:=0;(* Venting enable flag *)
+	(* flag for dosing unit stop   *)
+	bDosingUnitStop:BOOL:=0;
+	bSootFire:BOOL:=0;  (* soot fire alarm  *)
+	bDosingUnitShutDown:BOOL:=0;
+	bDosingUnitRunningProcess:BOOL:=0;  (* dosing unit running process flag  *)
+	(* pid   *)
+	iDosingPIDCnt:UINT:=0;
+	iEGBBVPIDCnt:UINT:=0;
+	iBSVPIDCnt:UINT:=0;
+	iBlowerPIDCnt:UINT:=0;
+	iBlowerFlowPIDCnt:UINT:=0;
+	iSootBlowingVVno:WORD:=0;
+
+	iBurnerPIDCnt:UINT:=0;  (* Burner PID Control Counter *)	
+
+	iRegenerationEnable:BOOL:=0;
+	bBlower_fPIDEnable:BOOL:=FALSE;
+	bBlowerFlow_fPIDEnable:BOOL:=FALSE;
+(*	iBurnerStart:BOOL:=FALSE; *)
+(*	iBurnerRunState:UINT:=0; *)
+(*	iBurnerRunCnt:UINT:=0; *)
+	fFirstRun:BOOL:=TRUE;   (* IO Check mean function reset flag *)
+(*	INITIAL: INT :=0; *)
+	iRegenerationFailCount : UINT:=0;
+	fAutoValveRun:BOOL:=FALSE;
+(*	fAI_PCW_Update:BOOL:=FALSE; *)
+(*	fDI_PCW_Update:BOOL:=FALSE; *)
+(*	fAO_PCW_Update:BOOL:=FALSE; *)
+(*	fDO_PCW_Update:BOOL:=FALSE; *)
+(*	fPID_PCW_Update:BOOL:=FALSE; *)
+(* mass_flowrate new at 2017.07.21.  *)
+
+(* modified at 2019.05.04. *)
+(*
+	rDiameter1:REAL:=0.4392;
+	rDiameter2:REAL:=0.257;
+*)
+	rCoefficient_D:REAL:=0.61;(* range=0.6~ 0.65  *)
+	rCoeffieient_G:REAL:=9.80665; (* coefficient for range calculation, mmH2O --> Pa  *)
+
+	PIDFirstTimeReleaseCnt:UINT:=0;
+
+	(* PID structure is initialized *)
+	pid_Dosing: struct_reg3_pid := (Kp := 2.5, OutMax := 95.0, OutMin := 0.0, Ki := 0.25, Kc := 0.5, Kd := 0.0, K := 1.0);
+	pid_EGB_BV: struct_reg3_pid := (Kp := 2.5, OutMax := 95.0, OutMin := 0.0, Ki := 0.25, Kc := 0.5, Kd := 0.0, K := 1.0);
+	pid_BSV: struct_reg3_pid := (Kp := 2.5, OutMax := 95.0, OutMin := 0.0, Ki := 0.25, Kc := 0.5, Kd := 0.0, K := 1.0);
+	pid_BlowerPDT: struct_reg3_pid := (Kp := 2.5, OutMax := 55.0, OutMin := 5.0, Ki := 0.25, Kc := 0.5, Kd := 0.0, K := 1.0);
+	pid_Blower_Speed: struct_reg3_pid := (Kp := 2.5, OutMax := 55.0, OutMin := 5.0, Ki := 0.25, Kc := 0.5, Kd := 0.0, K := 1.0);
+
+	pid_Burner: struct_reg3_pid := (Kp := 2.5, OutMax := 55.0, OutMin := 5.0, Ki := 0.25, Kc := 0.5, Kd := 0.0, K := 1.0);
+
+	rdt:REAL:=0.02;
+	iVentingState:UINT:=0;
+	iVentingCnt:UDINT:=0;
+
+	iStandbyHeatState:UINT:=0;
+	iStandbyHeatCnt:UDINT:=0;
+	bStandbyHeatRun:BOOL:=0;
+	iHeatingEGState:UINT:=0;
+	iHeatingEGCnt:UDINT:=0;
+	iDosingReadyState:UINT:=0;
+	iDosingReadyCnt:UDINT:=0;
+	bUreaInjection:BOOL:=0;
+	iUreaInjectionState:UINT:=0;
+	iUreaInjectionCnt:UDINT:=0;
+
+	iSealingState:UINT:=0;
+	iSealingCnt:UDINT:=0;
+	iRegenerationState:UINT:=0;
+	iRegenerationCnt:UDINT:=0;
+	bRegenerationRun:BOOL:=0;
+(*	iValveControlState:UINT:=0;
+	iValveControlCnt:UDINT:=0;
+*)	iEmergencyStopState:UINT:=0;
+(*	iEmergencyStopCnt:UINT:=0;  *)
+	iValveInitialState:UINT:=0;
+	iValveInitialCnt:UDINT:=0;
+	iSootBlowingState:UINT:=0;
+	iSootBlowingCnt:UDINT:=0;
+	bSootBlowingPDTState:BOOL:=0;
+	uiSootBlowingPDTErrCnt:UDINT:=0;
+	iFlushingState:UINT:=0;
+	iFlushingCnt:UDINT:=0;
+(*	iSCRNormalStopState:UINT:=0;
+ 	iSCRNormalStopCnt:UDINT:=0;  *)
+	bSootBlowing :BOOL:=FALSE;
+	bSootBlowingPDTHi :BOOL:=FALSE;
+	iStopValveControl:BOOL :=0;
+	iFlushingEnable:BOOL:=0;
+	iCoolingState:UINT:=0;
+	iCoolingCnt:UDINT:=0;
+	bCoolingEnabled:BOOL:=0;
+	CoolingActive:BOOL:=0;
+	iStandbyHeatfault:UINT:=0;
+ 	lStandbyHeatFailTime:UDINT:=0;
+	uiCoolingLeftTime 	:UDINT:=0;
+	bDosingSafetyCheck:BOOL:=0;
+
+	diSupplyUreaInletPDS:BOOL:=FALSE;
+
+
+
+(* === Set modbusmap ======================================================================== *)
+	modbusmap: ARRAY [1..3000] OF INT;
+
+(*	modbusmap parameter *)
+(* ======================================================================================================== *)
+	Supply_Req:SUPPLY_REQ;
+
+ 	DI_0,DI_0_Law,DI_0_ManSet,DI_0_AutoFlag  	:DI_UC0;
+ 	DI_1,DI_1_Law,DI_1_ManSet,DI_1_AutoFlag,	DI_1_Display  	:DI_UC1;
+ 	DI_2,DI_2_Law,DI_2_ManSet,DI_2_AutoFlag  	:DI_UC2;
+ 	DI_3,DI_3_Law,DI_3_ManSet,DI_3_AutoFlag  	:DI_UC3;
+
+	AI_0_AutoFlag 			 :AI_UC0;
+	AI_1_AutoFlag 			 :AI_UC1;
+
+	DO_0,DO_0_Law, DO_0_ManSet,DO_0_AutoFlag	:DO_UC0;
+	DO_1,DO_1_Law, DO_1_ManSet,DO_1_AutoFlag	:DO_UC1;
+	DO_2,DO_2_Law, DO_2_ManSet,DO_2_AutoFlag	:DO_UC2;
+	DO_3,DO_3_Law, DO_3_ManSet,DO_3_AutoFlag, DO_3_Display,DO_3_DELAY, SOL_DO_3:DO_UC3;
+	DO_4,DO_4_Law, DO_4_ManSet,DO_4_AutoFlag, DO_4_Display,DO_4_DELAY, SOL_DO_4:DO_UC4;
+	DO_5,DO_5_Law, DO_5_ManSet,DO_5_AutoFlag, DO_5_Display,DO_5_DELAY, SOL_DO_5:DO_UC5;
+	DO_6,DO_6_Law, DO_6_ManSet,DO_6_AutoFlag, DO_6_Display,DO_6_DELAY, SOL_DO_6:DO_UC6;
+
+	AO_0_AutoFlag 			 :AO_UC0;
+
+	iStatus 				 :OP_STATUS_UC;
+	stDosingManCond 		 :DOSING_MANUAL_CONDITION_UC;
+	stSupplyManCond 		 :SUPPLY_PUMP_MANUAL_COND_UC;
+	stDosingStopCond		: DOSING_STOP_CONDITION_UC;
+	stInterface				:Interface_Check_UC;
+	iStatusActive 			:STATUSFLAG_UC;
+	valve_run 				:VALVE_RUN_UC;
+	iSootblowerDelayTime 	:WORD:=0;
+
+	BurnerFORunStop :BOOL:=FALSE;
+	MGOPumpRun:BOOL:=FALSE;
+	uiDosingLawOld:UINT;  (* count law old value for dosing flowrate *)
+ 	uiMassFlowLawOld:UINT;(* count law old value for mass flowrate *)
+	uiDosingLawFlag  :WORD;
+	uiMassFlowLawFlag  :WORD;
+
+(*  Common variable definition*)
+	gbAll_SCR_Manual_mode:BOOL:=FALSE;
+	No1_Supply  :PUMP_Typ;
+	No2_Supply  :PUMP_Typ;
+	No1_Transfer  :PUMP_Typ;
+	No2_Transfer  :PUMP_Typ;
+	TransferAutoMode :BOOL:=1;
+	TransferRun		:BOOL:=0;  (* Transfer run status *)
+	CMN: Common_Typ;
+(*  ME LP variable definition*)
+	LP:LP_Typ;
+	LP_SET:LP_SET_Typ;  (*  hmi PARAMETER SETTING WINDOW*)
+	LP_BURNER:BURNER_Typ;
+	LP_UDC:UDC_Typ;
+	LP_PROCESS_SCR:LP_PROC_DOSING; (*  Process status for M/E LP SCR*)
+(*	LP_INHIBIT_SET:LP_INHIBIT; *) (*  HMI INHIBIT SETTING WINDOW*)
+
+(*  ME HP variable definition*)
+(*	HP:HP_Typ;*)
+
+(*  GE variable definition*)
+	No1:GE_Typ;
+	No2:GE_Typ;
+	No3:GE_Typ;
+	No4:GE_Typ;
+
+
+(* ------------------------------------------------------------------------ *)
+(* Common Input parameter*)
+
+	MOD_Reset	:	RPC_ResetMod;
+	start		:	BOOL:=1;
+
+	cardId3		:	DINT;
+	cardId4		:	DINT;
+	cardId5		:	DINT;
+	cardId6		:	DINT;
+	cardId7		:	DINT;
+	cardId8		:	DINT;
+	cardId9		:	DINT;
+	cardId10		:	DINT;
+	cardId11		:	DINT;
+	cardId12		:	DINT;
+	cardId13		:	DINT;
+	cardId14		:	DINT;
+	cardId15		:	DINT;
+	cardId16		:	DINT;
+	cardId17		:	DINT;
+	cardId18		:	DINT;
+	cardId19		:	DINT;
+	cardId20		:	DINT;
+	cardId21		:	DINT;
+	cardId22		:	DINT;
+	cardId23		:	DINT;
+	cardId24		:	DINT;
+	cardId25		:	DINT;
+	cardId26		:	DINT;
+	cardId27		:	DINT;
+	cardId28		:	DINT;
+	cardId29		:	DINT;
+	cardId30		:	DINT;
+(* ------------------------------------------------------------------------ *)
+(* Plasma Burner variable  *)
+(*	LP_PLAZMA:Plazma_Typ; (*  Plazma burner io definition*)
+	iBurnerState:UINT:=0;
+	iBurnerCnt:UDINT:=0;
+	bBurnerRun:BOOL:=0;
+	rBurnerTempMean:REAL:=0;
+	BurnerPIDbFirstTime:BOOL:=TRUE;
+	bBurner_fPIDEnable:BOOL:=FALSE;
+*)
+(* ------------------------------------------------------------------------ *)
+(* GE DI Parameter  *)
+ 	DI_0_GE,DI_0_Law_GE,DI_0_ManSet_GE,DI_0_AutoFlag_GE  	:DI_UC0_GE;
+	DI_1_GE,DI_1_Law_GE,DI_1_ManSet_GE,DI_1_AutoFlag_GE  	:DI_UC1_GE;
+	DI_2_GE,DI_2_Law_GE,DI_2_ManSet_GE,DI_2_AutoFlag_GE  	:DI_UC2_GE;
+	DI_3_GE,DI_3_Law_GE,DI_3_ManSet_GE,DI_3_AutoFlag_GE  	:DI_UC3_GE;
+
+	DO_0_GE, DO_0_Law_GE, DO_0_ManSet_GE, DO_0_AutoFlag_GE  :DO_UC0_GE;
+	DO_1_GE, DO_1_Law_GE, DO_1_ManSet_GE, DO_1_AutoFlag_GE  :DO_UC1_GE;
+	DO_2_GE, DO_2_Law_GE, DO_2_ManSet_GE, DO_2_AutoFlag_GE  :DO_UC2_GE;
+	DO_3_GE, DO_3_Law_GE, DO_3_ManSet_GE, DO_3_AutoFlag_GE  :DO_UC3_GE;
+
+	AI_0_AutoFlag_GE 	 :AI_UC0_GE;
+
+	AO_0_AutoFlag_GE 	 :AO_UC0_GE;
+
+(* ------------------------------------------------------------------------ *)
+(* HP Parameter  *)
+(*	DI_0_HP 			 :DI_UC0_HP;*)
+
+	seccountup: UDINT; (*1 tick = 1sec*)
+	table_apply:BOOL:=TRUE;
+	LP_Dosing_Shutdown_Debug_Code:ARRAY[1..64] OF BOOL;
+	Heatingflag:BOOL:=FALSE;
+
+END_VAR
+
+VAR_GLOBAL CONSTANT
+   	m_PI:REAL :=3.141593;
+	(*ME status list*)
+	stInitial:			UINT :=16#0000; (*description "Initial" *)
+	stPrepare_Ready:	UINT :=16#0010; (*description "Engine Stop " *)
+	stValveInitial:		UINT :=16#0020; (*description "Valve Initial " *)
+	stStandbyHeat:		UINT :=16#0030; (*description "Standby Heat" *)
+	stStandbyHeatStop:	UINT :=16#1030; (*description "Standby Heat Stop " *)
+	stReady:			UINT :=16#0100; (*description "Ready " *)
+	stVenting:			UINT :=16#0110; (*description "Venting " *)
+(*	stVentSealing:		UINT :=16#0110; *)(*description " " *)
+	stVentingstop:		UINT :=16#1110; (*description "Venting Stop " *)
+	stSealing:			UINT :=16#0120; (*description "Sealing " *)
+	stSealingstop:		UINT :=16#1120; (*description "Sealing Stop " *)
+	stRegeneration:		UINT :=16#0140; (*description "Regeneration " *)
+	stRegenerationStop:	UINT :=16#1140; (*description "Regeneration Stop " *)
+	stHeatingEG:		UINT :=16#0200; (*description "Heating(EG) " *)
+	stHeatingEgStop:	UINT :=16#1200; (*description "Heat(EG) Stop " *)
+	stDosingReady:		UINT :=16#0210; (*description "Dosing Ready " *)
+	stDosingReadyStop:	UINT :=16#1210; (*description "Dosing Ready Stop " *)
+	stCooling:			UINT :=16#0220; (*description "Cooling " *)
+	stCoolingStop:		UINT :=16#1220; (*description "Cooling Stop " *)
+	stUreaInjection:	UINT :=16#0240; (*description "Urea Injection " *)
+	stSCRStop:			UINT :=16#1240; (*description "SCR Stop " *)
+	stFlushing:			UINT :=16#0250; (*description "Flushing " *)
+	stFlushingStop:		UINT :=16#1250; (*description "Flushing Stop " *)
+	stEmergencyStop:	UINT :=16#0800; (*description "Emergency Stop " *)
+
+
+	(*  Ship no for specific parameter   *)
+	SH909:				UINT:=0;
+	S147:				UINT:=1;
+	S2940:   			UINT:=2;
+	SH919:   			UINT:=3;
+	S3024:   			UINT:=4;  (*  3028, 5EA*)
+	SH131010:   		UINT:=5; (*131012  , 3EA *)
+	SN2277:   			UINT:=6; (*   4EA*)
+	SHIP3024:   		UINT:=10;  (*  3024 SPECIAL*)
+	SN3097:   			UINT:=11;
+	NTS2495:   			UINT:=12;
+	DW0120809:   			UINT:=13;
+
+	vvClose:REAL:=20.0;
+	vvOpen:REAL:=80.0;
+	OPEN:BOOL:=1;
+	CLOSE:BOOL:=0;
+	tSec:WORD:=0;
+	TMIN:WORD:=1;
+	tHour:WORD:=2;
+	HiLSMODE:BOOL:=0; (* HiLS test =1, Application =0  *)
+
+ (*  	liTick:UDINT:=50;  *)
+(*
+	Heartbeat 50msec
+	Main task 20msec
+	Seq task 100msec
+	uHeartTick:UDINT:=20; (*uHeartTick (20)*50->1sec in the seq task*)
+	uMainTick:UDINT:=50; (*uMainTick (50)*20->1sec in the seq task*)
+	uSeqTick:UDINT:=10; (*uSeqTick (10)*100-> 1sec in the seq task*)
+*)
+	uHeartTick:UDINT:=20; (*uHeartTick (20)*50->1sec in the seq task*)
+	uMainTick:UDINT:=50; (*uMainTick (50)*20->1sec in the seq task*)
+	uSeqTick:UDINT:=10; (*uSeqTick (10)*100-> 1sec in the seq task*)
+	uliTick:UDINT:=50; (*ulitick == 1sec in the main task*)
+	uliTick100ms:UDINT:=10; (*ulitick100ms == 1sec  in the seq task*)
+	liTick100ms:DINT:=10;
+
+
+END_VAR
+
+

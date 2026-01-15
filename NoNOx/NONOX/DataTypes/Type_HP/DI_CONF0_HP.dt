@@ -1,0 +1,22 @@
+TYPE DI_CONF0_HP :
+	STRUCT
+(*HP AI channel list
+refernece document: DI list of tab hp_type
+*)
+		Enable_Reducing_Agent:BOOL; (*  Ch1*)(*reducing agent = dosing *)
+		Soot_Blower_Allowed	:BOOL;(*  Ch2*)
+		Flush_Allowed		:BOOL;(*  Ch3*)
+
+		Emcy_Stop_Panel		:BOOL;(*  Ch5*)
+		Emcy_Stop_Bridge	:BOOL;(*  Ch6*)
+		Emcy_Stop_ECR		:BOOL;(*  Ch7*)
+		Emcy_Stop_Yard		:BOOL;(*  Ch7*)
+
+		VentingSealing_Start:BOOL;(*  Ch16*)
+		SCR_Remote_mode		:BOOL;(*  Ch20*)
+		Supply_Pump_Auto	:BOOL;(*  Ch21*)
+		SCR_Emcy_Stop		:BOOL;(*  Ch22*)
+
+
+	END_STRUCT
+END_TYPE

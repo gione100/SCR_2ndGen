@@ -1,0 +1,16 @@
+TYPE AOCONFIG :
+	STRUCT
+		oRawOutput:WORD;
+		wAODisplay:WORD;
+		rScale:REAL;
+		rRatio:REAL;
+		rOffset:REAL;
+		rAOValue:REAL;
+		rAOValueMan:REAL;
+		rMin:REAL;
+		rMax:REAL;
+		iStatus:UINT;
+		fPIDEnable:BOOL;
+		flag:AISENSORFLAG_UC;
+	END_STRUCT
+END_TYPE

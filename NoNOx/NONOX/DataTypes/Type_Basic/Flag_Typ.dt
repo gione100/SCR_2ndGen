@@ -1,0 +1,18 @@
+TYPE Flag_Typ :
+	STRUCT
+		Man		:	BOOL;	(* AUTO/Manual CONTROL		*)
+		ENA_HH	:	BOOL;	(* Alarm Enable Flag for HH *)
+		ENA_HI	:	BOOL;	(* Alarm Enable Flag for HI *)
+		ENA_LO	:	BOOL;	(* Alarm Enable Flag for LO *)
+		ENA_LL	:	BOOL;	(* Alarm Enable Flag for LL *)
+		ENA_SF	:	BOOL;	(* Alarm Enable Flag for Inhibit  *)
+		ENA_SP  :   BOOL;   (* Alarm Suppress flag for all*)
+		
+		HH		:	BOOL;	(* High-High Alarm Active 	*)
+		HI		:	BOOL;	(* High Alarm Active 		*)
+		LO		:	BOOL;	(* Low Alarm Active 		*)
+		LL		:	BOOL;	(* Low-Low Alarm Active	 	*)
+		SF		:	BOOL;	(* Sensor Fault 			*)
+		
+	END_STRUCT
+END_TYPE

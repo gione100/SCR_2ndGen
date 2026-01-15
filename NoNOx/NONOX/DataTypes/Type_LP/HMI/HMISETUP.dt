@@ -1,0 +1,20 @@
+TYPE HMISETUP :
+	STRUCT
+		VentingSetup_flag:BOOL;
+		RegenerationSetup_flag:BOOL;
+		StandbyHeatSetup_flag:BOOL;
+		DosingReadySetup_flag:BOOL;
+		DosingSetup_flag:BOOL;
+		SootBlowSetup_flag:BOOL;
+		CoolingSetup_flag:BOOL;	
+		ControlParmSetup_flag:BOOL;
+		UreaConsumtionClear_flag:BOOL;
+		BasicParameter_Setup:BOOL;
+		ClearDosingTime_flag:BOOL;
+		zSpare4:BOOL;
+		zSpare5:BOOL;
+		zSpare6:BOOL;
+		zSpare7:BOOL;
+		zSpare8:BOOL;
+	END_STRUCT
+END_TYPE

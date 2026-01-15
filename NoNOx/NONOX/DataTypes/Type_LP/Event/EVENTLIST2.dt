@@ -1,0 +1,20 @@
+TYPE EVENTLIST2 :
+	STRUCT
+		MainEngineRunning:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		MainEngineStop:BOOL;
+		BurnerRunning:BOOL;
+		BurnerStop:BOOL;
+		BlowingRunning:BOOL;
+		BlowingStop:BOOL;
+		BurnerReadyOn:BOOL;
+		BurnerReadyOff:BOOL;
+		BlowerReadyOn:BOOL;
+		BlowerReadyOff:BOOL;
+		BurnerMajorAlarmOn:BOOL;
+		BurnerMajorAlarmOff:BOOL;
+		BlowerAlarmOn:BOOL;
+		BlowerAlarmOff:BOOL;
+		SupplyUreaInletPDSOn:BOOL;
+		SupplyUreaInletPDSOff:BOOL;
+	END_STRUCT
+END_TYPE

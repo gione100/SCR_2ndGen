@@ -1,0 +1,20 @@
+TYPE EVENTLIST5 :
+	STRUCT
+		BlowerNo1SolVV:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BlowerNo2SolVV:BOOL;
+		BlowerNo3SolVV:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BlowerNo4SolVV:BOOL;
+		BlowerNo5SolVV:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BlowerNo6SolVV:BOOL;
+		BlowerNo7SolVV:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BlowerNo8SolVV:BOOL;
+		BlowerNo9SolVV:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BlowerNo10SolVV:BOOL;
+		BlowerNo11SolVV:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BlowerNo12SolVV:BOOL;
+		BlowerNo13SolVV:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BlowerNo14SolVV:BOOL;
+		BlowerNo15SolVV:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BlowerNo16SolVV:BOOL;
+	END_STRUCT
+END_TYPE

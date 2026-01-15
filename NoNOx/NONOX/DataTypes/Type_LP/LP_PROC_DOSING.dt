@@ -1,0 +1,96 @@
+TYPE LP_PROC_DOSING :
+	STRUCT
+		bSCR_AutoMan:BOOL;
+		bDosingSystemReady:BOOL;
+		bCooling:BOOL;
+		bDosingRun:BOOL;
+		bFlushingRun:BOOL;
+		bCoolingTimeEnable:BOOL;
+		iCoolingTime:UINT; (*  cooling time =sec*)
+		bFlushingTimeEnable:BOOL;
+		iFlushingTime:UINT;(*  Flushing time =sec*)
+
+		iSootBlowingCurrnetVV:UINT;(*  Current Sootblowing Sol. VV Number*)
+		iSootBlowingWaitTime:UINT;(*  Soot blowing delay time for next Sol. VV*)
+		bSootBlowingAutomode:BOOL;(*  soot blowing operation mode Auto/manual*)
+		bSootBlowingManStart:BOOL;(*  soot blowing manual start command*)
+		bSootBlowingManStop:BOOL;(*  soot blowing manual stop command*)
+		bSootBlowingMERun:BOOL; (*  soot blowing ME Run flag *)
+		bSootBlowingRTVOpen:BOOL; (*  Soot blowing RTV Open flag *)
+
+		bStandbyHeatAutomode:BOOL; (*  Standby Heat operation mode Auto/Manual*)
+		bStandbyHeatManStart:BOOL; (*  Standby Heat manual start command*)
+		bStandbyHeatManStop:BOOL; (*  Standby Heat manual stop command*)
+		bStandbyHeatEngageSCR:BOOL; (*  Standby Heat manual start command*)
+		bStandbyHeatEngineStop:BOOL; (*  Standby Heat manual start command*)
+
+		bStandbyBlowerReady:BOOL; (*  Standby Heat manual start command*)
+		bStandbyBurnerReady:BOOL; (*  Standby Heat manual start command*)
+		bStandbyVVReady:BOOL; (*  Standby Heat manual start command*)
+		bStandbyHeatReady:BOOL; (*  Standby Heat manual start command*)
+
+		bRegenAutomode:BOOL; (*  Regeneration operation mode Auto/Manual*)
+		bRegenManStart:BOOL; (*  Standby Heat manual start command*)
+		bRegenManStop:BOOL; (*  Standby Heat manual stop command*)
+		bRegenEngageSCR:BOOL; (*  Standby Heat manual start command*)
+		bRegenEngineRun:BOOL; (*  Standby Heat manual start command*)
+		bRegenBlowerReady:BOOL; (*  Standby Heat manual start command*)
+		bRegenBurnerReady:BOOL; (*  Standby Heat manual start command*)
+		bRegenLowSulfSupplied:BOOL; (*  Standby Heat manual start command*)
+		bRegenVVReady:BOOL; (*  Standby Heat manual start command*)
+		bRegenRequested:BOOL; (*  Standby Heat manual start command*)
+		iRegenerationTime:UDINT;
+		bVentingManStart:BOOL; (*  Standby Heat manual start command*)
+		bVentingManStop:BOOL; (*  Standby Heat manual stop command*)
+		bVentingEngageSCR:BOOL; (*  Standby Heat manual start command*)
+		bVentingEngineRun:BOOL; (*  Standby Heat manual start command*)
+		bVentingBlowerReady:BOOL; (*  Standby Heat manual start command*)
+		bVentingVVReady:BOOL; (*  Standby Heat manual start command*)
+		iVentingTime:UDINT; (*  venting time =sec*)
+		iSealingTime:UDINT;
+		bDosingAutomode:BOOL; (*  Standby Heat operation mode Auto/Manual*)
+		bDosingManStart:BOOL; (*  Standby Heat manual start command*)
+		bDosingManStop:BOOL; (*  Standby Heat manual stop command*)
+		bDosingControlVVAutomode:BOOL; (*  Standby Heat manual start command*)
+		iDosingControlVVManValue:REAL; (*  Standby Heat manual start command*)
+		bSCRControlManual:BOOL; (*  Standby Heat manual start command*)
+		(* %GD0  : Pump Start
+		 * %GD1  : Pump Stop
+		*)
+		
+		bSupplyPumpNo:BOOL;(*  Supply pump start no*)
+		
+		VentingManual:BOOL; (*  Manual Venting Start*)
+		
+		UreaConsumptionTotal:UDINT; (*  Urea Consumption total value*)
+		UreaConsumptionNow:UDINT;   (*  Urea Consumption Now value*)
+		
+		No1PumpRunningTime:REAL;   (*  No. 1 Supply Pump Running Hour*)
+		No2PumpRunningTime:REAL;   (*  No. 2 Supply Pump Running Hour*)
+		
+		TotalDosingTimeHour:INT;   (*  Total Dosing time Hour*)
+		TotalDosingTimeMin:INT;   (*  Total Dosing time Min*)
+		TotalDosingTimeSec:INT;	   (*  Total Dosing time sec*)
+		RegenerationCount:INT;   (*  Regeneration count*)
+		
+		CurrentDosingTimeHour:INT;    (*  Current Dosing time Hour*)
+		CurrentDosingTimeMin:INT;	  (*  Current Dosing time Min*)
+		CurrentDosingTimeSec:INT;	  (*  Current Dosing time Sec*)
+		
+		bDosingTimeClear:BOOL;		  (* bool Command for Dosing Time Clear*)
+		bUreaConsumptionClear:BOOL;   (* bool Command for Urea Consumption Clear*)
+		
+		BuzzerOff:BOOL;  (* bool status for buzzer off*)
+		BuzzerClear:BOOL; (*  Buzzer alarm clear command*)
+		AlarmAck:BOOL;   (*  Alarm ack command *)
+		BuzzerTest:BOOL; (* lamp test by Class rule*)
+		
+		ReadSetting:BOOL; (* Read Setting from file*)
+		WriteSetting:BOOL; (* Write Setting from file*)
+		
+		bBurnerAutomode:BOOL; (*  Burner operation mode Auto/Manual*)
+		bBurnerStart:BOOL; (*  Burner start command*)
+		bBurnerStop:BOOL; (*  Burner stop command*)
+		
+	END_STRUCT
+END_TYPE

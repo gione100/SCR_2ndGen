@@ -1,0 +1,9 @@
+TYPE FLOWRATE_PARAM :
+	STRUCT
+		Flowrate4Venting:REAL;
+		Flowrate4Regeneration:REAL;
+		Flowrate4StandbyHeat:REAL;
+		MinFlowrate4BurnerStart:REAL;
+		MaxFlowrate:REAL;	
+	END_STRUCT
+END_TYPE

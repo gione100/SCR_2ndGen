@@ -1,0 +1,21 @@
+TYPE DO_CONF_SIL1_1 :
+	STRUCT
+	(*	:BOOL;		(*  Ch17*)
+		:BOOL;		(*  Ch18*)
+		:BOOL;		(*  Ch19*)
+		:BOOL;		(*  Ch20*)
+		:BOOL;		(*  Ch21*)
+		:BOOL;		(*  Ch22*)
+		:BOOL;		(*  Ch23*)
+		:BOOL;		(*  Ch24*)
+		:BOOL;		(*  Ch25*)
+		:BOOL;		(*  Ch26*)
+		:BOOL;		(*  Ch27*)
+		:BOOL;		(*  Ch28*)*)
+		boSupplyPumpAutoSelect:BOOL;		(*  Ch29*)
+		boESDReset:BOOL;					(*  Ch30*)
+		boEmergencyStop:BOOL;				(*  Ch31*)
+		boSCRControlAutoSelect:BOOL;		(*  Ch32*)
+		
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,26 @@
+TYPE AMS_ST : (*AMS: Alarm monitoring system*)
+	STRUCT
+		iMERunning: BOOL;
+		iMELoad:UINT;
+		iLowSulfurSupplied:BOOL;
+		iNO1UreaTankLevelLow:BOOL;
+		iNO2UreaTankLevelLow:BOOL;
+		iNO1UreaTankLevelLowLow:BOOL;
+		iNO2UreaTankLevelLowLow:BOOL;
+		iRegenerationStart:BOOL;
+		iRegenerationStop:BOOL;
+		iStandbyHeatStart:BOOL;
+		iStandbyHeatStop:BOOL;
+
+		oRegenerationReady:BOOL;
+		oRegenerationRunning:BOOL;
+		oStandbyHeatReady:BOOL;
+		oStandbyHeatRunning:BOOL;
+		oSCRMode:BOOL;
+		oNO1SupplyPumpRunning:BOOL;
+		oNO2SupplyPumpRunning:BOOL;
+		oDosingRunning:BOOL;
+		oEmergencyStop:BOOL;
+		oSCRCommonAlarm:BOOL;
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,20 @@
+TYPE STATUSCONTROLPARAM :
+	STRUCT
+			WithEGB:BOOL;  (* with EGB :=1, without :=0*)
+			WINGDMANEngineMakerSelect:BOOL; (*  Linear Calibration is enabled flag   Control Type 1*)
+			UreaTankNo2:BOOL; (* 1=Urea tank No. 2 is used for S147s only, 0= Urea tank is only 1  *)
+			MGOPumpNo2:BOOL; (* MGO pump No. 2 is used or  *)
+		 	MGOPumpStartSigPulse:BOOL;(*Burner FO Run signal pulse type*)
+		 	RTVisOnTheLine:BOOL; (* for 2940s, RTV is different EG line *)
+		 	DosingSafetyCheck:BOOL;(* for Dosing commissioning mode  *)
+		 	WithNOxSensor:BOOL;		(*  with nox sensor*)
+		 	ABSSelect:BOOL;(*  Burner F.O. check   Control Type 2 *)
+			BurnerFOEnable:BOOL; (* Burner F.O. check   Control Type 2 *)
+		 	HiLS_Operation:BOOL;(* HiLS operation for simulation *)
+		 	VentingManual:BOOL; (*  Venting manual flag for SH909s <-- old PIDControlType1*)
+		 	ChamberShutdownDelayOff:BOOL; (* Chamber in/out Temp SD delay off*)
+		 	SiLS_Operation:BOOL; (*  SiLS Operation flag *)
+		 	SealingBlowerEnable:BOOL;(* 1=blower continuously on at sealing mode, 0=blower on/off control at sealing mode  *)
+			EngineTypeWINGD:BOOL;(*   Disable EG Mass flow control for EGB-BV  *)
+	END_STRUCT
+END_TYPE

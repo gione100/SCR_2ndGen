@@ -1,0 +1,25 @@
+TYPE DI_Typ :
+(*
+	Description: structure for Digital Input
+	by MJKIM 2019-03-27
+*)
+	STRUCT
+	Tag		:	STRING[50];	(* TAG NAME 				*)
+	Name	:	STRING[255];	(* I/O Name					*)
+	ID		:	INT;
+	Typ		:	STRING[20];	(* Type of I/O				*)
+	MoNo	:	INT;	(* Module Number			*)
+	SlNo	:	INT;	(* Slot Number				*)
+	ChNo	:	INT;	(* Channel Number			*)
+	Unit	:	STRING[20];	(* UNIT 					*)
+	Man		:	BOOL;	(* AUTO/Manual CONTROL		*)
+	SET		:	BOOL;	(* Mode Change Set			*)
+	VAL		:	BOOL;	(* Hardware INPUT VALUE				*)
+	PV		:	BOOL;	(* PRESENT VALUE for Logic  	*)
+	SV		:	BOOL;	(* Manual SET VALUE				*)
+	AV		:	BOOL;	(* Auto ACTIVE VALUE 	*)
+	DLY		:	REAL;	(* Delay time				*)
+	Alm		:	BOOL;	(* alarm*)
+
+	END_STRUCT
+END_TYPE

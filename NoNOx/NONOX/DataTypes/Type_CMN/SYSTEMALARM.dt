@@ -1,0 +1,22 @@
+TYPE SYSTEMALARM : (*common system alarm mjkim 20200109*)
+	STRUCT
+
+(*40302_0*) No1SupplyPumpAbnormal:BOOL;
+(*40302_1*) No2SupplyPumpAbnormal:BOOL;
+
+(*40302_3*) No1UreaTankLevelLow:BOOL;
+(*40302_4*) No2UreaTankLevelLow:BOOL;
+
+(*40302_6*) No1UreaTankLevelLoLo:BOOL;
+(*40302_7*) No2UreaTankLevelLoLo:BOOL;
+(*40302_8*)	SupplyUreaInletPDSAlarmHigh:BOOL;
+(*40302_9*)	No1SupplyPumpFail:BOOL;
+(*40302_10*)No2SupplyPumpFail:BOOL;
+(*40302_11*)No1SupplyPumpRemoteOffChange:BOOL;
+(*40302_12*)No2SupplyPumpRemoteOffChange:BOOL;
+(*40302_13*)Supply_Urea_Temp_HI:BOOL;
+(*40302_14*)Supply_Urea_Temp_LO:BOOL;
+(*40302_15*)Supply_Urea_Temp_SF:BOOL;
+
+	END_STRUCT
+END_TYPE

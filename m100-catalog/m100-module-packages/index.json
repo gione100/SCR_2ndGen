@@ -1,0 +1,3700 @@
+{
+    "profiles": [
+        {
+            "name": "M100-IO MBase 4.75R",
+            "version": "0.0.1",
+            "profilestatus": "public",
+            "description": {
+                "en": "M100-IO MBase 4.75R Catalog 2024",
+                "de": "M100-IO MBase 4.75R Katalog 2024"
+            },
+            "editable": false,
+            "packages": [
+                {
+                    "categories": [
+                        "aio"
+                    ],
+                    "name": "AIM112",
+                    "description": {
+                        "en": "AIM112",
+                        "de": "AIM112"
+                    },
+                    "version": "3.0.0-20240419.144607-36",
+                    "moduleType": "0x8",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/8/0/2/3.0.0-20240419.144607-36/module-package.swu",
+                    "repositoryVersion": "3.0.0-20240419.144607-36",
+                    "changelogurl": "/packages/8/0/2/3.0.0-20240419.144607-36/changelog.md"
+                },
+                {
+                    "categories": [
+                        "aio"
+                    ],
+                    "name": "AIO112",
+                    "description": {
+                        "en": "AIO112",
+                        "de": "AIO112"
+                    },
+                    "version": "3.0.0-20240419.145205-39",
+                    "moduleType": "0x9",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x3",
+                    "packageurl": "/packages/9/0/3/3.0.0-20240419.145205-39/module-package.swu",
+                    "repositoryVersion": "3.0.0-20240419.145205-39",
+                    "changelogurl": "/packages/9/0/3/3.0.0-20240419.145205-39/changelog.md"
+                },
+                {
+                    "categories": [
+                        "aio"
+                    ],
+                    "name": "AIO104I",
+                    "description": {
+                        "en": "AIO104/I",
+                        "de": "AIO104/I"
+                    },
+                    "version": "3.0.0-20240419.144607-41",
+                    "moduleType": "0x19",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/25/0/2/3.0.0-20240419.144607-41/module-package.swu",
+                    "repositoryVersion": "3.0.0-20240419.144607-41",
+                    "changelogurl": "/packages/25/0/2/3.0.0-20240419.144607-41/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/0/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/1/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x10",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/16/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x2",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/2/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x3",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/3/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x4",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/4/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x5",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/5/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x6",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/6/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x7",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/7/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x8",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/8/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x9",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/9/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xA",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/10/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xB",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/11/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xC",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/12/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xD",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/13/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xE",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/14/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPLxxx",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.3-20240411.080107-30",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xF",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/15/2/1.1.3-20240411.080107-30/module-package.swu",
+                    "repositoryVersion": "1.1.3-20240411.080107-30"
+                },
+                {
+                    "categories": [
+                        "di"
+                    ],
+                    "name": "DIS108",
+                    "description": {
+                        "en": "Digital input",
+                        "de": "Digital input"
+                    },
+                    "version": "2.1.2-20240419.101416-39",
+                    "moduleType": "0x5",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/5/0/1/2.1.2-20240419.101416-39/module-package.swu",
+                    "repositoryVersion": "2.1.2-20240419.101416-39",
+                    "changelogurl": "/packages/5/0/1/2.1.2-20240419.101416-39/changelog.md"
+                },
+                {
+                    "categories": [
+                        "di"
+                    ],
+                    "name": "DIS112",
+                    "description": {
+                        "en": "Digital input",
+                        "de": "Digital input"
+                    },
+                    "version": "2.1.2-20240419.101416-39",
+                    "moduleType": "0x5",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/5/1/1/2.1.2-20240419.101416-39/module-package.swu",
+                    "repositoryVersion": "2.1.2-20240419.101416-39",
+                    "changelogurl": "/packages/5/1/1/2.1.2-20240419.101416-39/changelog.md"
+                },
+                {
+                    "categories": [
+                        "di"
+                    ],
+                    "name": "DIS124",
+                    "description": {
+                        "en": "Digital input",
+                        "de": "Digital input"
+                    },
+                    "version": "2.1.2-20240419.101416-39",
+                    "moduleType": "0x5",
+                    "moduleVariant": "0x2",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/5/2/1/2.1.2-20240419.101416-39/module-package.swu",
+                    "repositoryVersion": "2.1.2-20240419.101416-39",
+                    "changelogurl": "/packages/5/2/1/2.1.2-20240419.101416-39/changelog.md"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOH108",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.5-20240425.124304-48",
+                    "moduleType": "0x7",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/7/0/1/2.1.5-20240425.124304-48/module-package.swu",
+                    "repositoryVersion": "2.1.5-20240425.124304-48"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOS108",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.5-20240424.143654-62",
+                    "moduleType": "0x6",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/6/0/1/2.1.5-20240424.143654-62/module-package.swu",
+                    "repositoryVersion": "2.1.5-20240424.143654-62"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOS112",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.5-20240424.143654-62",
+                    "moduleType": "0x6",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/6/1/1/2.1.5-20240424.143654-62/module-package.swu",
+                    "repositoryVersion": "2.1.5-20240424.143654-62"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOS124",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.5-20240424.143654-62",
+                    "moduleType": "0x6",
+                    "moduleVariant": "0x2",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/6/2/1/2.1.5-20240424.143654-62/module-package.swu",
+                    "repositoryVersion": "2.1.5-20240424.143654-62"
+                },
+                {
+                    "categories": [
+                        "ea"
+                    ],
+                    "name": "EAS102",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.5-20240424.143728-43",
+                    "moduleType": "0xC",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/12/0/2/2.1.5-20240424.143728-43/module-package.swu",
+                    "repositoryVersion": "2.1.5-20240424.143728-43",
+                    "changelogurl": "/packages/12/0/2/2.1.5-20240424.143728-43/changelog.md"
+                },
+                {
+                    "categories": [
+                        "ei"
+                    ],
+                    "name": "EII102",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.6-20240424.143741-46",
+                    "moduleType": "0xB",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x3",
+                    "packageurl": "/packages/11/0/3/2.1.6-20240424.143741-46/module-package.swu",
+                    "repositoryVersion": "2.1.6-20240424.143741-46"
+                },
+                {
+                    "categories": [
+                        "nec"
+                    ],
+                    "name": "NEC102",
+                    "description": {
+                        "en": "node EtherCAT with two ports",
+                        "de": "node EtherCAT with two ports"
+                    },
+                    "version": "1.3.5-20240611.132549-109",
+                    "moduleType": "0xe",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x8002",
+                    "packageurl": "/packages/14/0/32770/1.3.5-20240611.132549-109/module-package.swu",
+                    "repositoryVersion": "1.3.5-20240611.132549-109"
+                },
+                {
+                    "categories": [
+                        "uio"
+                    ],
+                    "name": "UIO106",
+                    "description": {
+                        "en": "Universal input/output module with 6 channels",
+                        "de": "Universal input/output module with 6 channels"
+                    },
+                    "version": "3.0.1-20240424.191857-57",
+                    "moduleType": "0xA",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/10/0/2/3.0.1-20240424.191857-57/module-package.swu",
+                    "repositoryVersion": "3.0.1-20240424.191857-57",
+                    "changelogurl": "/packages/10/0/2/3.0.1-20240424.191857-57/changelog.md"
+                }
+            ],
+            "libraries": [],
+            "defaultProfile": false
+        },
+        {
+            "name": "M100-IO MBase 4.80R",
+            "version": "0.0.1",
+            "profilestatus": "public",
+            "description": {
+                "en": "M100-IO MBase 4.80R Catalog",
+                "de": "M100-IO MBase 4.80R Katalog"
+            },
+            "editable": false,
+            "packages": [
+                {
+                    "categories": [
+                        "aio"
+                    ],
+                    "name": "AIM112",
+                    "description": {
+                        "en": "AIM112",
+                        "de": "AIM112"
+                    },
+                    "version": "3.1.1-20241023.122423-8",
+                    "moduleType": "0x8",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/8/0/2/3.1.1-20241023.122423-8/module-package.swu",
+                    "repositoryVersion": "3.1.1-20241023.122423-8",
+                    "changelogurl": "/packages/8/0/2/3.1.1-20241023.122423-8/changelog.md"
+                },
+                {
+                    "categories": [
+                        "aio"
+                    ],
+                    "name": "AIO112",
+                    "description": {
+                        "en": "AIO112",
+                        "de": "AIO112"
+                    },
+                    "version": "3.1.1-20241023.121120-9",
+                    "moduleType": "0x9",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x3",
+                    "packageurl": "/packages/9/0/3/3.1.1-20241023.121120-9/module-package.swu",
+                    "repositoryVersion": "3.1.1-20241023.121120-9",
+                    "changelogurl": "/packages/9/0/3/3.1.1-20241023.121120-9/changelog.md"
+                },
+                {
+                    "categories": [
+                        "aio"
+                    ],
+                    "name": "AIO104I",
+                    "description": {
+                        "en": "AIO104/I",
+                        "de": "AIO104/I"
+                    },
+                    "version": "3.1.1-20241023.121834-8",
+                    "moduleType": "0x19",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/25/0/2/3.1.1-20241023.121834-8/module-package.swu",
+                    "repositoryVersion": "3.1.1-20241023.121834-8",
+                    "changelogurl": "/packages/25/0/2/3.1.1-20241023.121834-8/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX104",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/0/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/0/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX105",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/1/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/1/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX106",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x2",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/2/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/2/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX107",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x3",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/3/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/3/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX108",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x4",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/4/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/4/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX109",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x5",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/5/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/5/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX110",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x6",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/6/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/6/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX111",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x7",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/7/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/7/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX112",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x8",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/8/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/8/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX113",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x9",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/9/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/9/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX114",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xA",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/10/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/10/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX115",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xB",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/11/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/11/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX116",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xC",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/12/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/12/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX120",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xD",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/13/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/13/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX124",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xE",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/14/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/14/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX128",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xF",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/15/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/15/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX132",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x10",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/16/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/16/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "cs"
+                    ],
+                    "name": "COM102",
+                    "description": {
+                        "en": "Communication Serial",
+                        "de": "Communication Serial"
+                    },
+                    "version": "1.0.0-20250108.141920-18",
+                    "moduleType": "0xD",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x3",
+                    "packageurl": "/packages/13/0/3/1.0.0-20250108.141920-18/module-package.swu",
+                    "repositoryVersion": "1.0.0-20250108.141920-18",
+                    "changelogurl": "/packages/13/0/3/1.0.0-20250108.141920-18/changelog.md"
+                },
+                {
+                    "categories": [
+                        "cs"
+                    ],
+                    "name": "COM104",
+                    "description": {
+                        "en": "Communication Serial",
+                        "de": "Communication Serial"
+                    },
+                    "version": "1.0.0-20250108.141920-18",
+                    "moduleType": "0xD",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x3",
+                    "packageurl": "/packages/13/1/3/1.0.0-20250108.141920-18/module-package.swu",
+                    "repositoryVersion": "1.0.0-20250108.141920-18",
+                    "changelogurl": "/packages/13/1/3/1.0.0-20250108.141920-18/changelog.md"
+                },
+                {
+                    "categories": [
+                        "di"
+                    ],
+                    "name": "DIS108",
+                    "description": {
+                        "en": "Digital input",
+                        "de": "Digital input"
+                    },
+                    "version": "2.1.6-20240823.130452-6",
+                    "moduleType": "0x5",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/5/0/1/2.1.6-20240823.130452-6/module-package.swu",
+                    "repositoryVersion": "2.1.6-20240823.110447-6",
+                    "changelogurl": "/packages/5/0/1/2.1.6-20240823.130452-6/changelog.md"
+                },
+                {
+                    "categories": [
+                        "di"
+                    ],
+                    "name": "DIS112",
+                    "description": {
+                        "en": "Digital input",
+                        "de": "Digital input"
+                    },
+                    "version": "2.1.6-20240823.130452-6",
+                    "moduleType": "0x5",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/5/1/1/2.1.6-20240823.130452-6/module-package.swu",
+                    "repositoryVersion": "2.1.6-20240823.110447-6",
+                    "changelogurl": "/packages/5/1/1/2.1.6-20240823.130452-6/changelog.md"
+                },
+                {
+                    "categories": [
+                        "di"
+                    ],
+                    "name": "DIS124",
+                    "description": {
+                        "en": "Digital input",
+                        "de": "Digital input"
+                    },
+                    "version": "2.1.6-20240823.130452-6",
+                    "moduleType": "0x5",
+                    "moduleVariant": "0x2",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/5/2/1/2.1.6-20240823.130452-6/module-package.swu",
+                    "repositoryVersion": "2.1.6-20240823.110447-6",
+                    "changelogurl": "/packages/5/2/1/2.1.6-20240823.130452-6/changelog.md"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOH108",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.8-20241015.120222-5",
+                    "moduleType": "0x7",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/7/0/1/2.1.8-20241015.120222-5/module-package.swu",
+                    "repositoryVersion": "2.1.8-20241015.120222-5",
+                    "changelogurl": "/packages/7/0/1/2.1.8-20241015.120222-5/changelog.md"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOS108",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.8-20241015.120131-6",
+                    "moduleType": "0x6",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/6/0/1/2.1.8-20241015.120131-6/module-package.swu",
+                    "repositoryVersion": "2.1.8-20241015.120131-6",
+                    "changelogurl": "/packages/6/0/1/2.1.8-20241015.120131-6/changelog.md"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOS112",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.8-20241015.120131-6",
+                    "moduleType": "0x6",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/6/1/1/2.1.8-20241015.120131-6/module-package.swu",
+                    "repositoryVersion": "2.1.8-20241015.120131-6",
+                    "changelogurl": "/packages/6/1/1/2.1.8-20241015.120131-6/changelog.md"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOS124",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.8-20241015.120131-6",
+                    "moduleType": "0x6",
+                    "moduleVariant": "0x2",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/6/2/1/2.1.8-20241015.120131-6/module-package.swu",
+                    "repositoryVersion": "2.1.8-20241015.120131-6",
+                    "changelogurl": "/packages/6/2/1/2.1.8-20241015.120131-6/changelog.md"
+                },
+                {
+                    "categories": [
+                        "ea"
+                    ],
+                    "name": "EAS102",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.8-20241108.112648-7",
+                    "moduleType": "0xC",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/12/0/2/2.1.8-20241108.112648-7/module-package.swu",
+                    "repositoryVersion": "2.1.8-20241108.112648-7",
+                    "changelogurl": "/packages/12/0/2/2.1.8-20241108.112648-7/changelog.md"
+                },
+                {
+                    "categories": [
+                        "ei"
+                    ],
+                    "name": "EII102",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.1.10-20241108.112651-7",
+                    "moduleType": "0xB",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x3",
+                    "packageurl": "/packages/11/0/3/2.1.10-20241108.112651-7/module-package.swu",
+                    "repositoryVersion": "2.1.10-20241108.112651-7",
+                    "changelogurl": "/packages/11/0/3/2.1.10-20241108.112651-7/changelog.md"
+                },
+                {
+                    "categories": [
+                        "nec"
+                    ],
+                    "name": "NEC102",
+                    "description": {
+                        "en": "node EtherCAT with two ports",
+                        "de": "node EtherCAT with two ports"
+                    },
+                    "version": "1.9.0-20241015.235740-208",
+                    "moduleType": "0xe",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x8002",
+                    "packageurl": "/packages/14/0/32770/1.9.0-20241015.235740-208/module-package.swu",
+                    "repositoryVersion": "1.9.0-20241015.235740-208",
+                    "changelogurl": "/packages/14/0/32770/1.9.0-20241015.235740-208/changelog.md"
+                },
+                {
+                    "categories": [
+                        "uio"
+                    ],
+                    "name": "UIO106",
+                    "description": {
+                        "en": "Universal input/output module with 6 channels",
+                        "de": "Universal input/output module with 6 channels"
+                    },
+                    "version": "3.2.4-20241218.091422-14",
+                    "moduleType": "0xA",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/10/0/2/3.2.4-20241218.091422-14/module-package.swu",
+                    "repositoryVersion": "3.2.4-20241218.091422-14",
+                    "changelogurl": "/packages/10/0/2/3.2.4-20241218.091422-14/changelog.md"
+                }
+            ],
+            "libraries": [],
+            "defaultProfile": false
+        },
+        {
+            "name": "M100-IO MBase 4.85R",
+            "version": "0.0.1",
+            "profilestatus": "public",
+            "description": {
+                "en": "M100-IO MBase 4.85R Catalog",
+                "de": "M100-IO MBase 4.85R Katalog"
+            },
+            "editable": false,
+            "packages": [
+                {
+                    "categories": [
+                        "aio"
+                    ],
+                    "name": "AIM112",
+                    "description": {
+                        "en": "AIM112",
+                        "de": "AIM112"
+                    },
+                    "version": "3.2.0-20250331.074108-11",
+                    "moduleType": "0x8",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/8/0/2/3.2.0-20250331.074108-11/module-package.swu",
+                    "repositoryVersion": "3.2.0-20250331.074108-11",
+                    "changelogurl": "/packages/8/0/2/3.2.0-20250331.074108-11/changelog.md"
+                },
+                {
+                    "categories": [
+                        "aio"
+                    ],
+                    "name": "AIO112",
+                    "description": {
+                        "en": "AIO112",
+                        "de": "AIO112"
+                    },
+                    "version": "3.2.0-20250331.134009-13",
+                    "moduleType": "0x9",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x3",
+                    "packageurl": "/packages/9/0/3/3.2.0-20250331.134009-13/module-package.swu",
+                    "repositoryVersion": "3.2.0-20250331.134009-13",
+                    "changelogurl": "/packages/9/0/3/3.2.0-20250331.134009-13/changelog.md"
+                },
+                {
+                    "categories": [
+                        "aio"
+                    ],
+                    "name": "AIO104I",
+                    "description": {
+                        "en": "AIO104/I",
+                        "de": "AIO104/I"
+                    },
+                    "version": "3.2.0-20250331.074642-11",
+                    "moduleType": "0x19",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/25/0/2/3.2.0-20250331.074642-11/module-package.swu",
+                    "repositoryVersion": "3.2.0-20250331.074642-11",
+                    "changelogurl": "/packages/25/0/2/3.2.0-20250331.074642-11/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX104",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/0/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/0/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX105",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/1/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/1/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX106",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x2",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/2/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/2/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX107",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x3",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/3/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/3/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX108",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x4",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/4/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/4/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX109",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x5",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/5/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/5/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX110",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x6",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/6/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/6/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX111",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x7",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/7/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/7/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX112",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x8",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/8/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/8/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX113",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x9",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/9/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/9/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX114",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xA",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/10/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/10/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX115",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xB",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/11/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/11/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX116",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xC",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/12/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/12/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX120",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xD",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/13/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/13/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX124",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xE",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/14/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/14/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX128",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0xF",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/15/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/15/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "bp"
+                    ],
+                    "name": "BPX132",
+                    "description": {
+                        "en": "Module package for backplane",
+                        "de": "Module package for backplane"
+                    },
+                    "version": "1.1.5-20240522.104405-34",
+                    "moduleType": "0x2",
+                    "moduleVariant": "0x10",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/2/16/2/1.1.5-20240522.104405-34/module-package.swu",
+                    "repositoryVersion": "1.1.5-20240522.104405-34",
+                    "changelogurl": "/packages/2/16/2/1.1.5-20240522.104405-34/changelog.md"
+                },
+                {
+                    "categories": [
+                        "cs"
+                    ],
+                    "name": "COM102",
+                    "description": {
+                        "en": "Communication Serial",
+                        "de": "Communication Serial"
+                    },
+                    "version": "1.1.0-20250331.145648-21",
+                    "moduleType": "0xD",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x3",
+                    "packageurl": "/packages/13/0/3/1.1.0-20250331.145648-21/module-package.swu",
+                    "repositoryVersion": "1.1.0-20250331.145648-21",
+                    "changelogurl": "/packages/13/0/3/1.1.0-20250331.145648-21/changelog.md"
+                },
+                {
+                    "categories": [
+                        "cs"
+                    ],
+                    "name": "COM104",
+                    "description": {
+                        "en": "Communication Serial",
+                        "de": "Communication Serial"
+                    },
+                    "version": "1.1.0-20250331.145648-21",
+                    "moduleType": "0xD",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x3",
+                    "packageurl": "/packages/13/1/3/1.1.0-20250331.145648-21/module-package.swu",
+                    "repositoryVersion": "1.1.0-20250331.145648-21",
+                    "changelogurl": "/packages/13/1/3/1.1.0-20250331.145648-21/changelog.md"
+                },
+                {
+                    "categories": [
+                        "di"
+                    ],
+                    "name": "DIS108",
+                    "description": {
+                        "en": "Digital input",
+                        "de": "Digital input"
+                    },
+                    "version": "2.2.0-20250325.071233-11",
+                    "moduleType": "0x5",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/5/0/1/2.2.0-20250325.071233-11/module-package.swu",
+                    "repositoryVersion": "2.2.0-20250325.071233-11",
+                    "changelogurl": "/packages/5/0/1/2.2.0-20250325.071233-11/changelog.md"
+                },
+                {
+                    "categories": [
+                        "di"
+                    ],
+                    "name": "DIS112",
+                    "description": {
+                        "en": "Digital input",
+                        "de": "Digital input"
+                    },
+                    "version": "2.2.0-20250325.071233-11",
+                    "moduleType": "0x5",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/5/1/1/2.2.0-20250325.071233-11/module-package.swu",
+                    "repositoryVersion": "2.2.0-20250325.071233-11",
+                    "changelogurl": "/packages/5/1/1/2.2.0-20250325.071233-11/changelog.md"
+                },
+                {
+                    "categories": [
+                        "di"
+                    ],
+                    "name": "DIS124",
+                    "description": {
+                        "en": "Digital input",
+                        "de": "Digital input"
+                    },
+                    "version": "2.2.0-20250325.071233-11",
+                    "moduleType": "0x5",
+                    "moduleVariant": "0x2",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/5/2/1/2.2.0-20250325.071233-11/module-package.swu",
+                    "repositoryVersion": "2.2.0-20250325.071233-11",
+                    "changelogurl": "/packages/5/2/1/2.2.0-20250325.071233-11/changelog.md"
+                },
+                {
+                    "categories": [
+                        "di"
+                    ],
+                    "name": "DIS136",
+                    "description": {
+                        "en": "Digital input",
+                        "de": "Digital input"
+                    },
+                    "version": "2.2.0-20250325.071233-11",
+                    "moduleType": "0x5",
+                    "moduleVariant": "0x3",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/5/3/1/2.2.0-20250325.071233-11/module-package.swu",
+                    "repositoryVersion": "2.2.0-20250325.071233-11",
+                    "changelogurl": "/packages/5/3/1/2.2.0-20250325.071233-11/changelog.md"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOH108",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.2.0-20250331.073942-8",
+                    "moduleType": "0x7",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/7/0/1/2.2.0-20250331.073942-8/module-package.swu",
+                    "repositoryVersion": "2.2.0-20250331.073942-8",
+                    "changelogurl": "/packages/7/0/1/2.2.0-20250331.073942-8/changelog.md"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOS108",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.3.0-20250325.101216-18",
+                    "moduleType": "0x6",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/6/0/1/2.3.0-20250325.101216-18/module-package.swu",
+                    "repositoryVersion": "2.3.0-20250325.101216-18",
+                    "changelogurl": "/packages/6/0/1/2.3.0-20250325.101216-18/changelog.md"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOS112",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.3.0-20250325.101216-18",
+                    "moduleType": "0x6",
+                    "moduleVariant": "0x1",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/6/1/1/2.3.0-20250325.101216-18/module-package.swu",
+                    "repositoryVersion": "2.3.0-20250325.101216-18",
+                    "changelogurl": "/packages/6/1/1/2.3.0-20250325.101216-18/changelog.md"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOS124",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.3.0-20250325.101216-18",
+                    "moduleType": "0x6",
+                    "moduleVariant": "0x2",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/6/2/1/2.3.0-20250325.101216-18/module-package.swu",
+                    "repositoryVersion": "2.3.0-20250325.101216-18",
+                    "changelogurl": "/packages/6/2/1/2.3.0-20250325.101216-18/changelog.md"
+                },
+                {
+                    "categories": [
+                        "do"
+                    ],
+                    "name": "DOS136",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.3.0-20250325.101216-18",
+                    "moduleType": "0x6",
+                    "moduleVariant": "0x3",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/6/3/1/2.3.0-20250325.101216-18/module-package.swu",
+                    "repositoryVersion": "2.3.0-20250325.101216-18",
+                    "changelogurl": "/packages/6/3/1/2.3.0-20250325.101216-18/changelog.md"
+                },
+                {
+                    "categories": [
+                        "dyn"
+                    ],
+                    "name": "DYN100",
+                    "description": {
+                        "en": "Dynamic Module",
+                        "de": "Dynamic Module"
+                    },
+                    "version": "1.0.0-20250611.100101-9",
+                    "moduleType": "0x20",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x1",
+                    "packageurl": "/packages/32/0/1/1.0.0-20250611.100101-9/module-package.swu",
+                    "repositoryVersion": "1.0.0-20250611.100101-9",
+                    "changelogurl": "/packages/32/0/1/1.0.0-20250611.100101-9/changelog.md"
+                },
+                {
+                    "categories": [
+                        "ea"
+                    ],
+                    "name": "EAS102",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.2.0-20250331.125406-10",
+                    "moduleType": "0xC",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/12/0/2/2.2.0-20250331.125406-10/module-package.swu",
+                    "repositoryVersion": "2.2.0-20250331.125406-10",
+                    "changelogurl": "/packages/12/0/2/2.2.0-20250331.125406-10/changelog.md"
+                },
+                {
+                    "categories": [
+                        "ei"
+                    ],
+                    "name": "EII102",
+                    "description": {
+                        "en": "Test description",
+                        "de": "Test description"
+                    },
+                    "version": "2.2.0-20250331.075013-10",
+                    "moduleType": "0xB",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x3",
+                    "packageurl": "/packages/11/0/3/2.2.0-20250331.075013-10/module-package.swu",
+                    "repositoryVersion": "2.2.0-20250331.075013-10",
+                    "changelogurl": "/packages/11/0/3/2.2.0-20250331.075013-10/changelog.md"
+                },
+                {
+                    "categories": [
+                        "nec"
+                    ],
+                    "name": "NEC102",
+                    "description": {
+                        "en": "node EtherCAT with two ports",
+                        "de": "node EtherCAT with two ports"
+                    },
+                    "version": "2.0.2-20250605.225720-18",
+                    "moduleType": "0xe",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x8002",
+                    "packageurl": "/packages/14/0/32770/2.0.2-20250605.225720-18/module-package.swu",
+                    "repositoryVersion": "2.0.2-20250605.225720-18",
+                    "changelogurl": "/packages/14/0/32770/2.0.2-20250605.225720-18/changelog.md"
+                },
+                {
+                    "categories": [
+                        "uio"
+                    ],
+                    "name": "UIO106",
+                    "description": {
+                        "en": "Universal input/output module with 6 channels",
+                        "de": "Universal input/output module with 6 channels"
+                    },
+                    "version": "3.3.0-20250331.133926-21",
+                    "moduleType": "0xA",
+                    "moduleVariant": "0x0",
+                    "moduleCompatibility": "0x2",
+                    "packageurl": "/packages/10/0/2/3.3.0-20250331.133926-21/module-package.swu",
+                    "repositoryVersion": "3.3.0-20250331.133926-21",
+                    "changelogurl": "/packages/10/0/2/3.3.0-20250331.133926-21/changelog.md"
+                }
+            ],
+            "libraries": [],
+            "defaultProfile": true
+        }
+    ],
+    "packages": [
+        {
+            "categories": [
+                "aio"
+            ],
+            "name": "AIM112",
+            "description": {
+                "en": "AIM112",
+                "de": "AIM112"
+            },
+            "version": "3.0.0-20240419.144607-36",
+            "moduleType": "0x8",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/8/0/2/3.0.0-20240419.144607-36/module-package.swu",
+            "repositoryVersion": "3.0.0-20240419.144607-36",
+            "changelogurl": "/packages/8/0/2/3.0.0-20240419.144607-36/changelog.md"
+        },
+        {
+            "categories": [
+                "aio"
+            ],
+            "name": "AIO112",
+            "description": {
+                "en": "AIO112",
+                "de": "AIO112"
+            },
+            "version": "3.0.0-20240419.145205-39",
+            "moduleType": "0x9",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x3",
+            "packageurl": "/packages/9/0/3/3.0.0-20240419.145205-39/module-package.swu",
+            "repositoryVersion": "3.0.0-20240419.145205-39",
+            "changelogurl": "/packages/9/0/3/3.0.0-20240419.145205-39/changelog.md"
+        },
+        {
+            "categories": [
+                "aio"
+            ],
+            "name": "AIO104I",
+            "description": {
+                "en": "AIO104/I",
+                "de": "AIO104/I"
+            },
+            "version": "3.0.0-20240419.144607-41",
+            "moduleType": "0x19",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/25/0/2/3.0.0-20240419.144607-41/module-package.swu",
+            "repositoryVersion": "3.0.0-20240419.144607-41",
+            "changelogurl": "/packages/25/0/2/3.0.0-20240419.144607-41/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/0/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/1/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x10",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/16/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x2",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/2/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x3",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/3/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x4",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/4/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x5",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/5/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x6",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/6/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x7",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/7/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x8",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/8/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0x9",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/9/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0xA",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/10/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0xB",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/11/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0xC",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/12/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0xD",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/13/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0xE",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/14/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPLxxx",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.3-20240411.080107-30",
+            "moduleType": "0x2",
+            "moduleVariant": "0xF",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/15/2/1.1.3-20240411.080107-30/module-package.swu",
+            "repositoryVersion": "1.1.3-20240411.080107-30"
+        },
+        {
+            "categories": [
+                "di"
+            ],
+            "name": "DIS108",
+            "description": {
+                "en": "Digital input",
+                "de": "Digital input"
+            },
+            "version": "2.1.2-20240419.101416-39",
+            "moduleType": "0x5",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/5/0/1/2.1.2-20240419.101416-39/module-package.swu",
+            "repositoryVersion": "2.1.2-20240419.101416-39",
+            "changelogurl": "/packages/5/0/1/2.1.2-20240419.101416-39/changelog.md"
+        },
+        {
+            "categories": [
+                "di"
+            ],
+            "name": "DIS112",
+            "description": {
+                "en": "Digital input",
+                "de": "Digital input"
+            },
+            "version": "2.1.2-20240419.101416-39",
+            "moduleType": "0x5",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/5/1/1/2.1.2-20240419.101416-39/module-package.swu",
+            "repositoryVersion": "2.1.2-20240419.101416-39",
+            "changelogurl": "/packages/5/1/1/2.1.2-20240419.101416-39/changelog.md"
+        },
+        {
+            "categories": [
+                "di"
+            ],
+            "name": "DIS124",
+            "description": {
+                "en": "Digital input",
+                "de": "Digital input"
+            },
+            "version": "2.1.2-20240419.101416-39",
+            "moduleType": "0x5",
+            "moduleVariant": "0x2",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/5/2/1/2.1.2-20240419.101416-39/module-package.swu",
+            "repositoryVersion": "2.1.2-20240419.101416-39",
+            "changelogurl": "/packages/5/2/1/2.1.2-20240419.101416-39/changelog.md"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOH108",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.5-20240425.124304-48",
+            "moduleType": "0x7",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/7/0/1/2.1.5-20240425.124304-48/module-package.swu",
+            "repositoryVersion": "2.1.5-20240425.124304-48"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOS108",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.5-20240424.143654-62",
+            "moduleType": "0x6",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/6/0/1/2.1.5-20240424.143654-62/module-package.swu",
+            "repositoryVersion": "2.1.5-20240424.143654-62"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOS112",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.5-20240424.143654-62",
+            "moduleType": "0x6",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/6/1/1/2.1.5-20240424.143654-62/module-package.swu",
+            "repositoryVersion": "2.1.5-20240424.143654-62"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOS124",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.5-20240424.143654-62",
+            "moduleType": "0x6",
+            "moduleVariant": "0x2",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/6/2/1/2.1.5-20240424.143654-62/module-package.swu",
+            "repositoryVersion": "2.1.5-20240424.143654-62"
+        },
+        {
+            "categories": [
+                "ea"
+            ],
+            "name": "EAS102",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.5-20240424.143728-43",
+            "moduleType": "0xC",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/12/0/2/2.1.5-20240424.143728-43/module-package.swu",
+            "repositoryVersion": "2.1.5-20240424.143728-43",
+            "changelogurl": "/packages/12/0/2/2.1.5-20240424.143728-43/changelog.md"
+        },
+        {
+            "categories": [
+                "ei"
+            ],
+            "name": "EII102",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.6-20240424.143741-46",
+            "moduleType": "0xB",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x3",
+            "packageurl": "/packages/11/0/3/2.1.6-20240424.143741-46/module-package.swu",
+            "repositoryVersion": "2.1.6-20240424.143741-46"
+        },
+        {
+            "categories": [
+                "nec"
+            ],
+            "name": "NEC102",
+            "description": {
+                "en": "node EtherCAT with two ports",
+                "de": "node EtherCAT with two ports"
+            },
+            "version": "1.3.5-20240611.132549-109",
+            "moduleType": "0xe",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x8002",
+            "packageurl": "/packages/14/0/32770/1.3.5-20240611.132549-109/module-package.swu",
+            "repositoryVersion": "1.3.5-20240611.132549-109"
+        },
+        {
+            "categories": [
+                "uio"
+            ],
+            "name": "UIO106",
+            "description": {
+                "en": "Universal input/output module with 6 channels",
+                "de": "Universal input/output module with 6 channels"
+            },
+            "version": "3.0.1-20240424.191857-57",
+            "moduleType": "0xA",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/10/0/2/3.0.1-20240424.191857-57/module-package.swu",
+            "repositoryVersion": "3.0.1-20240424.191857-57",
+            "changelogurl": "/packages/10/0/2/3.0.1-20240424.191857-57/changelog.md"
+        },
+        {
+            "categories": [
+                "aio"
+            ],
+            "name": "AIM112",
+            "description": {
+                "en": "AIM112",
+                "de": "AIM112"
+            },
+            "version": "3.1.1-20241023.122423-8",
+            "moduleType": "0x8",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/8/0/2/3.1.1-20241023.122423-8/module-package.swu",
+            "repositoryVersion": "3.1.1-20241023.122423-8",
+            "changelogurl": "/packages/8/0/2/3.1.1-20241023.122423-8/changelog.md"
+        },
+        {
+            "categories": [
+                "aio"
+            ],
+            "name": "AIO112",
+            "description": {
+                "en": "AIO112",
+                "de": "AIO112"
+            },
+            "version": "3.1.1-20241023.121120-9",
+            "moduleType": "0x9",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x3",
+            "packageurl": "/packages/9/0/3/3.1.1-20241023.121120-9/module-package.swu",
+            "repositoryVersion": "3.1.1-20241023.121120-9",
+            "changelogurl": "/packages/9/0/3/3.1.1-20241023.121120-9/changelog.md"
+        },
+        {
+            "categories": [
+                "aio"
+            ],
+            "name": "AIO104I",
+            "description": {
+                "en": "AIO104/I",
+                "de": "AIO104/I"
+            },
+            "version": "3.1.1-20241023.121834-8",
+            "moduleType": "0x19",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/25/0/2/3.1.1-20241023.121834-8/module-package.swu",
+            "repositoryVersion": "3.1.1-20241023.121834-8",
+            "changelogurl": "/packages/25/0/2/3.1.1-20241023.121834-8/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX104",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/0/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/0/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX105",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/1/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/1/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX106",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x2",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/2/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/2/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX107",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x3",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/3/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/3/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX108",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x4",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/4/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/4/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX109",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x5",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/5/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/5/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX110",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x6",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/6/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/6/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX111",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x7",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/7/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/7/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX112",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x8",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/8/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/8/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX113",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x9",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/9/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/9/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX114",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xA",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/10/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/10/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX115",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xB",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/11/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/11/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX116",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xC",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/12/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/12/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX120",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xD",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/13/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/13/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX124",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xE",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/14/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/14/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX128",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xF",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/15/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/15/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX132",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x10",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/16/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/16/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "cs"
+            ],
+            "name": "COM102",
+            "description": {
+                "en": "Communication Serial",
+                "de": "Communication Serial"
+            },
+            "version": "1.0.0-20250108.141920-18",
+            "moduleType": "0xD",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x3",
+            "packageurl": "/packages/13/0/3/1.0.0-20250108.141920-18/module-package.swu",
+            "repositoryVersion": "1.0.0-20250108.141920-18",
+            "changelogurl": "/packages/13/0/3/1.0.0-20250108.141920-18/changelog.md"
+        },
+        {
+            "categories": [
+                "cs"
+            ],
+            "name": "COM104",
+            "description": {
+                "en": "Communication Serial",
+                "de": "Communication Serial"
+            },
+            "version": "1.0.0-20250108.141920-18",
+            "moduleType": "0xD",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x3",
+            "packageurl": "/packages/13/1/3/1.0.0-20250108.141920-18/module-package.swu",
+            "repositoryVersion": "1.0.0-20250108.141920-18",
+            "changelogurl": "/packages/13/1/3/1.0.0-20250108.141920-18/changelog.md"
+        },
+        {
+            "categories": [
+                "di"
+            ],
+            "name": "DIS108",
+            "description": {
+                "en": "Digital input",
+                "de": "Digital input"
+            },
+            "version": "2.1.6-20240823.130452-6",
+            "moduleType": "0x5",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/5/0/1/2.1.6-20240823.130452-6/module-package.swu",
+            "repositoryVersion": "2.1.6-20240823.110447-6",
+            "changelogurl": "/packages/5/0/1/2.1.6-20240823.130452-6/changelog.md"
+        },
+        {
+            "categories": [
+                "di"
+            ],
+            "name": "DIS112",
+            "description": {
+                "en": "Digital input",
+                "de": "Digital input"
+            },
+            "version": "2.1.6-20240823.130452-6",
+            "moduleType": "0x5",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/5/1/1/2.1.6-20240823.130452-6/module-package.swu",
+            "repositoryVersion": "2.1.6-20240823.110447-6",
+            "changelogurl": "/packages/5/1/1/2.1.6-20240823.130452-6/changelog.md"
+        },
+        {
+            "categories": [
+                "di"
+            ],
+            "name": "DIS124",
+            "description": {
+                "en": "Digital input",
+                "de": "Digital input"
+            },
+            "version": "2.1.6-20240823.130452-6",
+            "moduleType": "0x5",
+            "moduleVariant": "0x2",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/5/2/1/2.1.6-20240823.130452-6/module-package.swu",
+            "repositoryVersion": "2.1.6-20240823.110447-6",
+            "changelogurl": "/packages/5/2/1/2.1.6-20240823.130452-6/changelog.md"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOH108",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.8-20241015.120222-5",
+            "moduleType": "0x7",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/7/0/1/2.1.8-20241015.120222-5/module-package.swu",
+            "repositoryVersion": "2.1.8-20241015.120222-5",
+            "changelogurl": "/packages/7/0/1/2.1.8-20241015.120222-5/changelog.md"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOS108",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.8-20241015.120131-6",
+            "moduleType": "0x6",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/6/0/1/2.1.8-20241015.120131-6/module-package.swu",
+            "repositoryVersion": "2.1.8-20241015.120131-6",
+            "changelogurl": "/packages/6/0/1/2.1.8-20241015.120131-6/changelog.md"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOS112",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.8-20241015.120131-6",
+            "moduleType": "0x6",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/6/1/1/2.1.8-20241015.120131-6/module-package.swu",
+            "repositoryVersion": "2.1.8-20241015.120131-6",
+            "changelogurl": "/packages/6/1/1/2.1.8-20241015.120131-6/changelog.md"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOS124",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.8-20241015.120131-6",
+            "moduleType": "0x6",
+            "moduleVariant": "0x2",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/6/2/1/2.1.8-20241015.120131-6/module-package.swu",
+            "repositoryVersion": "2.1.8-20241015.120131-6",
+            "changelogurl": "/packages/6/2/1/2.1.8-20241015.120131-6/changelog.md"
+        },
+        {
+            "categories": [
+                "ea"
+            ],
+            "name": "EAS102",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.8-20241108.112648-7",
+            "moduleType": "0xC",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/12/0/2/2.1.8-20241108.112648-7/module-package.swu",
+            "repositoryVersion": "2.1.8-20241108.112648-7",
+            "changelogurl": "/packages/12/0/2/2.1.8-20241108.112648-7/changelog.md"
+        },
+        {
+            "categories": [
+                "ei"
+            ],
+            "name": "EII102",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.1.10-20241108.112651-7",
+            "moduleType": "0xB",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x3",
+            "packageurl": "/packages/11/0/3/2.1.10-20241108.112651-7/module-package.swu",
+            "repositoryVersion": "2.1.10-20241108.112651-7",
+            "changelogurl": "/packages/11/0/3/2.1.10-20241108.112651-7/changelog.md"
+        },
+        {
+            "categories": [
+                "nec"
+            ],
+            "name": "NEC102",
+            "description": {
+                "en": "node EtherCAT with two ports",
+                "de": "node EtherCAT with two ports"
+            },
+            "version": "1.9.0-20241015.235740-208",
+            "moduleType": "0xe",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x8002",
+            "packageurl": "/packages/14/0/32770/1.9.0-20241015.235740-208/module-package.swu",
+            "repositoryVersion": "1.9.0-20241015.235740-208",
+            "changelogurl": "/packages/14/0/32770/1.9.0-20241015.235740-208/changelog.md"
+        },
+        {
+            "categories": [
+                "uio"
+            ],
+            "name": "UIO106",
+            "description": {
+                "en": "Universal input/output module with 6 channels",
+                "de": "Universal input/output module with 6 channels"
+            },
+            "version": "3.2.4-20241218.091422-14",
+            "moduleType": "0xA",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/10/0/2/3.2.4-20241218.091422-14/module-package.swu",
+            "repositoryVersion": "3.2.4-20241218.091422-14",
+            "changelogurl": "/packages/10/0/2/3.2.4-20241218.091422-14/changelog.md"
+        },
+        {
+            "categories": [
+                "aio"
+            ],
+            "name": "AIM112",
+            "description": {
+                "en": "AIM112",
+                "de": "AIM112"
+            },
+            "version": "3.2.0-20250331.074108-11",
+            "moduleType": "0x8",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/8/0/2/3.2.0-20250331.074108-11/module-package.swu",
+            "repositoryVersion": "3.2.0-20250331.074108-11",
+            "changelogurl": "/packages/8/0/2/3.2.0-20250331.074108-11/changelog.md"
+        },
+        {
+            "categories": [
+                "aio"
+            ],
+            "name": "AIO112",
+            "description": {
+                "en": "AIO112",
+                "de": "AIO112"
+            },
+            "version": "3.2.0-20250331.134009-13",
+            "moduleType": "0x9",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x3",
+            "packageurl": "/packages/9/0/3/3.2.0-20250331.134009-13/module-package.swu",
+            "repositoryVersion": "3.2.0-20250331.134009-13",
+            "changelogurl": "/packages/9/0/3/3.2.0-20250331.134009-13/changelog.md"
+        },
+        {
+            "categories": [
+                "aio"
+            ],
+            "name": "AIO104I",
+            "description": {
+                "en": "AIO104/I",
+                "de": "AIO104/I"
+            },
+            "version": "3.2.0-20250331.074642-11",
+            "moduleType": "0x19",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/25/0/2/3.2.0-20250331.074642-11/module-package.swu",
+            "repositoryVersion": "3.2.0-20250331.074642-11",
+            "changelogurl": "/packages/25/0/2/3.2.0-20250331.074642-11/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX104",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/0/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/0/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX105",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/1/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/1/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX106",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x2",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/2/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/2/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX107",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x3",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/3/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/3/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX108",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x4",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/4/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/4/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX109",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x5",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/5/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/5/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX110",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x6",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/6/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/6/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX111",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x7",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/7/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/7/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX112",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x8",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/8/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/8/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX113",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x9",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/9/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/9/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX114",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xA",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/10/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/10/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX115",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xB",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/11/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/11/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX116",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xC",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/12/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/12/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX120",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xD",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/13/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/13/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX124",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xE",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/14/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/14/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX128",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0xF",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/15/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/15/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "bp"
+            ],
+            "name": "BPX132",
+            "description": {
+                "en": "Module package for backplane",
+                "de": "Module package for backplane"
+            },
+            "version": "1.1.5-20240522.104405-34",
+            "moduleType": "0x2",
+            "moduleVariant": "0x10",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/2/16/2/1.1.5-20240522.104405-34/module-package.swu",
+            "repositoryVersion": "1.1.5-20240522.104405-34",
+            "changelogurl": "/packages/2/16/2/1.1.5-20240522.104405-34/changelog.md"
+        },
+        {
+            "categories": [
+                "cs"
+            ],
+            "name": "COM102",
+            "description": {
+                "en": "Communication Serial",
+                "de": "Communication Serial"
+            },
+            "version": "1.1.0-20250331.145648-21",
+            "moduleType": "0xD",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x3",
+            "packageurl": "/packages/13/0/3/1.1.0-20250331.145648-21/module-package.swu",
+            "repositoryVersion": "1.1.0-20250331.145648-21",
+            "changelogurl": "/packages/13/0/3/1.1.0-20250331.145648-21/changelog.md"
+        },
+        {
+            "categories": [
+                "cs"
+            ],
+            "name": "COM104",
+            "description": {
+                "en": "Communication Serial",
+                "de": "Communication Serial"
+            },
+            "version": "1.1.0-20250331.145648-21",
+            "moduleType": "0xD",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x3",
+            "packageurl": "/packages/13/1/3/1.1.0-20250331.145648-21/module-package.swu",
+            "repositoryVersion": "1.1.0-20250331.145648-21",
+            "changelogurl": "/packages/13/1/3/1.1.0-20250331.145648-21/changelog.md"
+        },
+        {
+            "categories": [
+                "di"
+            ],
+            "name": "DIS108",
+            "description": {
+                "en": "Digital input",
+                "de": "Digital input"
+            },
+            "version": "2.2.0-20250325.071233-11",
+            "moduleType": "0x5",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/5/0/1/2.2.0-20250325.071233-11/module-package.swu",
+            "repositoryVersion": "2.2.0-20250325.071233-11",
+            "changelogurl": "/packages/5/0/1/2.2.0-20250325.071233-11/changelog.md"
+        },
+        {
+            "categories": [
+                "di"
+            ],
+            "name": "DIS112",
+            "description": {
+                "en": "Digital input",
+                "de": "Digital input"
+            },
+            "version": "2.2.0-20250325.071233-11",
+            "moduleType": "0x5",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/5/1/1/2.2.0-20250325.071233-11/module-package.swu",
+            "repositoryVersion": "2.2.0-20250325.071233-11",
+            "changelogurl": "/packages/5/1/1/2.2.0-20250325.071233-11/changelog.md"
+        },
+        {
+            "categories": [
+                "di"
+            ],
+            "name": "DIS124",
+            "description": {
+                "en": "Digital input",
+                "de": "Digital input"
+            },
+            "version": "2.2.0-20250325.071233-11",
+            "moduleType": "0x5",
+            "moduleVariant": "0x2",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/5/2/1/2.2.0-20250325.071233-11/module-package.swu",
+            "repositoryVersion": "2.2.0-20250325.071233-11",
+            "changelogurl": "/packages/5/2/1/2.2.0-20250325.071233-11/changelog.md"
+        },
+        {
+            "categories": [
+                "di"
+            ],
+            "name": "DIS136",
+            "description": {
+                "en": "Digital input",
+                "de": "Digital input"
+            },
+            "version": "2.2.0-20250325.071233-11",
+            "moduleType": "0x5",
+            "moduleVariant": "0x3",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/5/3/1/2.2.0-20250325.071233-11/module-package.swu",
+            "repositoryVersion": "2.2.0-20250325.071233-11",
+            "changelogurl": "/packages/5/3/1/2.2.0-20250325.071233-11/changelog.md"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOH108",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.2.0-20250331.073942-8",
+            "moduleType": "0x7",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/7/0/1/2.2.0-20250331.073942-8/module-package.swu",
+            "repositoryVersion": "2.2.0-20250331.073942-8",
+            "changelogurl": "/packages/7/0/1/2.2.0-20250331.073942-8/changelog.md"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOS108",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.3.0-20250325.101216-18",
+            "moduleType": "0x6",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/6/0/1/2.3.0-20250325.101216-18/module-package.swu",
+            "repositoryVersion": "2.3.0-20250325.101216-18",
+            "changelogurl": "/packages/6/0/1/2.3.0-20250325.101216-18/changelog.md"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOS112",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.3.0-20250325.101216-18",
+            "moduleType": "0x6",
+            "moduleVariant": "0x1",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/6/1/1/2.3.0-20250325.101216-18/module-package.swu",
+            "repositoryVersion": "2.3.0-20250325.101216-18",
+            "changelogurl": "/packages/6/1/1/2.3.0-20250325.101216-18/changelog.md"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOS124",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.3.0-20250325.101216-18",
+            "moduleType": "0x6",
+            "moduleVariant": "0x2",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/6/2/1/2.3.0-20250325.101216-18/module-package.swu",
+            "repositoryVersion": "2.3.0-20250325.101216-18",
+            "changelogurl": "/packages/6/2/1/2.3.0-20250325.101216-18/changelog.md"
+        },
+        {
+            "categories": [
+                "do"
+            ],
+            "name": "DOS136",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.3.0-20250325.101216-18",
+            "moduleType": "0x6",
+            "moduleVariant": "0x3",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/6/3/1/2.3.0-20250325.101216-18/module-package.swu",
+            "repositoryVersion": "2.3.0-20250325.101216-18",
+            "changelogurl": "/packages/6/3/1/2.3.0-20250325.101216-18/changelog.md"
+        },
+        {
+            "categories": [
+                "dyn"
+            ],
+            "name": "DYN100",
+            "description": {
+                "en": "Dynamic Module",
+                "de": "Dynamic Module"
+            },
+            "version": "1.0.0-20250611.100101-9",
+            "moduleType": "0x20",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x1",
+            "packageurl": "/packages/32/0/1/1.0.0-20250611.100101-9/module-package.swu",
+            "repositoryVersion": "1.0.0-20250611.100101-9",
+            "changelogurl": "/packages/32/0/1/1.0.0-20250611.100101-9/changelog.md"
+        },
+        {
+            "categories": [
+                "ea"
+            ],
+            "name": "EAS102",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.2.0-20250331.125406-10",
+            "moduleType": "0xC",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/12/0/2/2.2.0-20250331.125406-10/module-package.swu",
+            "repositoryVersion": "2.2.0-20250331.125406-10",
+            "changelogurl": "/packages/12/0/2/2.2.0-20250331.125406-10/changelog.md"
+        },
+        {
+            "categories": [
+                "ei"
+            ],
+            "name": "EII102",
+            "description": {
+                "en": "Test description",
+                "de": "Test description"
+            },
+            "version": "2.2.0-20250331.075013-10",
+            "moduleType": "0xB",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x3",
+            "packageurl": "/packages/11/0/3/2.2.0-20250331.075013-10/module-package.swu",
+            "repositoryVersion": "2.2.0-20250331.075013-10",
+            "changelogurl": "/packages/11/0/3/2.2.0-20250331.075013-10/changelog.md"
+        },
+        {
+            "categories": [
+                "nec"
+            ],
+            "name": "NEC102",
+            "description": {
+                "en": "node EtherCAT with two ports",
+                "de": "node EtherCAT with two ports"
+            },
+            "version": "2.0.2-20250605.225720-18",
+            "moduleType": "0xe",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x8002",
+            "packageurl": "/packages/14/0/32770/2.0.2-20250605.225720-18/module-package.swu",
+            "repositoryVersion": "2.0.2-20250605.225720-18",
+            "changelogurl": "/packages/14/0/32770/2.0.2-20250605.225720-18/changelog.md"
+        },
+        {
+            "categories": [
+                "uio"
+            ],
+            "name": "UIO106",
+            "description": {
+                "en": "Universal input/output module with 6 channels",
+                "de": "Universal input/output module with 6 channels"
+            },
+            "version": "3.3.0-20250331.133926-21",
+            "moduleType": "0xA",
+            "moduleVariant": "0x0",
+            "moduleCompatibility": "0x2",
+            "packageurl": "/packages/10/0/2/3.3.0-20250331.133926-21/module-package.swu",
+            "repositoryVersion": "3.3.0-20250331.133926-21",
+            "changelogurl": "/packages/10/0/2/3.3.0-20250331.133926-21/changelog.md"
+        }
+    ],
+    "libraries": [],
+    "categories": {
+        "categories": [
+            {
+                "id": "digital",
+                "label": {
+                    "en": "Digital Modules",
+                    "de": "Digital Module"
+                },
+                "description": {
+                    "en": "M100 digital modules description",
+                    "de": "M100 digital Module Beschreibung"
+                },
+                "categories": [
+                    {
+                        "id": "di",
+                        "label": {
+                            "en": "Digital Input Modules",
+                            "de": "Digital Input Module"
+                        },
+                        "description": {
+                            "en": "M100 digital Input modules description",
+                            "de": "M100 digital Input Module Beschreibung"
+                        },
+                        "categories": []
+                    },
+                    {
+                        "id": "do",
+                        "label": {
+                            "en": "Digital Output Modules",
+                            "de": "Digital Output Module"
+                        },
+                        "description": {
+                            "en": "M100 digital Output modules description",
+                            "de": "M100 digital Output Module Beschreibung"
+                        },
+                        "categories": []
+                    }
+                ]
+            },
+            {
+                "id": "analog",
+                "label": {
+                    "en": "Analog Modules",
+                    "de": "Analog Module"
+                },
+                "description": {
+                    "en": "M100 analog modules description",
+                    "de": "M100 analog Module Beschreibung"
+                },
+                "categories": [
+                    {
+                        "id": "ai",
+                        "label": {
+                            "en": "Analog Input Modules",
+                            "de": "Analog Input Module"
+                        },
+                        "description": {
+                            "en": "M100 Analog Input modules description",
+                            "de": "M100 Analog Input Module Beschreibung"
+                        },
+                        "categories": []
+                    },
+                    {
+                        "id": "ao",
+                        "label": {
+                            "en": "Analog Output Modules",
+                            "de": "Analog Output Module"
+                        },
+                        "description": {
+                            "en": "M100 Analog Output modules description",
+                            "de": "M100 Analog Output Module Beschreibung"
+                        },
+                        "categories": []
+                    },
+                    {
+                        "id": "aio",
+                        "label": {
+                            "en": "Analog Input/Output Modules",
+                            "de": "Analog Input/Output Module"
+                        },
+                        "description": {
+                            "en": "M100 Analog Input/Output modules description",
+                            "de": "M100 Analog Input/Output Module Beschreibung"
+                        },
+                        "categories": []
+                    }
+                ]
+            },
+            {
+                "id": "counter",
+                "label": {
+                    "en": "Counter Modules",
+                    "de": "Zähler Module"
+                },
+                "description": {
+                    "en": "M100 counter modules description",
+                    "de": "M100 Zähler Module Beschreibung"
+                },
+                "categories": [
+                    {
+                        "id": "ea",
+                        "label": {
+                            "en": "Absolute Encoder Modules",
+                            "de": "Absolut Encoder Module"
+                        },
+                        "description": {
+                            "en": "M100 Absolute Encoder Modules",
+                            "de": "M100 Absolut Encoder Module"
+                        },
+                        "categories": []
+                    },
+                    {
+                        "id": "ei",
+                        "label": {
+                            "en": "Incremental Encoder Modules",
+                            "de": "Incremental Encoder Module"
+                        },
+                        "description": {
+                            "en": "M100 Incremental Encoder Modules",
+                            "de": "M100 Incremental Encoder Module"
+                        },
+                        "categories": []
+                    }
+                ]
+            },
+            {
+                "id": "communication",
+                "label": {
+                    "en": "Communication Modules",
+                    "de": "Kommunikations Module"
+                },
+                "description": {
+                    "en": "M100 communication modules description",
+                    "de": "M100 Kommunikations Module Beschreibung"
+                },
+                "categories": [
+                    {
+                        "id": "cs",
+                        "label": {
+                            "en": "Serial Communication Modules",
+                            "de": "Serielle Kommunikations Module"
+                        },
+                        "description": {
+                            "en": "M100 serial communication modules",
+                            "de": "M100 Serielle Kommunikations Module"
+                        },
+                        "categories": []
+                    }
+                ]
+            },
+            {
+                "id": "fb",
+                "label": {
+                    "en": "Fieldbus Modules",
+                    "de": "Feldbus Module"
+                },
+                "description": {
+                    "en": "M100 fieldbus modules description",
+                    "de": "M100 Feldbus Module Beschreibung"
+                },
+                "categories": [
+                    {
+                        "id": "nec",
+                        "label": {
+                            "en": "EtherCAT Modules",
+                            "de": "EtherCAT Module"
+                        },
+                        "description": {
+                            "en": "M100 EtherCAT modules",
+                            "de": "M100 EtherCAT Module"
+                        },
+                        "categories": []
+                    },
+                    {
+                        "id": "ncn",
+                        "label": {
+                            "en": "CANopen modules",
+                            "de": "CANopen Module"
+                        },
+                        "description": {
+                            "en": "M100 CANopen modules",
+                            "de": "M100 CANopen Module"
+                        },
+                        "categories": []
+                    },
+                    {
+                        "id": "pn",
+                        "label": {
+                            "en": "ProfiNET modules",
+                            "de": "ProfiNET Module"
+                        },
+                        "description": {
+                            "en": "M100 ProfiNET modules",
+                            "de": "M100 ProfiNET Module"
+                        },
+                        "categories": []
+                    }
+                ]
+            },
+            {
+                "id": "universal",
+                "label": {
+                    "en": "Universal Modules",
+                    "de": "Universal Module"
+                },
+                "description": {
+                    "en": "M100 universal modules description",
+                    "de": "M100 Universal Module Beschreibung"
+                },
+                "categories": [
+                    {
+                        "id": "uio",
+                        "label": {
+                            "en": "Universal Input/Output Modules",
+                            "de": "Universelle Input/Output Module"
+                        },
+                        "description": {
+                            "en": "M100 Universal input/output module",
+                            "de": "M100 Universelle Input/Output Module"
+                        },
+                        "categories": []
+                    },
+                    {
+                        "id": "dyn",
+                        "label": {
+                            "en": "Dynamic modules",
+                            "de": "Dynamische Module"
+                        },
+                        "description": {
+                            "en": "M100 dynamic modules",
+                            "de": "M100 Dynamische Module"
+                        },
+                        "categories": []
+                    }
+                ]
+            },
+            {
+                "id": "bp",
+                "label": {
+                    "en": "Backplanes",
+                    "de": "Busschienen"
+                },
+                "description": {
+                    "en": "M100 Backplanes",
+                    "de": "M100 Busschienen"
+                },
+                "categories": []
+            },
+            {
+                "id": "psi",
+                "label": {
+                    "en": "Power Supply",
+                    "de": "Netzteile"
+                },
+                "description": {
+                    "en": "M100 power supply modules",
+                    "de": "M100 Netzteile"
+                },
+                "categories": []
+            },
+            {
+                "id": "internal",
+                "label": {
+                    "en": "BAE internal",
+                    "de": "BAE internal"
+                },
+                "description": {
+                    "en": "BAE internal",
+                    "de": "BAE internal"
+                },
+                "categories": []
+            },
+            {
+                "id": "lib",
+                "label": {
+                    "en": "M100 libraries",
+                    "de": "M100 Bibliotheken"
+                },
+                "description": {
+                    "en": "M100 C, C++ and PLC libraries",
+                    "de": "M100 C, C++ und PLC Bibliotheken"
+                },
+                "categories": []
+            }
+        ],
+        "label": {
+            "en": "M100 Catalog",
+            "de": "M100 Katalog"
+        },
+        "id": "hw",
+        "version": "0.0.1",
+        "description": {
+            "en": "M100 catalog",
+            "de": "M100 Katalog"
+        }
+    },
+    "timestamp": "2025-07-09T09:30:23.096Z"
+}

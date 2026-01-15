@@ -1,0 +1,65 @@
+(*
+	Description: ME LPSCR's setting Update parameters
+	by MJKIM 2019-04-04
+*)
+TYPE LP_SET_UPDATE :
+	STRUCT
+			(* Calibration*)
+	(* Dosing flowrate Target calibration parameter*)
+	bDosingFlowrate:BOOL;
+	(* Mass flowrate Target calibration parameter*)
+	bMassFlowrate:BOOL;
+	
+	(*  PID gain parameters*)
+	bEGB_BV_PID_Gain:BOOL;
+	bDosing_PID_Gain:BOOL;
+	bBSV_PID_Gain:BOOL;
+	bBlower_PDT_PID_Gain:BOOL;
+	bBlower_Flow_PID_Gain:BOOL;
+	
+	(* PARM. setup*)
+	(*  Burner temp setting parameter*)
+	bBurnerSetPoint:BOOL;
+	
+	(*  Blower speed setting parameter*)
+	bBlowerSetPoint:BOOL;
+	
+	(*  flowrate Target setting parameter*)
+	bflowrateParam:BOOL;
+	
+	(*  Process Parm. setup *)
+	(*  Venting setting parameter*)
+	bVentingParam:BOOL;
+	
+	(*  Regeneration setting parameter*)
+	bRegenerationParam:BOOL;
+
+	(*  Dosing Ready setting parameter*)
+	bDosingReadyParam:BOOL;
+
+	(*  Flushing setting parameter*)
+	bFlushingParam:BOOL;
+
+	(*  Sootblowing setting parameter*)
+	bSootBlowParam:BOOL;
+
+	(*  Common setting parameter*)
+	bCommonParam:BOOL;
+	
+	
+	(*  Option Param*)
+	bControlParam:BOOL; (*  Parameter for option*)
+
+(*  Option Param*)
+	bHMIParam: BOOL;	(*  Parameter for option*)
+
+	(*  System Param*)
+	bSystemParam:BOOL; (*  Parameter for System*)
+	
+	bFileReload:BOOL;  (*  control sig. for file load at booting *)
+	bFileReloadRun:BOOL; (* Status sig. for file loading *) 
+	
+	bFileSave:BOOL;  (* control sig. for file save *)
+	bFileSaveRun:BOOL;  (*Status sig. for file saving *)	
+	END_STRUCT
+END_TYPE

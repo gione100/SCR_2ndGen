@@ -1,0 +1,20 @@
+TYPE EVENTLIST4 :
+	STRUCT
+		DosingUreaInletSolOn:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		DosingUreaInletSolOff:BOOL;
+		DosingPurgingSolOn:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		DosingPurgingSolOff:BOOL;
+		DosingAirInletSolOn:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		DosingAirInletSolOff:BOOL;
+		CoolingOn:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		CoolingOff:BOOL;
+		FlushingOn:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		FlushingOff:BOOL;
+		BlowerAllowedOn:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BlowerAllowedOff:BOOL;
+		BurnerAllowedOn:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		BurnerAllowedOff:BOOL;
+		StandbyHeatReady:BOOL;  (* ReducingAgentOn :=1, Manual :=0*)
+		StandbyHeatRunning:BOOL;
+	END_STRUCT
+END_TYPE

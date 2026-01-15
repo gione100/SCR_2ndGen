@@ -1,0 +1,73 @@
+TYPE Common_Typ :
+(*
+	Description: structure for Common type
+	by MJKIM 2019-03-27
+*)
+	STRUCT
+(*3module*)
+		UreaTankDripTrayLevelHIHI	 :DI_Typ ; (*added 3097*)
+
+		No1_Urea_Tank_LS_LL			:	DI_Typ	;
+		No1_Urea_Tank_LS_LO			:	DI_Typ	;
+
+		UreaTankTempHIHI			:	DI_Typ	;(*added 3097*)
+
+		Supply_Urea_Inlet_PDS		:	DI_Typ	;
+(*4module*)
+		SCR_Power_Fail				:	DI_Typ	;
+		SCR_Emergency_Power_Fail	:	DI_Typ	;
+		DC_Low_Insulation			:	DI_Typ	;
+		UPS_Power_Fail				:	DI_Typ	;
+		PSU_SYS_Power_Fail			:	DI_Typ	;
+		PSU_VAL_Power_Fail			:	DI_Typ	;
+		Fan_Power_Fail				:	DI_Typ	;
+		(*Panel switch*)
+		Supply_Pump_Auto			:	DI_Typ	;
+
+
+		AlarmACK					:	DI_Typ	;
+		Reset_Alarm				: 	DI_Typ	; (*GE alarm reset*)
+		(*Reset_Alarm				: 	DI_Typ	;*)
+		Alarm_Buzzer				:	DO_Typ	;
+		Common_Alarm_Buzzer			:	DO_Typ;
+    	Common_Alarm_Lamp           :	DO_Typ ;
+		Bypass_Common_Alarm_Lamp	:	DO_Typ	;
+
+		(* Supply Pump param *)
+
+		Supply_Urea_Inlet_PT		:	AI_Typ	;
+		Supply_Urea_Outlet_PT		:	AI_Typ	;
+		Supply_Urea_Temp			:	AI_Typ	;
+		SCR_Shunt_Trip				:	DI_Typ	;
+		SCR_Shutdown_From_WinGD			:	DI_Typ	;
+		SCR_Shunt_Tripped			:	DO_Typ	;
+		Emcy_Stop_Cmd_UreaSupplyUnit: DI_Typ;
+	(*	LP_Emcy_Stop_Cmd_Bridge		:DI_Typ	;
+		LP_Emcy_Stop_Cmd_ECR			:DI_Typ	;*)
+
+		(* Transfer Pump param *)
+		Transfer_Pump_Auto			:	DI_Typ	;
+		Transfer_Urea_Inlet_PT		:	AI_Typ	;	(* 	Transfer  urea inlet PT	    	 *)
+		Transfer_Urea_Outlet_PT		:	AI_Typ	;	(* 	Transfer  urea outlet PT	    	 *)
+		Transfer_Urea_Temp			:	AI_Typ	;	(* 	Transfer  urea TEMP	    	 *)
+		Transfer_Urea_Inlet_PDS     : DI_Typ	;
+
+		(*  G/E  Common  *)
+		GE_SCR_Common_Alarm_Lamp	:	DO_Typ	;
+		GE_Common_Alarm_Buzzer		:	DO_Typ;
+		Bypass_Common_Alarm			:	DO_Typ	;
+		Bypass_Emcy_Stop_Cmd		:	DI_Typ	;
+		Bypass_Emcy_Stopped			:	DO_Typ	;
+		GE_SCR_Emcy_Stop_Cmd		:	DI_Typ	;
+		GE_SCR_Common_Alarm			:	DO_Typ	;
+		GE_Emcy_Stop_Cmd_Panel		:DI_Typ	;
+		GE_Emcy_Stop_Cmd_Bridge		:DI_Typ	;
+		GE_Emcy_Stop_Cmd_ECR		:DI_Typ	;
+		GE_Emcy_Stop_Cmd_Local		:DI_Typ	;
+		GE_Common_Alarm				:DO_Typ	;
+		GE_SCR_Emcy_Stopped			:DO_TYP;
+		GE_Low_Sulfur_Fuel_Supplied	:DI_Typ;
+		(*  H/P  Common  *)
+		Alarm_ONOFF:BOOL;
+	END_STRUCT
+END_TYPE

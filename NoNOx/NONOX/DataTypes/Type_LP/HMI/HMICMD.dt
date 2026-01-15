@@ -1,0 +1,20 @@
+TYPE HMICMD :
+	STRUCT
+		HMIOPMode:BOOL;
+		AutoManual:BOOL;  (* Auto :=1, Manual :=0*)
+		Ready:BOOL;
+		VentingSealing:BOOL;
+		Regeneration:BOOL;
+		HeatingByEG:BOOL;
+		StandbyHeat:BOOL;
+		DosingReady:BOOL;
+		UreaInjection:BOOL;
+		SootBlowing:BOOL;
+		CoolingStart:BOOL;
+		CoolingStop:BOOL;
+		BuzzerOff:BOOL;
+		BuzzerTest:BOOL;
+		BuzzerClear:BOOL;
+	    AlarmStatus:BOOL; 
+	END_STRUCT
+END_TYPE

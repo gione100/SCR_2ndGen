@@ -1,0 +1,20 @@
+TYPE CAL_FLAG :
+	STRUCT
+		ManModeClearAll:BOOL;
+		spare2:BOOL;  (* Auto :=1, Manual :=0*)
+		spare3:BOOL;
+		spare4:BOOL;
+		spare5:BOOL;
+		BurnerSet_Flag:BOOL;
+		DosingFMCalibration_Flag:BOOL;
+		FM_Flag:BOOL;
+		FM2_Flag:BOOL;
+		spare6:BOOL;
+		PID2_Flag:BOOL;
+		spare7:BOOL;
+		BurnerReference_Update:BOOL;
+		BlowerReference_Update:BOOL;
+		FlowRate_Update:BOOL;
+		spare8:BOOL; 
+	END_STRUCT
+END_TYPE

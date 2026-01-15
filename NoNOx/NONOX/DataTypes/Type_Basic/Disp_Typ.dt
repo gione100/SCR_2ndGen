@@ -1,0 +1,12 @@
+TYPE Disp_Typ :
+(*
+	Description: structure for Display type
+	by MJKIM 2019-03-27
+*)
+	STRUCT
+		
+		Enable	:	BOOL;	(* Enable Flag					*)
+		VAL		:	REAL;	(* Real Value				*)
+		Unit	:	STRING[20];	(* UNIT 					*)	
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,9 @@
+TYPE LP_INHIBIT :
+	STRUCT
+		(*  Sensor Inhibit flag*)
+		InhibitSensor:ARRAY [1..64] OF Set_Typ; (*  Inhibit Parameter for AI*)
+	
+		UpdateFlag:BOOL;  (*   Update flag for Inhibit change*)
+		
+	END_STRUCT
+END_TYPE

@@ -1,0 +1,6 @@
+TYPE DO_CONF6 :
+	STRUCT
+		bSootBlwingStart:BOOL;
+		UDC_Inlet_Over_Heat_Flage:BOOL; (*116-15*)
+	END_STRUCT
+END_TYPE

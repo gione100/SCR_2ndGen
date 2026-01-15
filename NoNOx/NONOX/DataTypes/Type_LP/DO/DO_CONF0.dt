@@ -1,0 +1,21 @@
+TYPE DO_CONF0 :
+	STRUCT
+		ASV_Cmd:BOOL;						(*  Ch1*)
+		BTV_Cmd:BOOL;						(*  Ch2*)
+		RSV_Cmd:BOOL;						(*  Ch3*)
+		RBV_Cmd:BOOL;						(*  Ch4*)
+		EGB_SV_Cmd:BOOL;					(*  Ch5*)
+		Dosing_Ready:BOOL;					(*  Ch6*)
+		ReducingAgentInjAvailable:BOOL;		(*  Ch7*)
+		ExtVV_Ready:BOOL;					(*  Ch8*)
+		AllFlowSCR:BOOL;					(*  Ch9*)
+		RegenerationActive:BOOL;			(*  Ch10*)
+		Dosing_FlushSeqRun:BOOL;			(*  Ch11*)
+		SCR_CommonAlarm2ECR:BOOL;			(*  Ch12*)
+		CatalystDiagnosisActive:BOOL;		(*  Ch13*)
+		SCRActive:BOOL;					(*  Ch14*)
+		CommonAlarmLamp:BOOL;				(*  Ch15*)
+		AlarmBuzzer:BOOL;					(*  Ch16*)
+	
+	END_STRUCT
+END_TYPE
